@@ -7,5 +7,9 @@
   "devDependencies": {
     "vitepress": "^1.6.4",
     "vue": "^3.5.45"
+  },
+  "dependencies": {
+    "@fontsource/eb-garamond": "^5.3.0",
+    "@nolebase/vitepress-plugin-enhanced-readabilities": "^2.18.2"
   }
 }
