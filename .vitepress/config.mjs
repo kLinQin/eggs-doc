@@ -1,6 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
+  
   title: "Hotel Knowledge",
   description: "Hotel Knowledge Base",
   themeConfig: {
