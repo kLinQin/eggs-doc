@@ -1,0 +1,7 @@
+node_modules/
+*.bak
+.DS_Store
+dist/
+cache/
+.vitepress/dist/
+.vitepress/cache/
