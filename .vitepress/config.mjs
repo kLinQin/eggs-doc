@@ -9,7 +9,6 @@ export default defineConfig({
       { text: 'Guide', link: '/guide/restaurant' },
       { text: 'Menu', link: '/menu/food' }
     ],
-
     sidebar: [
       {
         text: 'Guide',
@@ -17,12 +16,6 @@ export default defineConfig({
           { text: 'Restaurant', link: '/guide/restaurant' },
           { text: 'Banquet', link: '/guide/banquet' },
           { text: 'Bar', link: '/guide/bar' }
-        ]
-      },
-      {
-        text: 'Referensi',
-        items: [
-          { text: 'Demo Markdown', link: '/demo' }
         ]
       },
       {
@@ -36,7 +29,6 @@ export default defineConfig({
         ]
       }
     ],
-
     socialLinks: [
       { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
     ]

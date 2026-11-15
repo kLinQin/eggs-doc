@@ -3,19 +3,19 @@ layout: home
 
 hero:
   name: Hotel Knowledge
-  text: Panduan operasional & menu hotel
-  tagline: Referensi cepat untuk restaurant, banquet, bar, dan menu harian
+  text: Hotel operations & menu guide
+  tagline: Quick reference for restaurant, banquet, bar, and daily menus
   actions:
     - theme: brand
-      text: Mulai
+      text: Get Started
       link: /guide/restaurant
     - theme: alt
-      text: Lihat Menu
+      text: View Menu
       link: /menu/food
 
 features:
   - title: Guide
-    details: Restaurant, Banquet, dan Bar
+    details: Restaurant, Banquet, and Bar
     link: /guide/restaurant
   - title: Menu
     details: Food, Beverage, Breakfast, Lunch, Dinner
