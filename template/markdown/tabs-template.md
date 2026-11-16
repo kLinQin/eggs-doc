@@ -1,4 +1,4 @@
-# Markdown Component Template
+# Markdown Template
 
 Template referensi lengkap elemen Markdown + ekstensi VitePress (dari hasil scan seluruh file `.md` di repo). Setiap komponen punya 2 tab: **Code** (sintaks) dan **View** (hasil render). Salin pola yang dibutuhkan ke halaman masing-masing.
 
