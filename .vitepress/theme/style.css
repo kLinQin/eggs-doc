@@ -277,3 +277,72 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
 .dark {
   --vp-c-neutral-inverse: var(--vp-c-bg-alt); /* Atau pakai #141413 langsung */
 }
+
+/* Menimpa warna default markdown-it-steps agar ikut tema */
+.steps .step::before,
+.steps .step-number,
+.steps .step__number {
+  background-color: var(--vp-c-brand-1) !important;
+  color: #fff !important;
+  border-color: var(--vp-c-brand-1) !important;
+}
+.steps .step::after {
+  background-color: var(--vp-c-divider) !important; /* Warna garis penghubung */
+}
+
+/* custom-steps */
+.steps ol {
+  list-style: none !important;
+  counter-reset: step-counter;
+  padding-left: 0 !important;
+}
+.steps ol > li {
+  position: relative;
+  padding-left: 2.75rem !important;
+  margin-bottom: 2rem;
+  counter-increment: step-counter;
+}
+.steps ol > li::before {
+  content: counter(step-counter);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1.75rem;
+  height: 1.75rem;
+  background: var(--vp-c-brand-1) !important;
+  color: #fff !important;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.8rem;
+  box-shadow: 0 0 0 4px var(--vp-c-bg);
+}
+.steps ol > li::after {
+  content: '';
+  position: absolute;
+  left: 0.85rem;
+  top: 1.75rem;
+  bottom: -0.5rem;
+  width: 2px;
+  background: var(--vp-c-divider) !important;
+}
+.steps ol > li:last-child::after {
+  display: none;
+}
+/* Reset list dalam */
+.steps ol > li ul {
+  list-style: disc !important;
+  padding-left: 1.5rem !important;
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+.steps ol > li ul > li {
+  padding-left: 0 !important;
+  margin-bottom: 0.25rem;
+}
+.steps ol > li ul > li::before,
+.steps ol > li ul > li::after {
+  display: none !important;
+}

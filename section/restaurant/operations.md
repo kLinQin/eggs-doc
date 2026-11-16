@@ -7,25 +7,25 @@ Restaurant operational refers to the daily standard operating procedures (SOPs) 
 Before the restaurant opens to guests, staff complete essential preparation tasks (*mise en place*) to ensure the dining room is ready for service. *Mise en place*, French for **"everything in its place"**, is the foundational practice in professional kitchens and service areas: preparing, organising, and arranging all ingredients, tools, and equipment before service begins. It streamlines operations, minimises errors, and supports consistent, high-quality service delivery.
 
 ### Importance of Mise en Place
-- **Operational Efficiency**   
+- **Operational Efficiency**
 Preparing ingredients, tools, and equipment in advance allows staff to work faster and more effectively, reducing downtime and improving productivity during busy shifts.
-- **Consistency in Output**   
+- **Consistency in Output**
 Standardised preparation ensures every dish and drink is made to the same standard, delivering uniform quality and presentation.
-- **Reduced Waste and Errors**   
+- **Reduced Waste and Errors**
 Proper portioning and preparation prevent overproduction, spillage, and spoilage, improving inventory control and lowering food costs.
-- **Stress-Free Environment**   
+- **Stress-Free Environment**
 An organised, well-prepped station reduces pressure during peak hours, letting staff work with greater focus and confidence.
-- **Improved Team Coordination**   
+- **Improved Team Coordination**
 When everyone follows mise en place protocols, roles become clearer, communication improves, and service flows seamlessly.
 
 ### Restaurant Service Mise en Place Tasks
-- **Briefing and Grooming Check**   
+- **Briefing and Grooming Check**
 Conducting a daily pre-shift briefing led by the supervisor or captain to review reservations, VIP guests, menu specials, and out-of-stock items (*86 list*), while inspecting staff uniform and personal hygiene.
-- **Dining Room and Table Setup**   
+- **Dining Room and Table Setup**
 Cleaning the floor, arranging tables and chairs according to the floor plan, laying clean tablecloths, and setting up standard covers (*chinaware, silverware, and glassware*).
-- **Side Station Preparation**   
+- **Side Station Preparation**
 Stocking the service station (*sideboard*) with clean napkins, extra cutlery, condiments, menus, order pads, and service trays so waiters can work efficiently without leaving the floor.
-- **Equipment and Ambiance Check**   
+- **Equipment and Ambiance Check**
 Testing POS (Point of Sale) terminals, coffee machines, and plate warmers, as well as adjusting room temperature, lighting, and background music to match the meal period.
 
 ### Table Setting
@@ -164,131 +164,83 @@ Dinner table setups are the most elaborate, designed to accommodate multiple cou
 ## Sequence of Service
 In the restaurant industry, delivering exceptional service is just as important as serving high-quality food. A well-structured sequence of service ensures smooth operations, enhances customer satisfaction, and encourages repeat business. From taking reservations to presenting the bill, every step in the dining experience must be executed with professionalism and attention to detail. Proper service etiquette, efficient communication, and a guest-centric approach contribute to creating memorable dining experiences [[2]](#ref-2)[[3]](#ref-3).
 
-### 1. Taking Table Reservations
-A well-organized reservation system is essential for efficient restaurant management and ensuring a seamless dining experience. Handling reservations properly prevents overbooking, reduces wait times, and enhances guest satisfaction.
+:::steps
+1. **Taking Table Reservations**
+   A well-organized reservation system is essential for efficient restaurant management and ensuring a seamless dining experience. Handling reservations properly prevents overbooking, reduces wait times, and enhances guest satisfaction.
+   - Answer phone calls and online inquiries politely and professionally, maintaining a warm tone.
+   - Confirm essential details: date, time, number of guests, and any special requests.
+   - Ask about dietary restrictions, seating preferences, and special occasions such as birthdays or anniversaries.
+   - Provide clear confirmation details via phone, email, or SMS.
+   - Maintain an organized reservation log to prevent double-booking and ensure smooth table management.
+   - Notify guests of any waiting times or policy changes related to reservations.
+   - If a reservation needs to be adjusted, communicate with the guest promptly and offer alternatives.
 
-**Best Practices for Managing Reservations:**
-- Answer phone calls and online inquiries politely and professionally, maintaining a warm tone.
-- Confirm essential details: date, time, number of guests, and any special requests.
-- Ask about dietary restrictions, seating preferences, and special occasions such as birthdays or anniversaries.
-- Provide clear confirmation details via phone, email, or SMS.
-- Maintain an organized reservation log to prevent double-booking and ensure smooth table management.
-- Notify guests of any waiting times or policy changes related to reservations.
-- If a reservation needs to be adjusted, communicate with the guest promptly and offer alternatives.
+2. **Welcoming and Seating Guests**
+   The first impression of a restaurant significantly impacts a guest's dining experience. Proper greeting and seating procedures set the tone for hospitality and professionalism.
+   - **a) Greeting Guests**: First impressions matter. Guests should be welcomed within 30 seconds of arrival. Approach guests with a warm smile, maintain eye contact, and use a pleasant tone. Use professional yet friendly phrases such as, *"Good evening, welcome to [Restaurant Name]! How may I assist you today?"* If the restaurant has a waiting list, provide an estimated wait time and offer seating at the bar or lounge if available.
+   - **b) Reservation Check and Seating**: If the guest has a reservation, confirm the details and escort them to their table. If there is no reservation, politely offer available seating options. Assist with pulling out chairs for guests, particularly for women, elderly diners, or guests with disabilities. Ensure guests are comfortably seated before handing over the menus. Offer to store coats, bags, or other belongings to enhance comfort.
 
-### 2. Welcoming and Seating Guests
-The first impression of a restaurant significantly impacts a guest's dining experience. Proper greeting and seating procedures set the tone for hospitality and professionalism.
+3. **Presenting the Menu and Taking Orders**
+   A well-trained server should be knowledgeable about the menu and able to guide guests in making selections.
+   - **a) Presenting the Menu**: Hand menus to guests from their right side, ensuring each guest receives a menu. Briefly highlight daily specials, signature dishes, and new additions. Be ready to answer questions regarding ingredients, preparation methods, and portion sizes. Mention allergy and dietary accommodations available.
+   - **b) Taking Orders**: Always start with ladies first, then proceed to men, and lastly, the host. Listen attentively and repeat the order to confirm accuracy. Offer pairing suggestions such as wine recommendations or appetizers that complement the main course. Provide guidance on portion sizes, spice levels, or chef recommendations to enhance the guest's dining experience. Record orders accurately using a notepad or POS system to avoid mistakes, noting cooking temperatures (such as steak doneness) and dietary allergies. If a dish is unavailable, apologize and offer suitable alternatives.
 
-**a) Greeting Guests**
-- First impressions matter. Guests should be welcomed within 30 seconds of arrival.
-- Approach guests with a warm smile, maintain eye contact, and use a pleasant tone.
-- Use professional yet friendly phrases such as, *"Good evening, welcome to [Restaurant Name]! How may I assist you today?"*
-- If the restaurant has a waiting list, provide an estimated wait time and offer seating at the bar or lounge if available.
+4. **Serving Beverages**
+   Proper beverage service enhances the overall dining experience and demonstrates professionalism.
+   - **a) Water Service**: Offer still, sparkling, or tap water upon seating. Pour water without touching the rim of the glass. Refill water glasses regularly and discreetly.
+   - **b) Alcoholic and Non-Alcoholic Beverages**: Serve beverages from the right side, ensuring proper etiquette. For wine service: Present the bottle with the label facing the guest. Open the bottle in front of the guest. Pour a small tasting sample for approval before serving the full glass. Ensure coffee or tea is served with appropriate accompaniments, such as sugar, milk, or lemon. Check guest preferences for beverage temperatures (e.g., ice-cold soft drinks or room-temperature red wine).
 
-**b) Reservation Check and Seating**
-- If the guest has a reservation, confirm the details and escort them to their table.
-- If there is no reservation, politely offer available seating options.
-- Assist with pulling out chairs for guests, particularly for women, elderly diners, or guests with disabilities.
-- Ensure guests are comfortably seated before handing over the menus.
-- Offer to store coats, bags, or other belongings to enhance comfort.
+5. **Serving Food**
+   The correct serving techniques ensure a professional and efficient dining experience.
+   - **a) Order of Service**: Follow this serving sequence: appetizers, soups, main course, side dishes, desserts. Women should be served first, followed by men, then the host.
+   - **b) Proper Serving Techniques**: Serve pre-plated dishes from the guest's right side and platter-to-plate from the left with a professional posture. Handle plates carefully and avoid touching the rim. Place dishes gently on the table to minimize noise. Announce each dish upon serving, e.g., *"Here is your grilled salmon with lemon butter sauce."*
+   - **c) Checking on Guests (Two-Bite Check)**: Return within 2 to 3 minutes after the main course is served to check if everything is satisfactory, ensuring food temperature, taste, and doneness meet expectations. Refill beverages and clear empty plates promptly. Be attentive but not intrusive, ensuring guests feel comfortable.
 
-### 3. Presenting the Menu and Taking Orders
-A well-trained server should be knowledgeable about the menu and able to guide guests in making selections.
+6. **Clearing the Table and Pre-Dessert Service**
+   - Remove plates from the right side once all guests at the table have finished.
+   - Stack plates discreetly to minimize noise.
+   - Use a crumbing tray to brush away crumbs (*crumbing down*) before serving dessert.
+   - Offer a fresh napkin or palate cleanser before dessert service.
 
-**a) Presenting the Menu**
-- Hand menus to guests from their right side, ensuring each guest receives a menu.
-- Briefly highlight daily specials, signature dishes, and new additions.
-- Be ready to answer questions regarding ingredients, preparation methods, and portion sizes.
-- Mention allergy and dietary accommodations available.
+7. **Serving Desserts and After-Dinner Beverages**
+   - Present the dessert menu and offer suggestions based on the meal.
+   - Upsell coffee, tea, or after-dinner liqueurs.
+   - Serve desserts from the right side, using appropriate garnishes and ensuring attractive plating.
 
-**b) Taking Orders**
-- Always start with ladies first, then proceed to men, and lastly, the host.
-- Listen attentively and repeat the order to confirm accuracy.
-- Offer pairing suggestions such as wine recommendations or appetizers that complement the main course.
-- Provide guidance on portion sizes, spice levels, or chef recommendations to enhance the guest's dining experience.
-- Record orders accurately using a notepad or POS system to avoid mistakes, noting cooking temperatures (such as steak doneness) and dietary allergies.
-- If a dish is unavailable, apologize and offer suitable alternatives.
+8. **Presenting and Settling the Bill**
+   - Ask if the guests would like the bill before bringing it.
+   - Present the bill in a clean bill holder upon request.
+   - Offer different payment methods (cash, credit card, digital payment).
+   - Handle the payment discreetly.
+   - Thank guests and return the change promptly.
 
-### 4. Serving Beverages
-Proper beverage service enhances the overall dining experience and demonstrates professionalism.
+9. **Bidding Farewell and Post-Service Duties**
+   - Thank guests sincerely: *"Thank you for dining with us. We hope to see you again soon!"*
+   - Offer assistance with coats and belongings.
+   - Reset the table immediately for the next seating.
+   - Communicate guest feedback to the kitchen and management.
 
-**a) Water Service**
-- Offer still, sparkling, or tap water upon seating.
-- Pour water without touching the rim of the glass.
-- Refill water glasses regularly and discreetly.
+10. **Common Mistakes to Avoid in Restaurant Service**
+    - Ignoring guests or making them wait too long.
+    - Forgetting special requests.
+    - Improper handling of complaints.
+    - Overloading trays, leading to spills.
 
-**b) Alcoholic and Non-Alcoholic Beverages**
-- Serve beverages from the right side, ensuring proper etiquette.
-- For wine service:
-  - Present the bottle with the label facing the guest.
-  - Open the bottle in front of the guest.
-  - Pour a small tasting sample for approval before serving the full glass.
-- Ensure coffee or tea is served with appropriate accompaniments, such as sugar, milk, or lemon.
-- Check guest preferences for beverage temperatures (e.g., ice-cold soft drinks or room-temperature red wine).
-
-### 5. Serving Food
-The correct serving techniques ensure a professional and efficient dining experience.
-
-**a) Order of Service**
-- Follow this serving sequence: appetizers, soups, main course, side dishes, desserts.
-- Women should be served first, followed by men, then the host.
-
-**b) Proper Serving Techniques**
-- Serve pre-plated dishes from the guest's right side and platter-to-plate from the left with a professional posture.
-- Handle plates carefully and avoid touching the rim.
-- Place dishes gently on the table to minimize noise.
-- Announce each dish upon serving, e.g., *"Here is your grilled salmon with lemon butter sauce."*
-
-**c) Checking on Guests (Two-Bite Check)**
-- Return within 2 to 3 minutes after the main course is served to check if everything is satisfactory, ensuring food temperature, taste, and doneness meet expectations.
-- Refill beverages and clear empty plates promptly.
-- Be attentive but not intrusive, ensuring guests feel comfortable.
-
-### 6. Clearing the Table and Pre-Dessert Service
-Proper cleaning techniques ensure a smooth transition between courses.
-- Remove plates from the right side once all guests at the table have finished.
-- Stack plates discreetly to minimize noise.
-- Use a crumbing tray to brush away crumbs (*crumbing down*) before serving dessert.
-- Offer a fresh napkin or palate cleanser before dessert service.
-
-### 7. Serving Desserts and After-Dinner Beverages
-- Present the dessert menu and offer suggestions based on the meal.
-- Upsell coffee, tea, or after-dinner liqueurs.
-- Serve desserts from the right side, using appropriate garnishes and ensuring attractive plating.
-
-### 8. Presenting and Settling the Bill
-- Ask if the guests would like the bill before bringing it.
-- Present the bill in a clean bill holder upon request.
-- Offer different payment methods (cash, credit card, digital payment).
-- Handle the payment discreetly.
-- Thank guests and return the change promptly.
-
-### 9. Bidding Farewell and Post-Service Duties
-- Thank guests sincerely: *"Thank you for dining with us. We hope to see you again soon!"*
-- Offer assistance with coats and belongings.
-- Reset the table immediately for the next seating.
-- Communicate guest feedback to the kitchen and management.
-
-### 10. Common Mistakes to Avoid in Restaurant Service
-- Ignoring guests or making them wait too long.
-- Forgetting special requests.
-- Improper handling of complaints.
-- Overloading trays, leading to spills.
-
-### 11. Essential Etiquette and Best Practices for Waitstaff
-- Always smile and maintain eye contact.
-- Use polite and professional language.
-- Never reach across a guest; serve from the correct side.
-- Handle cutlery and glassware with care.
-- Anticipate guest needs without being intrusive.
+11. **Essential Etiquette and Best Practices for Waitstaff**
+    - Always smile and maintain eye contact.
+    - Use polite and professional language.
+    - Never reach across a guest; serve from the correct side.
+    - Handle cutlery and glassware with care.
+    - Anticipate guest needs without being intrusive.
+:::
 
 ## Closing
 After the last guest leaves, the staff executes closing procedures to secure assets and prepare for the next shift:
-- **Clearing and Resetting Tables**   
+- **Clearing and Resetting Tables**
 Stripping used linens, sending soiled tableware to the dishwashing area (*stewarding*), sanitizing tables and chairs, and resetting basic covers for the morning shift.
-- **Side Station and Equipment Shutdown**   
+- **Side Station and Equipment Shutdown**
 Refilling condiments, polishing clean cutlery and glassware, turning off coffee machines and warmers, and storing perishable items properly.
-- **Sales Reconciliation and Handover**   
+- **Sales Reconciliation and Handover**
 Closing the POS terminal, reconciling cash and card receipts with the cashier, logging daily operational notes or incidents in the logbook, and locking storage areas.
 
 ## Opening Hours
@@ -305,15 +257,15 @@ In hotel food and beverage operations, restaurant opening hours are structured a
 | **Supper / Late-Night Dining** | 22:30 – 02:00 | Provides a limited menu of comfort foods, snacks, and beverages for late-arriving travelers or guests returning from evening events. |
 
 ### Operating Hours by Hotel Outlet Type
-- **All-Day Dining / Coffee Shop (06:00 – 23:00 or 24 Hours)**   
+- **All-Day Dining / Coffee Shop (06:00 – 23:00 or 24 Hours)**
 Operates continuously from early morning breakfast through late dinner to ensure guests always have access to meals.
-- **Fine Dining & Specialty Restaurants (18:00 – 23:00)**   
+- **Fine Dining & Specialty Restaurants (18:00 – 23:00)**
 Generally open exclusively for dinner service, and occasionally for formal business lunches (12:00 – 14:30), to allow extensive culinary preparation.
-- **Lobby Lounge & Bar (10:00 – 00:00)**   
+- **Lobby Lounge & Bar (10:00 – 00:00)**
 Operates from mid-morning until midnight, extending to 01:00 or 02:00 on weekends for cocktails and live entertainment.
-- **Poolside Bar & Grill (09:00 – 19:00)**   
+- **Poolside Bar & Grill (09:00 – 19:00)**
 Follows daylight and swimming pool operating hours, focusing on refreshing beverages and light daytime meals.
-- **Room Service / In-Room Dining (24 Hours)**   
+- **Room Service / In-Room Dining (24 Hours)**
 Provides round-the-clock service with a full menu during main dining hours and a condensed *Night Owl* menu from 23:00 to 06:00.
 
 ## Handling Guest Complaints
@@ -322,7 +274,7 @@ The success of food and beverage operations is ensured when the needs and expect
 ### Types of Complaints
 Complaints from food and beverage operations are basically of two types:
 
-- **Food-Related Complaints**   
+- **Food-Related Complaints**
   - Menu: not much variety offered, common dietary needs are not met, availability of dishes, etc.
   - Not prepared according to the guest's requirement
   - Bad quality
@@ -330,7 +282,7 @@ Complaints from food and beverage operations are basically of two types:
   - Too oily, spicy, salty
   - Poor portion size
   - Burnt taste
-- **Attitude-Related Complaints**   
+- **Attitude-Related Complaints**
 Complaints related to staff behavior fall under this category, and most of them involve service staff:
   - Arguing with guests
   - Delaying the service
@@ -339,23 +291,30 @@ Complaints related to staff behavior fall under this category, and most of them 
   - Poor personal grooming
 
 ### Service Recovery Steps (LEARN Method)
-- **Listen Actively**   
-Give the guest undivided attention without interrupting, arguing, or making excuses while maintaining calm, empathetic body language and eye contact.
-- **Empathize and Apologize Sincerely**   
-Acknowledge the guest's frustration and offer a genuine apology on behalf of the restaurant (for example, *"I sincerely apologize for the delay with your main course"*).
-- **Ask Clarifying Questions**   
-Politely confirm specific details of the issue, such as wrong cooking temperature, missing items, or billing errors, to ensure the exact problem is understood.
-- **Resolve Promptly (Take Action)**   
-Offer an immediate, practical solution within staff authority, such as replacing a dish with priority kitchen preparation, adjusting the bill, or offering a complimentary dessert or beverage, and escalate major issues to the Restaurant Manager.
-- **Notify and Follow Up**   
-Check back with the guest after the solution is delivered to confirm satisfaction, and record the incident in the restaurant logbook to prevent future recurrence.
+
+:::steps
+1. **Listen Actively**
+   Give the guest undivided attention without interrupting, arguing, or making excuses while maintaining calm, empathetic body language and eye contact.
+
+2. **Empathize and Apologize Sincerely**
+   Acknowledge the guest's frustration and offer a genuine apology on behalf of the restaurant (for example, *"I sincerely apologize for the delay with your main course"*).
+
+3. **Ask Clarifying Questions**
+   Politely confirm specific details of the issue, such as wrong cooking temperature, missing items, or billing errors, to ensure the exact problem is understood.
+
+4. **Resolve Promptly (Take Action)**
+   Offer an immediate, practical solution within staff authority, such as replacing a dish with priority kitchen preparation, adjusting the bill, or offering a complimentary dessert or beverage, and escalate major issues to the Restaurant Manager.
+
+5. **Notify and Follow Up**
+   Check back with the guest after the solution is delivered to confirm satisfaction, and record the incident in the restaurant logbook to prevent future recurrence.
+:::
 
 ### Common Restaurant Complaints & Standard Actions
-- **Food Quality or Wrong Order**   
+- **Food Quality or Wrong Order**
 Immediately remove the dish, apologize, place a rush replacement order (*VIP priority*) with the kitchen, and inform the supervisor.
-- **Slow Service or Long Waiting Time**   
+- **Slow Service or Long Waiting Time**
 Proactively update the guest on kitchen progress, offer complimentary bread, amuse-bouche, or a welcome drink, and expedite the order.
-- **Billing Discrepancies**   
+- **Billing Discrepancies**
 Review the itemized check privately away from the table, correct any overcharges immediately with cashier approval, and present the revised bill apologetically.
 
 ### When Guests Complain

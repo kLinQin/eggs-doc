@@ -1,6 +1,12 @@
 import { defineConfig } from 'vitepress'
+import markdownSteps from 'markdown-it-steps'
 
 export default defineConfig({
+  markdown: {
+    config: (md) => {
+      md.use(markdownSteps)
+    }
+  },
   
   title: "Hotel Knowledge",
   description: "Hotel Knowledge Base",
