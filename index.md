@@ -8,16 +8,16 @@ hero:
   actions:
     - theme: brand
       text: Get Started
-      link: /guide/restaurant
+      link: /section/restaurant/overview
     - theme: alt
       text: View Menu
-      link: /menu/food
+      link: /menu/food/appetizer
 
 features:
-  - title: Guide
+  - title: Section
     details: Restaurant, Banquet, and Bar
-    link: /guide/restaurant
-  - title: Menu
+    link: /section/restaurant/overview
+  - title: Food & Beverages
     details: Food, Beverage, Breakfast, Lunch, Dinner
-    link: /menu/food
+    link: /menu/food/appetizer
 ---

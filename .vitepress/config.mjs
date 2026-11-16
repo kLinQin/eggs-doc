@@ -7,8 +7,8 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Section', link: '/section/restaurant' },
-      { text: 'Food and Beverages', link: '/menu/food' }
+      { text: 'Section', link: '/section/restaurant/overview' },
+      { text: 'Food and Beverages', link: '/menu/food/appetizer' }
     ],
     sidebar: [
       {
@@ -76,7 +76,7 @@ export default defineConfig({
       }
     ],
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
+      { icon: 'github', link: 'https://github.com/kLinQin/eggs-doc' }
     ]
   }
 })
