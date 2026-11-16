@@ -272,3 +272,8 @@
 body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
   font-size: var(--vp-font-size-base, 16px);
 }
+
+/* switch-theme-bg */
+.dark {
+  --vp-c-neutral-inverse: var(--vp-c-bg-alt); /* Atau pakai #141413 langsung */
+}
