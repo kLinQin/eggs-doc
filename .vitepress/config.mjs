@@ -167,6 +167,48 @@ function buildSidebar(root) {
   }))
 }
 
+function firstPage(absDir) {
+  const entry = fs.readdirSync(absDir, { withFileTypes: true })
+    .filter(e => (e.isDirectory() && !e.name.startsWith('.') && !SKIP_DIRS.has(e.name)) || (e.isFile() && e.name.endsWith('.md')))
+    .sort((a, b) => cmp(splitNum(a.name), splitNum(b.name)))
+  for (const e of entry) {
+    if (e.isFile()) return e.name.replace(/\.md$/, '')
+    const sub = firstPage(path.join(absDir, e.name))
+    if (sub !== null) return e.name + '/' + sub
+  }
+  return null
+}
+
+function buildNav(root) {
+  const dirs = fs.readdirSync(root, { withFileTypes: true })
+    .filter(e => e.isDirectory() && !e.name.startsWith('.') && !SKIP_DIRS.has(e.name))
+    .map(e => e.name).sort((a, b) => cmp(splitNum(a), splitNum(b)))
+  const items = [{ text: 'Home', link: '/' }]
+  for (const d of dirs) {
+    const page = firstPage(path.join(root, d))
+    if (page !== null) items.push({ text: LABELS[d] || humanize(d), link: '/' + d + '/' + page })
+  }
+  return items
+}
+
+function extractSummary(src) {
+  const lines = src.split('\n')
+  let inFence = false
+  const parts = []
+  for (const line of lines) {
+    const t = line.trim()
+    if (/^ {0,3}`{3,}/.test(t)) { inFence = !inFence; continue }
+    if (inFence) continue
+    if (/^#/.test(t)) { if (parts.length) break; continue }
+    if (!t) { if (parts.length) break; continue }
+    if (/^([-*_])\s*\1\s*\1/.test(t)) continue
+    if (/^!$/.test(t)) continue
+    parts.push(t.replace(/[#*_`>[$()]/g, ' ').replace(/\s+/g, ' ').trim())
+    if (parts.join(' ').length >= 200) break
+  }
+  return parts.join(' ').slice(0, 200)
+}
+
 export default defineConfig({
   head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]],
   markdown: {
@@ -178,13 +220,30 @@ export default defineConfig({
   
   title: "Hotel Knowledge",
   description: "Hotel Knowledge Base",
+  transformPageData(pageData) {
+    if (!pageData.filePath) return
+    const abs = path.join(ROOT, pageData.filePath)
+    try {
+      const src = fs.readFileSync(abs, 'utf-8')
+      if (!pageData.frontmatter.description) {
+        const summary = extractSummary(src)
+        if (summary) pageData.description = summary
+      }
+    } catch {}
+  },
   themeConfig: {
-    nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Section', link: '/section/restaurant/overview' },
-      { text: 'Food and Beverages', link: '/fb/food/appetizer' }
-    ],
+    nav: buildNav(ROOT),
     sidebar: buildSidebar(ROOT),
+    editLink: {
+      pattern: 'https://github.com/kLinQin/eggs-doc/edit/main/:path',
+      text: 'Edit this page'
+    },
+    lastUpdated: true,
+    localSearch: {
+      details: true
+    },
+
+
 
     socialLinks: [
       { icon: 'github', link: 'https://github.com/kLinQin/eggs-doc' }
