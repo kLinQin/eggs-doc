@@ -346,3 +346,130 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
 .steps ol > li ul > li::after {
   display: none !important;
 }
+
+/* custom-callouts */
+/* Base Style */
+.custom-block {
+  border-radius: 6px !important;
+  border-width: 1px !important;
+  border-style: solid !important;
+  padding: 16px !important;
+  margin: 16px 0 !important;
+}
+.custom-block .custom-block-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Info / Note */
+.custom-block.info, .custom-block.note {
+  background-color: rgba(106, 155, 204, 0.1) !important;
+  border-color: rgba(106, 155, 204, 0.3) !important;
+  color: var(--vp-c-text-1) !important;
+}
+.custom-block.info .custom-block-title, .custom-block.note .custom-block-title {
+  color: #6a9bcc !important;
+}
+
+/* Tip */
+.custom-block.tip {
+  background-color: rgba(217, 119, 87, 0.1) !important;
+  border-color: rgba(217, 119, 87, 0.3) !important;
+  color: var(--vp-c-text-1) !important;
+}
+.custom-block.tip .custom-block-title {
+  color: var(--vp-c-brand-1) !important;
+}
+
+/* Warning / Caution / Important */
+.custom-block.warning, .custom-block.caution, .custom-block.important {
+  background-color: rgba(217, 160, 91, 0.1) !important;
+  border-color: rgba(217, 160, 91, 0.3) !important;
+  color: var(--vp-c-text-1) !important;
+}
+.custom-block.warning .custom-block-title,
+.custom-block.caution .custom-block-title,
+.custom-block.important .custom-block-title {
+  color: #d9a05b !important;
+}
+
+/* Danger */
+.custom-block.danger {
+  background-color: rgba(224, 113, 97, 0.1) !important;
+  border-color: rgba(224, 113, 97, 0.3) !important;
+  color: var(--vp-c-text-1) !important;
+}
+.custom-block.danger .custom-block-title {
+  color: #e07161 !important;
+}
+
+/* Details */
+.custom-block.details {
+  background-color: var(--vp-c-bg-alt) !important;
+  border-color: var(--vp-c-border) !important;
+}
+.custom-block.details summary {
+  color: var(--vp-c-text-1) !important;
+}
+
+/* custom-accordion-details */
+.custom-block.details {
+  background-color: var(--vp-c-bg-soft) !important;
+  border: 1px solid var(--vp-c-border) !important;
+  border-radius: 6px !important;
+  padding: 0 !important;
+  margin: 16px 0 !important;
+  overflow: hidden;
+}
+.custom-block.details summary {
+  padding: 12px 16px !important;
+  margin: 0 !important;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--vp-c-text-1) !important;
+  transition: background-color 0.2s;
+}
+.custom-block.details summary::-webkit-details-marker {
+  display: none;
+}
+.custom-block.details summary:hover {
+  background-color: var(--vp-c-bg-alt);
+}
+.custom-block.details summary::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--vp-c-text-2);
+  border-bottom: 2px solid var(--vp-c-text-2);
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+  margin-right: 4px;
+}
+.custom-block.details[open] summary::after {
+  transform: rotate(-135deg);
+}
+.custom-block.details[open] summary {
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+/* accordion-padding */
+.custom-block.details > div,
+.custom-block.details > p,
+.custom-block.details > ul,
+.custom-block.details > ol {
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+  margin-top: 16px !important;
+  margin-bottom: 16px !important;
+}
+/* Khusus list, beri jarak dari kiri agar nomornya tidak terpotong */
+.custom-block.details > ol {
+  padding-left: 40px !important;
+}
+.custom-block.details > ol li {
+  padding-left: 4px !important;
+}

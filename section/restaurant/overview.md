@@ -72,27 +72,23 @@ Meals and beverages ordered by phone or digital app are delivered directly to a 
 - **Lounge Service**   
 Focused primarily on alcoholic and non-alcoholic beverages accompanied by light snacks or tapas, served in a relaxed seating area such as a lobby lounge or executive club lounge.
 
----
 
 ## References
 
-<details>
-  <summary>View All References (15)</summary>
-
-  1. <a id="ref-1"></a>[Hospitality and Restaurant Overview (Agusnawar Citation)](http://blogspot.com)
-  2. <a id="ref-2"></a>[Institut Pariwisata dan Bisnis Internasional - PARIS Journal (Bagyono, 2010)](https://ipb-intl.ac.id)
-  3. <a id="ref-3"></a>[Jurnal Ilmiah Akomodasi Agung - AKPAR Darma Agung (I Gede Agus Mertayasa, 2020)](https://akpardarmaagung.ac.id)
-  4. <a id="ref-4"></a>[Universitas Brawijaya Repository (Marsum W.A., 2005)](https://ub.ac.id)
-  5. <a id="ref-5"></a>[Restaurant Operations Management: Principles and Practices - Internet Archive (Ninemeier & Hayes, 2006)](https://archive.org)
-  6. <a id="ref-6"></a>[Universitas Pendidikan Ganesha Repository (Ninemeier & Hayes Citation)](http://undiksha.ac.id)
-  7. <a id="ref-7"></a>[Peraturan Usaha Rumah Makan 1985 - Scribd (SK Menparpostel No. KM 73/PW 105/MPPT-85)](https://scribd.com)
-  8. <a id="ref-8"></a>[Operasional Tata Hidangan - IPBI Press (I Nyoman Sudiarta)](https://ipbipress.id)
-  9. <a id="ref-9"></a>[Modul Food Service 1: Pelayanan di Restoran - Politeknik Negeri Manado](https://polimdo.ac.id)
-  10. <a id="ref-10"></a>[Table Service Guide - SlideShare](https://slideshare.net)
-  11. <a id="ref-11"></a>[Restaurant Service Styles - Scribd](https://scribd.com)
-  12. <a id="ref-12"></a>[Service Styles Presentation - SlideShare](https://slideshare.net)
-  13. <a id="ref-13"></a>[Restaurant Service Styles Explained - TGP International](https://tgpinternational.com)
-  14. <a id="ref-14"></a>[Types of Waiter Service Styles - StaffAny](https://staffany.com)
-  15. <a id="ref-15"></a>[7 Main Types of F&B Service - LinkedIn](https://linkedin.com)
-
-</details>
+::: details View All References (15)
+1. <a id="ref-1"></a>[Hospitality and Restaurant Overview (Agusnawar Citation)](http://blogspot.com)
+2. <a id="ref-2"></a>[Institut Pariwisata dan Bisnis Internasional - PARIS Journal (Bagyono, 2010)](https://ipb-intl.ac.id)
+3. <a id="ref-3"></a>[Jurnal Ilmiah Akomodasi Agung - AKPAR Darma Agung (I Gede Agus Mertayasa, 2020)](https://akpardarmaagung.ac.id)
+4. <a id="ref-4"></a>[Universitas Brawijaya Repository (Marsum W.A., 2005)](https://ub.ac.id)
+5. <a id="ref-5"></a>[Restaurant Operations Management: Principles and Practices - Internet Archive (Ninemeier & Hayes, 2006)](https://archive.org)
+6. <a id="ref-6"></a>[Universitas Pendidikan Ganesha Repository (Ninemeier & Hayes Citation)](http://undiksha.ac.id)
+7. <a id="ref-7"></a>[Peraturan Usaha Rumah Makan 1985 - Scribd (SK Menparpostel No. KM 73/PW 105/MPPT-85)](https://scribd.com)
+8. <a id="ref-8"></a>[Operasional Tata Hidangan - IPBI Press (I Nyoman Sudiarta)](https://ipbipress.id)
+9. <a id="ref-9"></a>[Modul Food Service 1: Pelayanan di Restoran - Politeknik Negeri Manado](https://polimdo.ac.id)
+10. <a id="ref-10"></a>[Table Service Guide - SlideShare](https://slideshare.net)
+11. <a id="ref-11"></a>[Restaurant Service Styles - Scribd](https://scribd.com)
+12. <a id="ref-12"></a>[Service Styles Presentation - SlideShare](https://slideshare.net)
+13. <a id="ref-13"></a>[Restaurant Service Styles Explained - TGP International](https://tgpinternational.com)
+14. <a id="ref-14"></a>[Types of Waiter Service Styles - StaffAny](https://staffany.com)
+15. <a id="ref-15"></a>[7 Main Types of F&B Service - LinkedIn](https://linkedin.com)
+:::

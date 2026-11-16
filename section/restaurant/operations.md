@@ -332,11 +332,10 @@ It is the responsibility of the supervising staff to analyze the root cause of c
 
 ## References
 
-<details>
-  <summary>View All References (3)</summary>
+## References
 
-  1. <a id="ref-1"></a>[EHL Hospitality Insights – Food and Beverage Service Operations](https://ehl.edu)
-  2. <a id="ref-2"></a>[Lightspeed – Restaurant Sequence of Service Guide](https://lightspeedhq.com)
-  3. <a id="ref-3"></a>[Restaurant Operations Management: Principles and Practices - Internet Archive (Ninemeier & Hayes, 2006)](https://archive.org)
-
-</details>
+::: details View All References (3)
+1. <a id="ref-1"></a>[EHL Hospitality Insights – Food and Beverage Service Operations](https://ehl.edu)
+2. <a id="ref-2"></a>[Lightspeed – Restaurant Sequence of Service Guide](https://lightspeedhq.com)
+3. <a id="ref-3"></a>[Restaurant Operations Management: Principles and Practices - Internet Archive (Ninemeier & Hayes, 2006)](https://archive.org)
+:::
