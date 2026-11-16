@@ -4,7 +4,6 @@ import markdownSteps from 'markdown-it-steps'
 
 function mdTabsPlugin(md) {
   const COLONS = /^:{3,}/;
-  console.log('[tabs-plugin] terdaftar');
 
   function findOpening(line) {
     const m = line.replace(COLONS, '').trim().match(/^tabs(?:\s+(.+))?$/);
@@ -17,42 +16,62 @@ function mdTabsPlugin(md) {
 
   function rule(state, startLine, endLine, silent) {
     const line = state.getLines(startLine, startLine + 1, 0, true).trim();
-    if (line.indexOf(':::') === 0) console.log('[tabs-rule] cek:', JSON.stringify(line));
     const info = findOpening(line);
     if (info === null) return false;
     if (silent) return true;
 
-    console.log('[tabs-rule] BUKA tabs startLine=' + startLine + ' info=' + JSON.stringify(info));
 
     const tabs = [];
     let current = null;
-    let openTabs = 1;
+    let depth = 1;
+    let tabDepth = 0;
+    let inFence = false;
     let cur = startLine + 1;
 
     while (cur < endLine) {
       const ln = state.getLines(cur, cur + 1, 0, true).trim();
+
+      if (/^ {0,3}`{3,}/.test(ln)) {
+        if (!inFence) {
+          inFence = ln.match(/^ {0,3}(`+)/)[1].length;
+        } else {
+          const mm = ln.match(/^ {0,3}(`+)s*$/);
+          if (mm && mm[1].length >= inFence) inFence = false;
+        }
+        cur++;
+        continue;
+      }
+      if (inFence) { cur++; continue; }
+
       if (/^:{3,}$/.test(ln)) {
-        if (current) {
+        if (tabDepth > 0) {
+          tabDepth--;
+        } else if (depth > 1) {
+          depth--;
+        } else if (current) {
           current.end = cur;
           tabs.push(current);
           current = null;
         } else {
-          openTabs--;
-          if (openTabs === 0) break;
+          depth--;
+          if (depth === 0) break;
         }
       } else if (/^:{3,}/.test(ln)) {
-        if (findOpening(ln) !== null) {
-          openTabs++;
-        } else if (findTab(ln) !== null) {
+        const isTabs = findOpening(ln) !== null;
+        const isTab = findTab(ln) !== null;
+        if (isTab && tabDepth === 0 && depth === 1) {
           if (current) { current.end = cur; tabs.push(current); }
           current = { start: cur + 1, label: findTab(ln) };
+        } else if (isTabs) {
+          depth++;
+        } else if (current) {
+          tabDepth++;
         }
       }
       cur++;
     }
 
     if (current) { current.end = cur; tabs.push(current); }
-    console.log('[tabs-rule] tab ditemukan:', tabs.length, tabs.map(t => t.label).join(' | '));
 
     if (!tabs.length) return false;
 
@@ -163,6 +182,12 @@ export default defineConfig({
               { text: 'Dinner', link: '/fb/meals/dinner' }
             ]
           }
+        ]
+      },
+      {
+        text: 'Other',
+        items: [
+          { text: 'Tabs Template', link: '/other/tabs-template' }
         ]
       }
     ],
