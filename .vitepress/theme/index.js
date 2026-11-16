@@ -9,6 +9,7 @@ import './style.css'
 
 
 function initTabs(root) {
+  if (typeof document === 'undefined') return;
   const doc = root || document;
   doc.querySelectorAll('.md-tabs').forEach(el => {
     if (el.__tabsInit) return;
@@ -54,6 +55,7 @@ export default {
   },
   enhanceApp({ app, router }) {
     const boot = () => {
+      if (typeof document === 'undefined') return
       initTabs()
       const iv = setInterval(() => {
         initTabs()
