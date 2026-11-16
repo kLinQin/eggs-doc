@@ -158,7 +158,7 @@ Gunakan `useData()` dari VitePress.
 :::
 :::
 
-## 10. Callout (NOTE / TIP / IMPORTANT)
+## 10. Callout
 
 ::: tabs
 ::: tab Code
@@ -186,7 +186,7 @@ Gunakan `useData()` dari VitePress.
 :::
 :::
 
-## 11. Container VitePress (info / tip / warning / danger / details)
+## 11. Container VitePress
 
 ::: tabs
 ::: tab Code
@@ -370,7 +370,7 @@ Sumber utama [[1]](#ref-1).
 :::
 :::
 
-## 19. Code Fence (backtick 3 + highlight baris)
+## 19. Code Fence (backtick 3)
 
 ::: tabs
 ::: tab Code
@@ -390,7 +390,7 @@ console.log(sambutan);
 :::
 :::
 
-## 20. Nested Code Fence (backtick 4)
+## 20. Code Fence (backtick 4)
 
 ::: tabs
 ::: tab Code
