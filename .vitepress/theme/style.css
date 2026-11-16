@@ -267,3 +267,8 @@
     padding-right: 24px;
   }
 }
+
+/* font-size-override */
+body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
+  font-size: var(--vp-font-size-base, 16px);
+}
