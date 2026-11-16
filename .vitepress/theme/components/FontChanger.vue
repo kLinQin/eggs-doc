@@ -76,5 +76,39 @@ onMounted(() => {
 .menu li.active { color: var(--vp-c-brand-1); font-weight: 600; }
 .divider { height: 1px; background: var(--vp-c-divider); margin: 6px 0; }
 .slider-wrapper { padding: 8px 12px; }
-input[type=range] { width: 100%; cursor: pointer; }
+input[type=range] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--vp-c-divider);
+  outline: none;
+  cursor: pointer;
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--vp-c-brand-1);
+  border: 2px solid var(--vp-c-bg);
+  box-shadow: 0 0 0 1px var(--vp-c-brand-1);
+  cursor: pointer;
+}
+input[type=range]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--vp-c-bg);
+  border-radius: 50%;
+  background: var(--vp-c-brand-1);
+  box-shadow: 0 0 0 1px var(--vp-c-brand-1);
+  cursor: pointer;
+}
+input[type=range]::-moz-range-progress {
+  height: 4px;
+  border-radius: 4px;
+  background: var(--vp-c-brand-1);
+}
 </style>

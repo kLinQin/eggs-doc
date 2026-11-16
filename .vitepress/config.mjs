@@ -15,7 +15,7 @@ export default defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Section', link: '/section/restaurant/overview' },
-      { text: 'Food and Beverages', link: '/menu/food/appetizer' }
+      { text: 'Food and Beverages', link: '/fb/food/appetizer' }
     ],
     sidebar: [
       {
@@ -54,29 +54,29 @@ export default defineConfig({
             text: 'Food',
             collapsed: false,
             items: [
-              { text: 'Appetizer', link: '/menu/food/appetizer' },
-              { text: 'Soup', link: '/menu/food/soup' },
-              { text: 'Main Course', link: '/menu/food/main-course' },
-              { text: 'Dessert', link: '/menu/food/dessert' }
+              { text: 'Appetizer', link: '/fb/food/appetizer' },
+              { text: 'Soup', link: '/fb/food/soup' },
+              { text: 'Main Course', link: '/fb/food/main-course' },
+              { text: 'Dessert', link: '/fb/food/dessert' }
             ]
           },
           {
             text: 'Beverage',
             collapsed: false,
             items: [
-              { text: 'Wine', link: '/menu/beverage/wine' },
-              { text: 'Spirits', link: '/menu/beverage/spirits' },
-              { text: 'Beer & Cider', link: '/menu/beverage/beer' },
-              { text: 'Non-Alcohol', link: '/menu/beverage/non-alcohol' }
+              { text: 'Wine', link: '/fb/beverage/wine' },
+              { text: 'Spirits', link: '/fb/beverage/spirits' },
+              { text: 'Beer & Cider', link: '/fb/beverage/beer' },
+              { text: 'Non-Alcohol', link: '/fb/beverage/non-alcohol' }
             ]
           },
           {
             text: 'Meals',
             collapsed: false,
             items: [
-              { text: 'Breakfast', link: '/menu/meals/breakfast' },
-              { text: 'Lunch', link: '/menu/meals/lunch' },
-              { text: 'Dinner', link: '/menu/meals/dinner' }
+              { text: 'Breakfast', link: '/fb/meals/breakfast' },
+              { text: 'Lunch', link: '/fb/meals/lunch' },
+              { text: 'Dinner', link: '/fb/meals/dinner' }
             ]
           }
         ]

@@ -14,7 +14,7 @@ hero:
       link: /section/restaurant/overview
     - theme: alt
       text: View Menu
-      link: /menu/food/appetizer
+      link: /fb/food/appetizer
 
 features:
   - title: Section
@@ -22,5 +22,5 @@ features:
     link: /section/restaurant/overview
   - title: Food & Beverages
     details: Food, Beverage, Breakfast, Lunch, Dinner
-    link: /menu/food/appetizer
+    link: /fb/food/appetizer
 ---
