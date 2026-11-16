@@ -3,12 +3,14 @@
     "docs:dev": "vitepress dev .",
     "docs:build": "vitepress build .",
     "docs:preview": "vitepress preview .",
-    "dev": "vitepress dev .",
+    "dev": "nodemon --watch . --ignore node_modules --ignore .git --ignore .vitepress/cache --ignore .vitepress/dist --ext md,mjs,js,ts,vue,json,yml,yaml --exec \"npm run vitepress:dev\"",
     "build": "vitepress build .",
-    "preview": "vitepress preview ."
+    "preview": "vitepress preview .",
+    "vitepress:dev": "vitepress dev ."
   },
   "devDependencies": {
     "markdown-it-steps": "^0.4.0",
+    "nodemon": "^3.1.14",
     "vitepress": "^1.6.4",
     "vue": "^3.5.45"
   },
