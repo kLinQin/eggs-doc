@@ -1,5 +1,8 @@
 import { defineConfig } from 'vitepress'
 import markdownSteps from 'markdown-it-steps'
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 
 
 function mdTabsPlugin(md) {
@@ -103,6 +106,67 @@ function mdTabsPlugin(md) {
   };
   md.renderer.rules.container_md_tab_close = function () { return '</div>\n'; };
 }
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+
+function splitNum(name) {
+  const m = name.match(/^(\d+)[-_]?(.*)$/)
+  return m ? [parseInt(m[1], 10), m[2]] : [Infinity, name]
+}
+function cmp(a, b) {
+  if (a[0] !== b[0]) return a[0] - b[0]
+  return a[1] < b[1] ? -1 : a[1] > b[1] ? 1 : 0
+}
+function humanize(name) {
+  return name.replace(/[-_]+/g, ' ').replace(/\b\w/g, c => c.toUpperCase())
+}
+function readTitle(file) {
+  try {
+    const s = fs.readFileSync(file, 'utf-8')
+    const m = s.match(/^#\s+(.+?)\s*$/m)
+    return m ? m[1].trim() : null
+  } catch {
+    return null
+  }
+}
+function pageItem(abs, rel) {
+  const title = readTitle(abs) || humanize(path.basename(abs, '.md'))
+  return { text: title, link: '/' + rel.replace(/\\/g, '/').replace(/\.md$/, '') }
+}
+const SKIP_DIRS = new Set(['node_modules', 'public', '.git', '.vitepress'])
+const LABELS = { fb: 'Food and Beverages' }
+
+function buildItems(absDir, relDir) {
+  let entries = []
+  try {
+    entries = fs.readdirSync(absDir, { withFileTypes: true })
+  } catch {
+    return []
+  }
+  const dirs = entries.filter(e => e.isDirectory() && !e.name.startsWith('.') && !SKIP_DIRS.has(e.name)).map(e => e.name)
+    .sort((a, b) => cmp(splitNum(a), splitNum(b)))
+  const files = entries.filter(e => e.isFile() && e.name.endsWith('.md')).map(e => e.name)
+    .sort((a, b) => cmp(splitNum(a), splitNum(b)))
+  const items = []
+  for (const d of dirs) {
+    const children = buildItems(path.join(absDir, d), path.join(relDir, d))
+    items.push({ text: humanize(d), collapsed: false, items: children })
+  }
+  for (const f of files) {
+    items.push(pageItem(path.join(absDir, f), path.join(relDir, f)))
+  }
+  return items
+}
+
+function buildSidebar(root) {
+  const dirs = fs.readdirSync(root, { withFileTypes: true })
+    .filter(e => e.isDirectory() && !e.name.startsWith('.') && !SKIP_DIRS.has(e.name))
+    .map(e => e.name).sort((a, b) => cmp(splitNum(a), splitNum(b)))
+  return dirs.map(d => ({
+    text: LABELS[d] || humanize(d),
+    items: buildItems(path.join(root, d), d)
+  }))
+}
+
 export default defineConfig({
   head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]],
   markdown: {
@@ -120,77 +184,8 @@ export default defineConfig({
       { text: 'Section', link: '/section/restaurant/overview' },
       { text: 'Food and Beverages', link: '/fb/food/appetizer' }
     ],
-    sidebar: [
-      {
-        text: 'Section',
-        items: [
-          {
-            text: 'Restaurant',
-            collapsed: false,
-            items: [
-              { text: 'Overview', link: '/section/restaurant/overview' },
-              { text: 'Operations', link: '/section/restaurant/operations' }
-            ]
-          },
-          {
-            text: 'Banquet',
-            collapsed: false,
-            items: [
-              { text: 'Overview', link: '/section/banquet/overview' },
-              { text: 'Operations', link: '/section/banquet/operations' }
-            ]
-          },
-          {
-            text: 'Bar',
-            collapsed: false,
-            items: [
-              { text: 'Overview', link: '/section/bar/overview' },
-              { text: 'Operations', link: '/section/bar/operations' }
-            ]
-          }
-        ]
-      },
-      {
-        text: 'Food and Beverages',
-        items: [
-          {
-            text: 'Food',
-            collapsed: false,
-            items: [
-              { text: 'Appetizer', link: '/fb/food/appetizer' },
-              { text: 'Soup', link: '/fb/food/soup' },
-              { text: 'Main Course', link: '/fb/food/main-course' },
-              { text: 'Dessert', link: '/fb/food/dessert' }
-            ]
-          },
-          {
-            text: 'Beverage',
-            collapsed: false,
-            items: [
-              { text: 'Wine', link: '/fb/beverage/wine' },
-              { text: 'Spirits', link: '/fb/beverage/spirits' },
-              { text: 'Beer & Cider', link: '/fb/beverage/beer' },
-              { text: 'Non-Alcohol', link: '/fb/beverage/non-alcohol' }
-            ]
-          },
-          {
-            text: 'Meals',
-            collapsed: false,
-            items: [
-              { text: 'Breakfast', link: '/fb/meals/breakfast' },
-              { text: 'Lunch', link: '/fb/meals/lunch' },
-              { text: 'Dinner', link: '/fb/meals/dinner' }
-            ]
-          }
-        ]
-      },
-      {
-        text: 'Other',
-        items: [
-          { text: 'Tabs Template', link: '/other/tabs-template' }
-        ]
-      }
-    ],
+    sidebar: buildSidebar(ROOT),
+
     socialLinks: [
       { icon: 'github', link: 'https://github.com/kLinQin/eggs-doc' }
     ]
