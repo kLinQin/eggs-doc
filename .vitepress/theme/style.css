@@ -473,3 +473,8 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
 .custom-block.details > ol li {
   padding-left: 4px !important;
 }
+
+/* bullet-theme-color */
+.vp-doc ul > li::marker {
+  color: var(--vp-c-brand-1) !important;
+}

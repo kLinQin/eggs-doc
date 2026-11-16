@@ -2,6 +2,7 @@ import { defineConfig } from 'vitepress'
 import markdownSteps from 'markdown-it-steps'
 
 export default defineConfig({
+  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]],
   markdown: {
     config: (md) => {
       md.use(markdownSteps)
