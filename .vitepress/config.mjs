@@ -239,8 +239,11 @@ export default defineConfig({
       text: 'Edit this page'
     },
     lastUpdated: true,
-    localSearch: {
-      details: true
+    search: {
+      provider: 'local',
+      options: {
+        detailedView: true
+      }
     },
 
 
