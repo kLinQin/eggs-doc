@@ -592,3 +592,14 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
 .md-tabs-panel > p:last-child {
   margin-bottom: 0;
 }
+
+/* mobile-outline-gap-fix */
+.VPLocalNavOutlineDropdown .items {
+  gap: 0;
+}
+.VPLocalNavOutlineDropdown .items .header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  box-shadow: 0 1px 0 var(--vp-c-divider);
+}
