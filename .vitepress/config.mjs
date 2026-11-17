@@ -239,6 +239,7 @@ export default defineConfig({
       text: 'Edit this page'
     },
     lastUpdated: true,
+    outline: [2, 3],
     search: {
       provider: 'local',
       options: {
