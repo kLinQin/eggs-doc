@@ -510,10 +510,20 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
 }
 .md-tabs-nav {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 6px;
   padding-bottom: 8px;
   border-bottom: 1px solid var(--vp-c-divider);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 767px) {
+  .md-tabs-btn {
+    padding: 5px 10px;
+    font-size: 13px;
+    flex-shrink: 0;
+  }
 }
 .md-tabs-btn {
   appearance: none;
