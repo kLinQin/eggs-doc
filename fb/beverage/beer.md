@@ -279,7 +279,7 @@ These beers combine characteristics of ales and lagers or incorporate unique ing
 
 Beer brewing is an ancient craft, perfected over centuries to produce the wide variety of beers we enjoy today. The process of making beer involves converting grains into sugars, which are then fermented by yeast to create alcohol. Understanding the steps behind this process can give you a deeper appreciation for every sip.
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/How-Beer-is-Made-step-by-step-process.webp" alt="How Beer is Made step by step process">
+![How Beer is Made step by step process](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/How-Beer-is-Made-step-by-step-process.webp)
 
 ## Beer Ingredients
 
@@ -290,17 +290,17 @@ Beer is created with just four primary ingredients, but their combination produc
 - **Hops** The flowers that give beer its bitterness, balancing the sweetness of the malt; they also add aroma and flavour.
 - **Yeast** The microorganism that ferments the sugars in malt into alcohol and carbon dioxide.
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/ingrediant-in-beer-production.webp" alt="Infographic key ingredients in beer production">
+![Infographic key ingredients in beer production](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/ingrediant-in-beer-production.webp)
 
 ## Brewing Process
 
 Beer brewing is a carefully orchestrated process that turns simple ingredients like grains, water, hops, and yeast into a beverage enjoyed worldwide.
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/infographic-stages-of-beer-making-process.webp" alt="Infographic stages of beer making process">
+![Infographic stages of beer making process](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/infographic-stages-of-beer-making-process.webp)
 
 ### Step 1: Malting
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Malting-2.webp" alt="Step 1 Malting">
+![Step 1 Malting](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Malting-2.webp)
 
 Malting is the first crucial step in the brewing process. It begins with selecting barley or other grains, which are soaked in water to initiate germination. During germination, the grain's enzymes break down the stored starches into fermentable sugars this is pivotal because those sugars are what yeast will later convert into alcohol. After germination, the grains are dried in a kiln to halt the process. The degree of drying or roasting greatly impacts the flavour profile and colour of the malt: lightly kilned malts produce pale, crisp beers, while heavily roasted malts result in darker beers with richer, more complex flavours.
 
@@ -314,7 +314,7 @@ Essential stages:
 
 ### Step 2: Milling
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Milling.webp" alt="Step 2 Milling">
+![Step 2 Milling](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Milling.webp)
 
 Once malting is complete, the malted grains are milled or crushed to break open the grain husks. This increases the surface area of the malt, allowing more efficient sugar extraction during the mashing phase. The resulting ground-up grains are referred to as "grist." The degree of milling is crucial: overly coarse milling can result in poor sugar extraction, while overly fine milling may lead to a thick mash that's difficult to process.
 
@@ -328,7 +328,7 @@ Essential stages:
 
 ### Step 3: Mashing
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Mashing.webp" alt="Step 3 Mashing">
+![Step 3 Mashing](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Mashing.webp)
 
 Mashing involves combining the grist with hot water in a mash tun, allowing the enzymes from the malt to further break down the starches into fermentable sugars. The water temperature is critical, typically ranging between 60–70°C (140–158°F). Lower temperatures favour enzyme activity that results in a drier, lighter beer, while higher temperatures yield more complex sugars, creating fuller-bodied, sweeter beers. The result is a sugary liquid known as "wort."
 
@@ -342,7 +342,7 @@ Essential stages:
 
 ### Step 4: Lautering
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Lautering.webp" alt="Step 4 Lautering">
+![Step 4 Lautering](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Lautering.webp)
 
 Lautering separates the wort (the liquid extracted during mashing) from the solid grain particles. This occurs in a lauter tun, where the mash is filtered through a bed of spent grains. Hot water, called "sparge water," is often sprayed over the grain bed to rinse out any remaining sugars. This step is critical for maximising sugar extraction, which determines the beer's alcohol content. Once complete, the clear, sweet wort is transferred to the next stage for boiling.
 
@@ -356,7 +356,7 @@ Essential stages:
 
 ### Step 5: Boiling and Hopping
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/How-Beer-is-Made-Step-5-Boiling-and-Hopping.webp" alt="Step 5 Boiling and Hopping">
+![Step 5 Boiling and Hopping](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/How-Beer-is-Made-Step-5-Boiling-and-Hopping.webp)
 
 The wort is boiled for 60 to 90 minutes, primarily to sterilise the liquid and extract bitterness from the hops. The timing of hop additions during the boil affects the final product: hops added early contribute more bitterness, while hops added later enhance flavour and aroma. Boiling also evaporates unwanted volatile compounds, concentrating the flavours in the wort. The bitterness level, measured in IBUs (International Bitterness Units), is controlled by the amount and timing of hop additions.
 
@@ -370,7 +370,7 @@ Essential stages:
 
 ### Step 6: Fermentation
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Fermentation.webp" alt="Step 6 Fermentation">
+![Step 6 Fermentation](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Fermentation.webp)
 
 After boiling, the wort is rapidly cooled and transferred to a fermentation tank, where yeast is added. Yeast consumes the sugars in the wort and produces alcohol and carbon dioxide. Fermentation can last from a few days to several weeks, depending on the yeast strain and desired beer style. Ale yeasts, which ferment at warmer temperatures, produce fruity and complex flavours, while lager yeasts ferment at cooler temperatures for cleaner, crisper beers.
 
@@ -384,7 +384,7 @@ Essential stages:
 
 ### Step 7: Maturing
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Maturing.webp" alt="Step 7 Maturing">
+![Step 7 Maturing](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Maturing.webp)
 
 After fermentation, the beer undergoes a maturation or conditioning phase, where it ages to develop its flavour profile and clarity. Some beers, such as lagers, require extended conditioning at cold temperatures, while ales may mature more quickly at warmer temperatures. This stage also allows any remaining yeast and sediment to settle, resulting in a clearer beer. Dry-hopping adding hops during maturation can enhance the beer's aroma without adding bitterness.
 
@@ -398,7 +398,7 @@ Essential stages:
 
 ### Step 8: Packaging
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Packaging.webp" alt="Step 8 Packaging">
+![Step 8 Packaging](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Packaging.webp)
 
 The final step in beer production is packaging bottled, canned, or kegged. Beer must be handled with care to preserve its freshness and carbonation. Some beers may undergo pasteurisation to extend shelf life, while others are left unpasteurised for a fresher taste. Cans are becoming more popular among craft brewers because they offer better protection against light and oxygen, both of which can degrade the beer's flavour over time.
 
@@ -434,13 +434,13 @@ Proper glassware can enhance a beer's aroma, retain a frothy head, and maintain 
 
 By matching the glass to the beer, drinkers can fully appreciate the craft and complexity of each brew. Below are 15 different types of beer glasses, with the ideal beer-style pairing, size, and purpose of each.
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/type-of-beer-glasses.jpg" alt="Types of beer glasses">
+![Types of beer glasses](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/type-of-beer-glasses.jpg)
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Ideal-Beer-Styles-The-Pilsner-glass-is-perfect-for-light-golden-beers-1.webp" alt="Different types of beer glasses: size, styles, and pairing">
+![Different types of beer glasses: size, styles, and pairing](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Ideal-Beer-Styles-The-Pilsner-glass-is-perfect-for-light-golden-beers-1.webp)
 
 ### 1. Pilsner Glass
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Pilsner-Glass.webp" alt="Pilsner Glass">
+![Pilsner Glass](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Pilsner-Glass.webp)
 
 The Pilsner glass has its roots in the Czech Republic, where Pilsners originated. These crisp, golden beers deserved a vessel that would show off their bright color and effervescence.
 
@@ -456,7 +456,7 @@ The glass was designed to do just that. Its tall, slender body offers a perfect 
 
 ### 2. Weizen Glass
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Weizen-Glass.webp" alt="Weizen Glass">
+![Weizen Glass](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Weizen-Glass.webp)
 
 In Germany, wheat beers such as Hefeweizens and Dunkelweizens have long been popular. To honour the distinctive qualities of these beers, the Weizen glass was created.
 
@@ -472,7 +472,7 @@ This glass's curvaceous shape helps capture the rich, frothy foam that wheat bee
 
 ### 3. Nonic Pint Glass
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Nonic-Pint-Glass-1024x683.webp" alt="Nonic Pint Glass">
+![Nonic Pint Glass](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Nonic-Pint-Glass-1024x683.webp)
 
 The Nonic pint glass is an evolution of the British pint glass. It was designed for practicality: the bulge near the top prevents chipping, making it ideal for heavy use in busy pubs.
 
@@ -488,7 +488,7 @@ The bulge also makes the glass easier to stack and grip, preventing spills.
 
 ### 4. Tulip Glass
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Tulip-Glass-1024x683.webp" alt="Tulip Glass">
+![Tulip Glass](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Tulip-Glass-1024x683.webp)
 
 Belgium is home to some of the world's most flavorful ales, and the tulip glass is crafted specifically to enhance these bold brews.
 
@@ -504,7 +504,7 @@ The glass's tulip-shaped bowl helps capture and concentrate aromas, while the fl
 
 ### 5. Goblet/Chalice
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/GobletChalice-1024x683.webp" alt="Goblet/Chalice">
+![Goblet/Chalice](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/GobletChalice-1024x683.webp)
 
 Historically used in monasteries for sipping strong ales, the goblet (or chalice) is ideal for high-ABV beers. Its wide, shallow bowl allows for swirling, encouraging the release of deep, complex aromas.
 
@@ -520,7 +520,7 @@ The goblet's sturdy design and large capacity make it suitable for heavy, boozy 
 
 ### 6. Beer Mug/Stein
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Beer-MugStein-1024x683.webp" alt="Beer Mug/Stein">
+![Beer Mug/Stein](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Beer-MugStein-1024x683.webp)
 
 The beer mug, or stein, is a traditional glass often used for drinking German beers. Its thick walls keep the beer cold, while the handle allows drinkers to avoid warming the beer with their hands.
 
@@ -536,7 +536,7 @@ Some steins also come with a lid, which was originally designed to keep bugs and
 
 ### 7. IPA Glass
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/IPA-Glass-1024x683.webp" alt="IPA Glass">
+![IPA Glass](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/IPA-Glass-1024x683.webp)
 
 As the popularity of hop-forward beers like IPAs has grown, so too has the need for a glass that enhances hop aromas.
 
@@ -552,7 +552,7 @@ The IPA glass features ridges at the base that increase carbonation, while the n
 
 ### 8. Snifter
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Snifter-1024x683.webp" alt="Snifter">
+![Snifter](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Snifter-1024x683.webp)
 
 Originally created for brandy, the snifter glass has found a place in the world of beer, particularly for rich, aromatic styles like barleywines and imperial stouts. The deep bowl traps vapours, allowing drinkers to fully experience the beer's complex aromas.
 
@@ -566,7 +566,7 @@ Originally created for brandy, the snifter glass has found a place in the world 
 
 ### 9. Stange
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Stange-1024x683.webp" alt="Stange">
+![Stange](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Stange-1024x683.webp)
 
 The Stange glass is a slim, cylindrical glass traditionally used in Germany for delicate beers like Kölsch, Gose, and Altbier. Its narrow profile helps preserve carbonation and concentrate the subtle flavors of these light, refreshing beers.
 
@@ -580,7 +580,7 @@ The Stange glass is a slim, cylindrical glass traditionally used in Germany for 
 
 ### 10. Teku Glass
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Teku-Glass-1024x683.webp" alt="Teku Glass">
+![Teku Glass](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Teku-Glass-1024x683.webp)
 
 Designed in Italy for beer enthusiasts, the Teku glass is a versatile, angular glass that enhances the aromas and flavours of almost any beer style.
 
@@ -596,7 +596,7 @@ Its distinctive shape allows for swirling, which releases complex aromas, while 
 
 ### 11. Tumbler: Casual and Durable
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Tumbler-Casual-and-Durable-1024x683.webp" alt="Tumbler Casual and Durable">
+![Tumbler Casual and Durable](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Tumbler-Casual-and-Durable-1024x683.webp)
 
 The tumbler is a simple, no-nonsense glass designed for casual beer drinking. It's durable and easy to handle, making it a practical choice for everyday use.
 
@@ -612,7 +612,7 @@ While it may not enhance aromas or flavours like some of the more specialised gl
 
 ### 12. Thistle Glass
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Thistle-Glass-1024x683.webp" alt="Thistle Glass">
+![Thistle Glass](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Thistle-Glass-1024x683.webp)
 
 The Thistle glass takes its name and shape from Scotland's national flower, the thistle, and it is traditionally used for Scotch ales.
 
@@ -628,7 +628,7 @@ These ales are rich, malty, and often high in alcohol, and the Thistle glass's d
 
 ### 13. Stout Glass
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Stout-Glass-1024x683.webp" alt="Stout Glass">
+![Stout Glass](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Stout-Glass-1024x683.webp)
 
 The stout glass is specially designed to enhance the thick, creamy nature of stouts and porters. Its wide opening supports a generous, creamy head, while the bowl shape allows the complex roasted and chocolatey flavours of stouts to shine through.
 
@@ -642,7 +642,7 @@ The stout glass is specially designed to enhance the thick, creamy nature of sto
 
 ### 14. Beer Boot (Das Boot)
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Beer-Boot-Das-Boot-1024x683.webp" alt="Beer Boot (Das Boot)">
+![Beer Boot (Das Boot)](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Beer-Boot-Das-Boot-1024x683.webp)
 
 The Beer Boot, or "Das Boot," is a novelty glass traditionally used in German beer halls. Shaped like a boot, this glass is often used for celebratory occasions and is meant to be shared among friends. It's large in size, often holding between 1 to 2 litres of beer, making it a symbol of conviviality and fun.
 
@@ -656,7 +656,7 @@ The Beer Boot, or "Das Boot," is a novelty glass traditionally used in German be
 
 ### 15. Tester (Tasting Glass)
 
-<img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Tester-Tasting-Glass-1024x683.webp" alt="Tester (Tasting Glass)">
+![Tester (Tasting Glass)](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Tester-Tasting-Glass-1024x683.webp)
 
 Tasting glasses, also known as testers, are small, versatile glasses designed for sampling a variety of beers in small amounts. These glasses are a staple at beer festivals, tasting events, and breweries, allowing drinkers to explore different styles without committing to a full glass.
 

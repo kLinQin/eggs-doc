@@ -1,4 +1,4 @@
-# Wine Types
+# Wine
 
 > [!NOTE] Wine has played a significant role in human history for thousands of years, shaping cultures, traditions, and social gatherings across the globe. From ancient civilizations in Mesopotamia and Egypt to the renowned vineyards of France and Italy, wine has been more than just a beverage — it has been a symbol of celebration, spirituality, and refinement.
 
