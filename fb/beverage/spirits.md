@@ -32,7 +32,7 @@ A blend of different whiskies, often combining malt and grain whiskies for a bal
 
 #### 3. Grain
 
-![grain](https://dam.mediacorp.sg/image/upload/s--rs64yAhM--/c_fill,g_center,h_598,w_747/f_auto,q_auto/v1/mediacorp/cna/image/2023/03/27/hero_fuji-single-blended-japanese-whisky.jpg?itok=yKZHk7Ob)
+![Fuji](/images/fuji.jpg)
 
 Made from malted barley, often combined with other cereals such as corn, wheat, or rye. Usually lighter in character.
 
