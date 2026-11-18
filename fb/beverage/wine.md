@@ -34,7 +34,7 @@ These wines are naturally sweet, either from the grape's sugar or fermentation t
 ## 1. Red Wines
 Red wines are made from dark-coloured grapes with extended skin contact, resulting in deep colour, bold tannins, and complex flavours. Varieties like Cabernet Sauvignon, Merlot, and Pinot Noir range from full-bodied to light, offering notes of dark berries, spices, and earthy undertones. Their ageing potential and diverse profiles make them a favourite among wine lovers.
 
-### Notable Red Wine Varieties
+### Red Wine Varieties
 
 #### Cabernet Sauvignon
 A bold, full-bodied red wine with dark fruit flavours and firm tannins, making it ideal for aging. It is one of the most widely grown grape varieties, known for its structure and depth.
@@ -147,7 +147,7 @@ Known for its bold fruit flavours and high alcohol content, Grenache is a dry re
 ## 2. White Wines
 White wines are made from either white or red grapes, but the skins are removed early in the process, resulting in a pale colour and crisp profile. Varieties like Chardonnay, Sauvignon Blanc, and Riesling range from light and citrusy to rich and aromatic.
 
-### Notable White Wine Varieties
+### White Wine Varieties
 
 #### Chardonnay
 A versatile white wine ranging from crisp and citrusy to rich and buttery, depending on region and winemaking style. Unoaked Chardonnay (e.g., Chablis) is fresh and mineral-driven; oaked versions (e.g., California) are creamy and full-bodied.
@@ -254,7 +254,7 @@ An aromatic white wine known for its naturally sweet, fruity flavours and floral
 ## 3. Rosé Wines
 Rosé wines are made by allowing limited contact with red grape skins, giving them a delicate pink hue and a refreshing profile. They balance the fruitiness of red wines with the crispness of whites, offering flavours ranging from strawberry and citrus to floral and herbal notes.
 
-### Popular Rosé Wine Styles
+### Rosé Wine Styles
 
 #### Provence Rosé
 A dry, light-bodied rosé with delicate floral and citrus notes, known for its elegance and refreshing character. Produced primarily in Provence, France, it is the benchmark for high-quality rosé.
@@ -287,7 +287,7 @@ A semi-sweet to sweet rosé with bright fruit flavours and a smooth, easy-drinki
 ## 4. Sparkling Wines
 Sparkling wines are fizzy, refreshing, and perfect for celebrations. Made using traditional (Champagne) or tank (Prosecco) methods, they range from dry to sweet with vibrant acidity and fine bubbles.
 
-### Notable Types of Sparkling Wines
+### Types of Sparkling Wines
 
 #### Champagne
 A luxurious sparkling wine known for its fine bubbles, crisp acidity, and complex flavours. It undergoes traditional bottle fermentation. Only wines from the Champagne region of France can be labeled as Champagne.
@@ -334,7 +334,7 @@ A crisp and dry Spanish sparkling wine made using the traditional method, simila
 ## 5. Fortified Wines
 Fortified wines are rich, flavorful wines with added grape spirits (usually brandy) to enhance alcohol content and longevity. Styles like Port, Sherry, and Madeira range from dry to sweet, offering deep complexity and bold flavours.
 
-### Popular Styles of Fortified Wines
+### Styles of Fortified Wines
 
 #### Port
 A rich, sweet, and full-bodied fortified wine from Portugal, traditionally enjoyed as a dessert wine. It comes in various styles, including Ruby, Tawny, and Vintage Port.
@@ -381,7 +381,7 @@ A fortified wine from Portugal's Madeira Islands, known for its longevity and co
 ## 6. Dessert Wines
 Dessert wines are lusciously sweet wines made from late-harvested, botrytized, or frozen grapes, offering intense flavours and rich textures. They can be still, sparkling, or fortified.
 
-### Popular Styles of Dessert Wines
+### Styles of Dessert Wines
 
 #### Sauternes
 A luxurious, golden-hued French dessert wine made from botrytized grapes, resulting in intense sweetness and complexity.
@@ -409,22 +409,29 @@ A historic Hungarian dessert wine made from Furmint grapes affected by noble rot
 | Key Regions | Tokaj (Hungary) |
 | Other Notes | Classified by sweetness level (Puttonyos), ranging from mildly sweet to extremely rich and syrupy |
 
-## Factors Wine Profiles
-1. **Grape Variety** – The type of grape significantly impacts a wine's flavour and structure.
-2. **Terroir** – A combination of soil, climate, and location, affecting the taste of wine.
+## Wine Factors
+1. **Grape Variety**   
+The type of grape significantly impacts a wine's flavour and structure.
+2. **Terroir**   
+A combination of soil, climate, and location, affecting the taste of wine.
 3. **Winemaking Techniques**
-   - **Fermentation** – impacts acidity, alcohol, and flavour.
-   - **Ageing** – oak barrels add complexity, while stainless steel preserves freshness.
+   - **Fermentation**: impacts acidity, alcohol, and flavour.
+   - **Ageing**: oak barrels add complexity, while stainless steel preserves freshness.
 
 ## Wine and Food Pairing
 1. **Complementary Pairings**
    - Rich meats with full-bodied reds (e.g., Cabernet Sauvignon & steak).
    - Light dishes with crisp whites (e.g., Sauvignon Blanc & seafood).
-2. **Contrasting Pairings** – Sweet wines with spicy food (e.g., Riesling & Thai cuisine).
+2. **Contrasting Pairings**: Sweet wines with spicy food (e.g., Riesling & Thai cuisine).
 
 ## Taste Wine
-1. **Look** – observe colour and clarity.
-2. **Swirl** – aerates the wine, releasing aromas.
-3. **Smell** – identify fruit, floral, and spice notes.
-4. **Sip** – assess sweetness, acidity, tannins, and body.
-5. **Savor** – note the length of the finish.
+1. **Look**   
+observe colour and clarity.
+2. **Swirl**   
+aerates the wine, releasing aromas.
+3. **Smell**   
+identify fruit, floral, and spice notes.
+4. **Sip**   
+assess sweetness, acidity, tannins, and body.
+5. **Savor**   
+note the length of the finish.

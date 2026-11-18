@@ -1,4 +1,4 @@
-# Different Types of Beer
+# Beer
 
 Beer, one of the world's oldest and most widely consumed alcoholic beverages, comes in a vast variety of styles and flavours. Understanding the different types of beer can be a daunting task, but once you get the basics, it's easier to navigate the world of craft beers and international brews.
 
@@ -12,17 +12,17 @@ Beer is typically divided into two main categories: **Ales** and **Lagers**. All
 ::: tab Ales (Top-Fermenting)
 **Fermentation Process**
 
-Brewed using top-fermenting yeast (*Saccharomyces cerevisiae*) at warmer temperatures (60–72°F / 15–22°C). The yeast rises to the top during fermentation, and the process occurs relatively quickly, usually in a few days. Warmer temperatures promote esters and phenols — fruity and spicy flavours.
+Brewed using top-fermenting yeast (*Saccharomyces cerevisiae*) at warmer temperatures (60–72°F / 15–22°C). The yeast rises to the top during fermentation, and the process occurs relatively quickly, usually in a few days. Warmer temperatures promote esters and phenols fruity and spicy flavours.
 
 **Flavour Profile**
 
-Complex and bold — often fruity, spicy, and malty, with a wide range from bitter to sweet. Common styles: Pale Ale, IPA, Stout, and Porter.
+Complex and bold often fruity, spicy, and malty, with a wide range from bitter to sweet. Common styles: Pale Ale, IPA, Stout, and Porter.
 :::
 
 ::: tab Lagers (Bottom-Fermenting)
 **Fermentation Process**
 
-Brewed with bottom-fermenting yeast (*Saccharomyces pastorianus*) at cooler temperatures (45–55°F / 7–13°C). The yeast settles at the bottom of the fermentation vessel, and the process takes longer — sometimes weeks or months. The cooler temperature yields a cleaner, crisper beer with fewer esters and phenols.
+Brewed with bottom-fermenting yeast (*Saccharomyces pastorianus*) at cooler temperatures (45–55°F / 7–13°C). The yeast settles at the bottom of the fermentation vessel, and the process takes longer sometimes weeks or months. The cooler temperature yields a cleaner, crisper beer with fewer esters and phenols.
 
 **Flavour Profile**
 
@@ -30,7 +30,7 @@ Generally smooth, crisp, and refreshing, with subtle malt and hop balances for a
 :::
 
 ::: tab Hybrid Styles & Specialty Beers
-In addition to ales and lagers, there are hybrid styles like **Kölsch** and **Altbier**, which combine characteristics of both categories. Specialty beers — such as Sour Beers and Wheat Beers — also provide distinct flavours for more adventurous drinkers.
+In addition to ales and lagers, there are hybrid styles like **Kölsch** and **Altbier**, which combine characteristics of both categories. Specialty beers such as Sour Beers and Wheat Beers also provide distinct flavours for more adventurous drinkers.
 :::
 :::
 
@@ -254,26 +254,26 @@ A broad style that utilises wild yeast strains, often resulting in funky, sour, 
 These beers combine characteristics of ales and lagers or incorporate unique ingredients and brewing techniques.
 
 > [!NOTE] Specialty Beers
-> Brewed with unique ingredients, techniques, or flavourings — unusual grains, fruits, spices, or barrel aging with specific wood types. They often highlight seasonal ingredients or themes and may be one-time releases or limited-edition lineups.
+> Brewed with unique ingredients, techniques, or flavourings unusual grains, fruits, spices, or barrel aging with specific wood types. They often highlight seasonal ingredients or themes and may be one-time releases or limited-edition lineups.
 
 > [!NOTE] Hybrid Beers
 > Combine elements from different beer styles, merging ales and lagers or mixing sour and sweet flavours. They may utilise various fermentation techniques, such as blending traditional brewing methods with wild yeast strains. Examples include **Sour IPAs** (hoppy bitterness + tartness) and lagers fermented at higher temperatures.
 
 ### Specialty Beer Styles
 
-- **Imperial Stouts** — Rich, dark beers with high alcohol content, often featuring chocolate, coffee, and dark fruits. *(Examples: Founders KBS, Goose Island Bourbon County Stout)*
-- **Fruit Beers** — Brewed with real fruits or fruit flavours, enhancing aroma and taste with sweetness or tartness. *(Examples: Lindemans Framboise, Dogfish Head Aprihop)*
-- **Barrel-Aged Beers** — Aged in wooden barrels (often bourbon or wine barrels), imparting unique flavours from the wood and previous contents. *(Examples: Firestone Walker Parabola, The Bruery's Black Tuesday)*
-- **Spiced and Herb Beers** — Brewed with spices, herbs, or botanicals adding complexity and unique flavour profiles. *(Examples: Allagash White, Dogfish Head's Raison D'Extra)*
-- **Saison/Farmhouse Ales** — Rustic, often fruity and spicy beers traditionally brewed in farmhouse settings, typically with a dry finish. *(Examples: Saison Dupont, Boulevard Tank 7)*
+- **Imperial Stouts** Rich, dark beers with high alcohol content, often featuring chocolate, coffee, and dark fruits. *(Examples: Founders KBS, Goose Island Bourbon County Stout)*
+- **Fruit Beers** Brewed with real fruits or fruit flavours, enhancing aroma and taste with sweetness or tartness. *(Examples: Lindemans Framboise, Dogfish Head Aprihop)*
+- **Barrel-Aged Beers** Aged in wooden barrels (often bourbon or wine barrels), imparting unique flavours from the wood and previous contents. *(Examples: Firestone Walker Parabola, The Bruery's Black Tuesday)*
+- **Spiced and Herb Beers** Brewed with spices, herbs, or botanicals adding complexity and unique flavour profiles. *(Examples: Allagash White, Dogfish Head's Raison D'Extra)*
+- **Saison/Farmhouse Ales** Rustic, often fruity and spicy beers traditionally brewed in farmhouse settings, typically with a dry finish. *(Examples: Saison Dupont, Boulevard Tank 7)*
 
 ### Hybrid Beer Styles
 
-- **Sour IPA** — Combination of hoppy IPA and tart sour ale — bitterness of hops alongside refreshing sourness. *(Examples: Dogfish Head's SeaQuench Ale, The Bruery's Frucht series)*
-- **Gose** — Traditional German sour wheat beer, slightly salty, often brewed with coriander and salt, sometimes with fruit. *(Examples: Westbrook Gose, Anderson Valley Gose)*
-- **Lambic** — Belgian-style beer that is spontaneously fermented, often blended with fruit. *(Examples: Cantillon Kriek, Boon Oude Geuze)*
-- **Berliner Weisse** — Low-alcohol, cloudy sour wheat beer from Germany, often served with flavoured syrups. *(Examples: Berliner Kindl Weisse, 1809 Berliner Weisse)*
-- **American Wild Ale** — Incorporates wild yeast strains (like *Brettanomyces*), often tart or funky, with various adjuncts. *(Examples: Russian River Consecration, The Bruery's Tart of Darkness)*
+- **Sour IPA** Combination of hoppy IPA and tart sour ale bitterness of hops alongside refreshing sourness. *(Examples: Dogfish Head's SeaQuench Ale, The Bruery's Frucht series)*
+- **Gose** Traditional German sour wheat beer, slightly salty, often brewed with coriander and salt, sometimes with fruit. *(Examples: Westbrook Gose, Anderson Valley Gose)*
+- **Lambic** Belgian-style beer that is spontaneously fermented, often blended with fruit. *(Examples: Cantillon Kriek, Boon Oude Geuze)*
+- **Berliner Weisse** Low-alcohol, cloudy sour wheat beer from Germany, often served with flavoured syrups. *(Examples: Berliner Kindl Weisse, 1809 Berliner Weisse)*
+- **American Wild Ale** Incorporates wild yeast strains (like *Brettanomyces*), often tart or funky, with various adjuncts. *(Examples: Russian River Consecration, The Bruery's Tart of Darkness)*
 
 ## How Beer is Made
 
@@ -285,10 +285,10 @@ Beer brewing is an ancient craft, perfected over centuries to produce the wide v
 
 Beer is created with just four primary ingredients, but their combination produces endless flavour possibilities.
 
-- **Water** — Makes up about 90% of beer; its mineral content influences the flavour and brewing characteristics.
-- **Malt** — Malted barley is the most common grain used in brewing, providing the sugars needed for fermentation.
-- **Hops** — The flowers that give beer its bitterness, balancing the sweetness of the malt; they also add aroma and flavour.
-- **Yeast** — The microorganism that ferments the sugars in malt into alcohol and carbon dioxide.
+- **Water** Makes up about 90% of beer; its mineral content influences the flavour and brewing characteristics.
+- **Malt** Malted barley is the most common grain used in brewing, providing the sugars needed for fermentation.
+- **Hops** The flowers that give beer its bitterness, balancing the sweetness of the malt; they also add aroma and flavour.
+- **Yeast** The microorganism that ferments the sugars in malt into alcohol and carbon dioxide.
 
 <img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/ingrediant-in-beer-production.webp" alt="Infographic key ingredients in beer production">
 
@@ -302,7 +302,7 @@ Beer brewing is a carefully orchestrated process that turns simple ingredients l
 
 <img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Malting-2.webp" alt="Step 1 Malting">
 
-Malting is the first crucial step in the brewing process. It begins with selecting barley or other grains, which are soaked in water to initiate germination. During germination, the grain's enzymes break down the stored starches into fermentable sugars — this is pivotal because those sugars are what yeast will later convert into alcohol. After germination, the grains are dried in a kiln to halt the process. The degree of drying or roasting greatly impacts the flavour profile and colour of the malt: lightly kilned malts produce pale, crisp beers, while heavily roasted malts result in darker beers with richer, more complex flavours.
+Malting is the first crucial step in the brewing process. It begins with selecting barley or other grains, which are soaked in water to initiate germination. During germination, the grain's enzymes break down the stored starches into fermentable sugars this is pivotal because those sugars are what yeast will later convert into alcohol. After germination, the grains are dried in a kiln to halt the process. The degree of drying or roasting greatly impacts the flavour profile and colour of the malt: lightly kilned malts produce pale, crisp beers, while heavily roasted malts result in darker beers with richer, more complex flavours.
 
 Essential stages:
 - **Steeping:** Barley is soaked in water for 2–3 days, raising its moisture content to around 45%.
@@ -386,7 +386,7 @@ Essential stages:
 
 <img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Maturing.webp" alt="Step 7 Maturing">
 
-After fermentation, the beer undergoes a maturation or conditioning phase, where it ages to develop its flavour profile and clarity. Some beers, such as lagers, require extended conditioning at cold temperatures, while ales may mature more quickly at warmer temperatures. This stage also allows any remaining yeast and sediment to settle, resulting in a clearer beer. Dry-hopping — adding hops during maturation — can enhance the beer's aroma without adding bitterness.
+After fermentation, the beer undergoes a maturation or conditioning phase, where it ages to develop its flavour profile and clarity. Some beers, such as lagers, require extended conditioning at cold temperatures, while ales may mature more quickly at warmer temperatures. This stage also allows any remaining yeast and sediment to settle, resulting in a clearer beer. Dry-hopping adding hops during maturation can enhance the beer's aroma without adding bitterness.
 
 Essential stages:
 - **Cold Storage:** Beer is stored at cold temperatures to condition.
@@ -400,7 +400,7 @@ Essential stages:
 
 <img class="img-full" src="https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Packaging.webp" alt="Step 8 Packaging">
 
-The final step in beer production is packaging — bottled, canned, or kegged. Beer must be handled with care to preserve its freshness and carbonation. Some beers may undergo pasteurisation to extend shelf life, while others are left unpasteurised for a fresher taste. Cans are becoming more popular among craft brewers because they offer better protection against light and oxygen, both of which can degrade the beer's flavour over time.
+The final step in beer production is packaging bottled, canned, or kegged. Beer must be handled with care to preserve its freshness and carbonation. Some beers may undergo pasteurisation to extend shelf life, while others are left unpasteurised for a fresher taste. Cans are becoming more popular among craft brewers because they offer better protection against light and oxygen, both of which can degrade the beer's flavour over time.
 
 Essential stages:
 - **Filtration (Optional):** Beer is filtered to remove any remaining yeast or sediment.
@@ -414,9 +414,9 @@ Essential stages:
 
 The brewing process may follow the same eight steps, but the specific techniques and ingredients used vary depending on the beer style.
 
-- **Lagers vs. Ales** — Lagers are fermented at cooler temperatures (45–55°F) using bottom-fermenting yeast, while ales are brewed at warmer temperatures (60–75°F) with top-fermenting yeast. Lagers have a crisp, clean taste; ales are more robust and fruity.
-- **Stouts vs. IPAs** — Stouts rely on roasted malts for deep, coffee-like flavours, while IPAs emphasise hop bitterness and aroma. IPAs often use late or dry-hopping techniques, adding hops after fermentation to enhance aroma without increasing bitterness.
-- **Wheat Beers** — These use a large proportion of wheat alongside barley in the mashing process, giving a lighter body and hazy appearance. They often undergo a shorter fermentation time for a fresh, fruity taste.
+- **Lagers vs. Ales** Lagers are fermented at cooler temperatures (45–55°F) using bottom-fermenting yeast, while ales are brewed at warmer temperatures (60–75°F) with top-fermenting yeast. Lagers have a crisp, clean taste; ales are more robust and fruity.
+- **Stouts vs. IPAs** Stouts rely on roasted malts for deep, coffee-like flavours, while IPAs emphasise hop bitterness and aroma. IPAs often use late or dry-hopping techniques, adding hops after fermentation to enhance aroma without increasing bitterness.
+- **Wheat Beers** These use a large proportion of wheat alongside barley in the mashing process, giving a lighter body and hazy appearance. They often undergo a shorter fermentation time for a fresh, fruity taste.
 
 ## Home vs. Commercial Brewing
 
@@ -446,7 +446,7 @@ The Pilsner glass has its roots in the Czech Republic, where Pilsners originated
 
 The glass was designed to do just that. Its tall, slender body offers a perfect view of the beer's clarity, while the narrow base preserves the beer's bubbles, delivering a fresh, fizzy sip every time.
 
-- **Ideal Beer Styles:** Light, golden beers — Pilsners, pale ales, and light lagers.
+- **Ideal Beer Styles:** Light, golden beers Pilsners, pale ales, and light lagers.
 - **Size:** 350–500 ml (12–17 oz)
 - **Key Features:**
 
@@ -462,7 +462,7 @@ In Germany, wheat beers such as Hefeweizens and Dunkelweizens have long been pop
 
 This glass's curvaceous shape helps capture the rich, frothy foam that wheat beers are known for, while also enhancing the fruity and yeasty aromas that characterise these styles.
 
-- **Ideal Beer Styles:** Wheat beers — Hefeweizens and Dunkelweizens.
+- **Ideal Beer Styles:** Wheat beers Hefeweizens and Dunkelweizens.
 - **Size:** 500–700 ml (17–23 oz)
 - **Key Features:**
 
@@ -570,7 +570,7 @@ Originally created for brandy, the snifter glass has found a place in the world 
 
 The Stange glass is a slim, cylindrical glass traditionally used in Germany for delicate beers like Kölsch, Gose, and Altbier. Its narrow profile helps preserve carbonation and concentrate the subtle flavors of these light, refreshing beers.
 
-- **Ideal Beer Styles:** Light, effervescent beers — Kölsch, Gose, and Altbier.
+- **Ideal Beer Styles:** Light, effervescent beers Kölsch, Gose, and Altbier.
 - **Size:** 200–300 ml (7–10 oz)
 - **Key Features:**
 
@@ -586,7 +586,7 @@ Designed in Italy for beer enthusiasts, the Teku glass is a versatile, angular g
 
 Its distinctive shape allows for swirling, which releases complex aromas, while the narrow top concentrates those aromas for a more intense experience.
 
-- **Ideal Beer Styles:** A wide variety — from IPAs to stouts to sours.
+- **Ideal Beer Styles:** A wide variety from IPAs to stouts to sours.
 - **Size:** 400 ml (13 oz)
 - **Key Features:**
 
@@ -602,7 +602,7 @@ The tumbler is a simple, no-nonsense glass designed for casual beer drinking. It
 
 While it may not enhance aromas or flavours like some of the more specialised glasses, it gets the job done when you just want to enjoy a good beer without the fuss of finding the perfect glass.
 
-- **Ideal Beer Styles:** Lighter, less aromatic styles — pale ales, lagers, and pilsners.
+- **Ideal Beer Styles:** Lighter, less aromatic styles pale ales, lagers, and pilsners.
 - **Size:** 350–500 ml (12–17 oz)
 - **Key Features:**
 
@@ -660,7 +660,7 @@ The Beer Boot, or "Das Boot," is a novelty glass traditionally used in German be
 
 Tasting glasses, also known as testers, are small, versatile glasses designed for sampling a variety of beers in small amounts. These glasses are a staple at beer festivals, tasting events, and breweries, allowing drinkers to explore different styles without committing to a full glass.
 
-- **Ideal Beer Styles:** Any beer style — they are designed for sampling rather than focusing on one particular type.
+- **Ideal Beer Styles:** Any beer style they are designed for sampling rather than focusing on one particular type.
 - **Size:** 90–120 ml (3–4 oz)
 - **Key Features:**
 
