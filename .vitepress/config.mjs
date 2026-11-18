@@ -238,7 +238,17 @@ export default defineConfig({
       pattern: 'https://github.com/kLinQin/eggs-doc/edit/main/:path',
       text: 'Edit this page'
     },
-    lastUpdated: true,
+    lastUpdated: {
+    text: 'Last updated: ',
+    formatOptions: {
+      year: 'numeric',
+      month: 'short',
+      day: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+      hour12: false
+    }
+  },
     outline: [2, 3],
     search: {
       provider: 'local',
