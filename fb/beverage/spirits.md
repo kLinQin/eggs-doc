@@ -24,7 +24,7 @@ Made from 100% malted barley at a single distillery. Known for its distinctive c
 
 #### 2. Blended
 
-![blended](https://highburyvintners.co.uk/cdn/shop/collections/Blended_Whisky.png?v=1791564493&width=2000)
+![Blended](/images/Whisky.webp)
 
 A blend of different whiskies, often combining malt and grain whiskies for a balanced and consistent flavour.
 
@@ -32,13 +32,15 @@ A blend of different whiskies, often combining malt and grain whiskies for a bal
 
 #### 3. Grain
 
-![Fuji](/images/fuji.jpg)
+![Fuji](/images/fuji.webp)
 
 Made from malted barley, often combined with other cereals such as corn, wheat, or rye. Usually lighter in character.
 
 - **Origin:** Scotland (and worldwide)
 
 #### 4. Bourbon
+
+![jim-beam](/images/jim-beam.webp)
 
 Made in the USA from a mash with at least 51% corn and aged in new, charred oak barrels. Often sweet, with vanilla and caramel notes.
 
