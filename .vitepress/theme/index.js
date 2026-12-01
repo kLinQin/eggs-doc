@@ -5,6 +5,7 @@ import '@fontsource/eb-garamond/500.css'
 import '@fontsource/eb-garamond/400-italic.css'
 import FontChanger from './components/FontChanger.vue'
 import ThemeToggle from './components/ThemeToggle.vue'
+import ScreenActions from './components/ScreenActions.vue'
 import 'markdown-it-steps/style.css'
 import './style.css'
 
@@ -52,6 +53,7 @@ export default {
   Layout: () => {
     return h(DefaultTheme.Layout, null, {
       'nav-bar-content-after': () => h('div', { class: 'nav-actions' }, [h(ThemeToggle), h(FontChanger)]),
+      'nav-screen-content-after': () => h(ScreenActions),
     })
   },
   enhanceApp({ app, router }) {

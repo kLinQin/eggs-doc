@@ -693,3 +693,19 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
     padding-right: 15px !important;
   }
 }
+
+
+/* nav-responsive-actions */
+@media (max-width: 959px) {
+  .nav-actions {
+    display: none !important;
+  }
+  .VPNavScreenAppearance {
+    display: none !important;
+  }
+  .VPNavScreen .container .social-links {
+    display: none !important;
+  }
+}
+
+
