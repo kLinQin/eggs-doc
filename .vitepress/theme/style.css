@@ -709,3 +709,24 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
 }
 
 
+
+/* tablet-as-mobile */
+@media (max-width: 959px) {
+  .VPNavBarExtra {
+    display: none !important;
+  }
+  .nav-actions {
+    display: none !important;
+  }
+  .VPNavBarHamburger {
+    display: flex !important;
+  }
+}
+
+
+/* screen-show-tablet */
+@media (min-width: 768px) and (max-width: 959px) {
+  .VPNavScreen {
+    display: block !important;
+  }
+}
