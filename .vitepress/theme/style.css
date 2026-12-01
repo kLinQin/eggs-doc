@@ -842,3 +842,73 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
     display: flex;
   }
 }
+
+
+/* hero-no-glow */
+.VPHero .image-bg {
+  display: none !important;
+}
+.VPHero .image-container {
+  background: none !important;
+}
+.VPHero .image-src {
+  max-width: 100% !important;
+  max-height: 320px !important;
+  object-fit: contain;
+}
+
+
+/* hero-image-fullwidth */
+@media (max-width: 959px) {
+  .VPHero .image {
+    width: 100% !important;
+    margin: 0 !important;
+  }
+  .VPHero .image-container {
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    transform: none !important;
+  }
+  .VPHero .image-src {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    height: auto !important;
+    object-fit: cover;
+    border-radius: 0;
+  }
+}
+
+
+/* hero-image-gap */
+@media (max-width: 959px) {
+  .VPHero .image {
+    margin-top: 32px !important;
+  }
+}
+
+
+/* hero-order */
+@media (max-width: 959px) {
+  .VPHero .main {
+    order: 1 !important;
+  }
+  .VPHero .image {
+    order: 2 !important;
+    margin-top: 32px !important;
+  }
+}
+
+
+/* home-no-vertical-scroll */
+@media (max-width: 959px) {
+  body.home-no-scroll {
+    overflow: hidden !important;
+    height: 100vh;
+  }
+}

@@ -67,6 +67,13 @@ export default {
       setTimeout(() => clearInterval(iv), 8000)
     }
     boot()
+    const toggleHomeScroll = () => {
+      if (typeof document === 'undefined') return
+      const p = window.location.pathname.replace(/\/$/, '') || '/'
+      const isHome = p === '/' || p === '/index.html'
+      document.body.classList.toggle('home-no-scroll', isHome)
+    }
+    toggleHomeScroll()
     const featuresIndicator = () => {
       if (typeof document === 'undefined') return
       const tryInject = () => {
@@ -129,6 +136,7 @@ export default {
     router.onAfterRouteChanged = () => {
       if (__origRoute) __origRoute()
       boot()
+      toggleHomeScroll()
     }
   },
 }
