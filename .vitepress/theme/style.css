@@ -730,3 +730,16 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
     display: block !important;
   }
 }
+
+
+/* nav-solid-right */
+@media (min-width: 768px) and (max-width: 1279px) {
+  .VPNavBar.has-sidebar .content {
+    padding-right: 0 !important;
+  }
+  .VPNavBar.has-sidebar .content-body {
+    margin-right: -8px;
+    padding-right: 8px;
+    background-color: var(--vp-nav-bg-color) !important;
+  }
+}
