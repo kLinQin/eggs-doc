@@ -786,3 +786,9 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
 .VPSidebarItem .caret-icon {
   font-size: 20px !important;
 }
+
+
+/* strong-brand */
+.vp-doc strong {
+  color: #e9967a;
+}
