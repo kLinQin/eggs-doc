@@ -780,3 +780,9 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
 .VPSidebar .VPSidebarItem.level-0 {
   padding-bottom: 16px !important;
 }
+
+
+/* sidebar-caret-size */
+.VPSidebarItem .caret-icon {
+  font-size: 20px !important;
+}
