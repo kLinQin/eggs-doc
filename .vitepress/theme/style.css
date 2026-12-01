@@ -743,3 +743,23 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
     background-color: var(--vp-nav-bg-color) !important;
   }
 }
+
+
+/* aside-scrollbar */
+@media (min-width: 1280px) {
+  .VPDoc .aside-container {
+    scrollbar-width: thin !important;
+    scrollbar-color: var(--vp-c-divider) transparent !important;
+  }
+  .VPDoc .aside-container::-webkit-scrollbar {
+    display: block !important;
+    width: 6px !important;
+  }
+  .VPDoc .aside-container::-webkit-scrollbar-thumb {
+    background: var(--vp-c-divider);
+    border-radius: 3px;
+  }
+  .VPDoc .aside-container::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
