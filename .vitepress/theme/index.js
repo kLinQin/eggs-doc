@@ -4,6 +4,7 @@ import '@fontsource/eb-garamond/400.css'
 import '@fontsource/eb-garamond/500.css'
 import '@fontsource/eb-garamond/400-italic.css'
 import FontChanger from './components/FontChanger.vue'
+import ThemeToggle from './components/ThemeToggle.vue'
 import 'markdown-it-steps/style.css'
 import './style.css'
 
@@ -50,7 +51,7 @@ export default {
   extends: DefaultTheme,
   Layout: () => {
     return h(DefaultTheme.Layout, null, {
-      'nav-bar-content-after': () => h(FontChanger),
+      'nav-bar-content-after': () => h('div', { class: 'nav-actions' }, [h(ThemeToggle), h(FontChanger)]),
     })
   },
   enhanceApp({ app, router }) {

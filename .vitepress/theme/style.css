@@ -623,3 +623,21 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
   z-index: 5;
   box-shadow: 0 1px 0 var(--vp-c-divider);
 }
+
+
+.VPNavBarAppearance,
+.VPSwitchAppearance {
+  display: none !important;
+}
+
+.VPNavBarExtra {
+  margin-right: 0 !important;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 12px;
+  margin-right: 8px;
+}
