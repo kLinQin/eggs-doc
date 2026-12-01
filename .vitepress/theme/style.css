@@ -763,3 +763,20 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
     background: transparent;
   }
 }
+
+
+/* sidebar-no-divider */
+.VPSidebar .group {
+  border-top: none !important;
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+.VPSidebar .group + .group {
+  border-top: none !important;
+}
+
+
+/* sidebar-group-spacing */
+.VPSidebar .VPSidebarItem.level-0 {
+  padding-bottom: 16px !important;
+}
