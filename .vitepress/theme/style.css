@@ -641,3 +641,17 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
   margin-left: 12px;
   margin-right: 8px;
 }
+
+
+/* mobile-nav-fullwidth-v2 */
+@media (max-width: 768px) {
+  .VPNavScreen {
+    padding: 0 !important;
+  }
+  .VPNavScreen .container {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+}
