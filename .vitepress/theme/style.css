@@ -655,3 +655,41 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
     width: 100% !important;
   }
 }
+
+/* doc-padding-20 */
+@media (min-width: 960px) {
+  .VPDoc {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  .VPDoc .container {
+    max-width: 100% !important;
+    justify-content: flex-start !important;
+    display: flex !important;
+  }
+  .VPDoc .content {
+    flex: 1 1 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding-left: 25px !important;
+    padding-right: 25px !important;
+  }
+  .VPDoc.has-aside .content-container {
+    max-width: 100% !important;
+  }
+  .VPDoc .aside {
+    flex: 0 0 256px !important;
+    width: 256px !important;
+    max-width: 256px !important;
+    padding-left: 0 !important;
+  }
+}
+
+/* mobile-padding-15 */
+@media (max-width: 959px) {
+  .VPDoc {
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+  }
+}
