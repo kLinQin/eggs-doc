@@ -246,7 +246,7 @@ export default defineConfig({
       text: 'Edit this page'
     },
     lastUpdated: {
-    text: 'Last updated: ',
+    text: 'Last updated',
     formatOptions: {
       year: 'numeric',
       month: 'short',
