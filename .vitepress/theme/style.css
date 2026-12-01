@@ -933,3 +933,27 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
   opacity: 1;
   filter: invert(52%) sepia(38%) saturate(1200%) hue-rotate(330deg) brightness(95%) contrast(90%);
 }
+
+
+/* sidebar-tree-line-center */
+.VPSidebarItem > .items {
+  border-left: none !important;
+  padding-left: 16px !important;
+  position: relative;
+}
+.VPSidebarItem.level-0 > .items::before,
+.VPSidebarItem.level-1 > .items::before,
+.VPSidebarItem.level-2 > .items::before,
+.VPSidebarItem.level-3 > .items::before,
+.VPSidebarItem.level-4 > .items::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--vp-c-divider);
+}
+.VPSidebarItem.level-0 > .items::before {
+  content: none !important;
+}
