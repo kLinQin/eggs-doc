@@ -128,9 +128,16 @@ function readTitle(file) {
     return null
   }
 }
+const ICONS_DIR = path.join(ROOT, 'public/icons')
+function iconFor(name) {
+  const svg = path.join(ICONS_DIR, name + '.svg')
+  if (!fs.existsSync(svg)) return ''
+  return '<img class="sidebar-icon" src="/icons/' + name + '.svg" alt="" />'
+}
 function pageItem(abs, rel) {
   const title = readTitle(abs) || humanize(path.basename(abs, '.md'))
-  return { text: title, link: '/' + rel.replace(/\\/g, '/').replace(/\.md$/, '') }
+  const base = path.basename(abs, '.md')
+  return { text: iconFor(base) + title, link: '/' + rel.replace(/\\/g, '/').replace(/\.md$/, '') }
 }
 const SKIP_DIRS = new Set(['node_modules', 'public', '.git', '.vitepress'])
 const LABELS = { fb: 'Food and Beverages' }
@@ -149,7 +156,7 @@ function buildItems(absDir, relDir) {
   const items = []
   for (const d of dirs) {
     const children = buildItems(path.join(absDir, d), path.join(relDir, d))
-    items.push({ text: humanize(d), collapsed: false, items: children })
+    items.push({ text: iconFor(d) + humanize(d), collapsed: false, items: children })
   }
   for (const f of files) {
     items.push(pageItem(path.join(absDir, f), path.join(relDir, f)))
