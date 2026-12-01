@@ -957,3 +957,9 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
 .VPSidebarItem.level-0 > .items::before {
   content: none !important;
 }
+
+
+/* sidebar-indicator-shift */
+.VPSidebarItem > .item > .indicator {
+  left: -10px !important;
+}
