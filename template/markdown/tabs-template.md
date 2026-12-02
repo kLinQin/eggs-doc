@@ -1,14 +1,23 @@
-# Markdown Template
+# Markdown Template — Cross-Platform (VitePress + Obsidian)
 
-Template referensi lengkap elemen Markdown + ekstensi VitePress (dari hasil scan seluruh file `.md` di repo). Setiap komponen punya 2 tab: **Code** (sintaks) dan **View** (hasil render). Salin pola yang dibutuhkan ke halaman masing-masing.
+Template referensi elemen Markdown yang tampil sama di **VitePress** dan **Obsidian**.
+Gaya visual (accent `#d97757`) diatur lewat:
+
+- VitePress: `.vitepress/theme/style.css`
+- Obsidian: `.obsidian/snippets/vitepress-components.css` (aktifkan di **Settings → Appearance → CSS snippets**)
+
+## Aturan Umum
+
+- Sintaks `::: tabs` / `:::steps` **hanya jalan di VitePress — jangan dipakai lagi**. Ganti dengan HTML murni di bawah.
+- Markdown di dalam blok HTML **tidak diparse** (VitePress maupun Obsidian). Untuk isi kompleks, gunakan `<br>`, `<p>`, atau tag HTML.
+- Callout gaya GitHub (`> [!NOTE]` dll.) jalan di dua-duanya. Container VitePress (`::: info` dll.) hanya jalan di VitePress.
+- Reference `id`/`name` di HTML dalam satu halaman harus unik.
 
 ---
 
-## 1. Frontmatter
+## 1. Frontmatter (YAML)
 
-::: tabs
-::: tab Code
-```yaml
+```md
 ---
 layout: home
 title: Hotel Knowledge
@@ -17,151 +26,131 @@ hero:
   text: Panduan operasional hotel
 ---
 ```
-:::
 
-::: tab View
-Tidak dirender sebagai konten — dipakai VitePress untuk konfigurasi halaman (layout, judul, hero, features, dll).
-:::
-:::
+> Catatan: frontmatter tidak dirender sebagai konten — dipakai VitePress untuk konfigurasi halaman (layout, judul, hero, dll).
+
+---
 
 ## 2. Heading
 
-::: tabs
-::: tab Code
 ```md
 # H1
 ## H2
 ### H3
 #### H4
 ```
-:::
 
-::: tab View
+Hasil:
+
 # H1
 ## H2
 ### H3
 #### H4
-:::
-:::
+
+---
 
 ## 3. Horizontal Rule
 
-::: tabs
-::: tab Code
 ```md
 Pemisah bagian:
 
 ---
 ```
-:::
 
-::: tab View
+Hasil:
+
 Pemisah bagian:
 
 ---
-:::
-:::
 
 ## 4. Bold & Italic
 
-::: tabs
-::: tab Code
 ```md
 **Tebal** dan *miring*.
 ```
-:::
 
-::: tab View
+Hasil:
+
 **Tebal** dan *miring*.
-:::
-:::
+
+---
 
 ## 5. Inline Code
 
-::: tabs
-::: tab Code
 ```md
 Gunakan `useData()` dari VitePress.
 ```
-:::
 
-::: tab View
+Hasil:
+
 Gunakan `useData()` dari VitePress.
-:::
-:::
+
+---
 
 ## 6. Unordered List
 
-::: tabs
-::: tab Code
 ```md
 - Mise en place
 - Service execution
 - Closing procedures
 ```
-:::
 
-::: tab View
+Hasil:
+
 - Mise en place
 - Service execution
 - Closing procedures
-:::
-:::
+
+---
 
 ## 7. Ordered List
 
-::: tabs
-::: tab Code
 ```md
 1. Terima tamu
 2. Antarkan ke meja
 3. Ambil pesanan
 ```
-:::
 
-::: tab View
+Hasil:
+
 1. Terima tamu
 2. Antarkan ke meja
 3. Ambil pesanan
-:::
-:::
+
+---
 
 ## 8. Checklist
 
-::: tabs
-::: tab Code
 ```md
 - [x] Setup meja
 - [ ] Briefing tim
 - [ ] Cek stok bar
 ```
-:::
 
-::: tab View
+Hasil:
+
 - [x] Setup meja
 - [ ] Briefing tim
 - [ ] Cek stok bar
-:::
-:::
+
+---
 
 ## 9. Blockquote
 
-::: tabs
-::: tab Code
 ```md
 > Panduan operasional harian restoran.
 ```
-:::
 
-::: tab View
+Hasil:
+
 > Panduan operasional harian restoran.
-:::
-:::
 
-## 10. Callout
+---
 
-::: tabs
-::: tab Code
+## 10. Callout (cross-platform)
+
+Gunakan gaya GitHub. Jalan di VitePress & Obsidian.
+
 ```md
 > [!NOTE] Info
 > File service dulu sebelum membuka restoran.
@@ -171,10 +160,16 @@ Gunakan `useData()` dari VitePress.
 
 > [!IMPORTANT] Penting
 > Patuhi SOP kebersihan.
-```
-:::
 
-::: tab View
+> [!WARNING] Peringatan
+> Waspada area licin saat pembersihan.
+
+> [!CAUTION] Bahaya
+> Jauhkan bahan kimia dari makanan.
+```
+
+Hasil:
+
 > [!NOTE] Info
 > File service dulu sebelum membuka restoran.
 
@@ -183,229 +178,233 @@ Gunakan `useData()` dari VitePress.
 
 > [!IMPORTANT] Penting
 > Patuhi SOP kebersihan.
-:::
-:::
 
-## 11. Container VitePress
+> [!WARNING] Peringatan
+> Waspada area licin saat pembersihan.
 
-::: tabs
-::: tab Code
-```md
-::: info
-Ini kotak info.
-:::
+> [!CAUTION] Bahaya
+> Jauhkan bahan kimia dari makanan.
 
-::: tip
-Ini kotak tip.
-:::
+---
 
-::: warning
-Ini kotak peringatan.
-:::
+## 11. Accordion (collapsible)
 
-::: danger
-Ini kotak bahaya.
-:::
+Pengganti `::: details` — native `<details>` bekerja di dua platform.
 
-::: details
-Ini konten yang bisa dibuka-tutup.
-:::
+```html
+<details class="acc">
+  <summary>Prosedur Pembukaan</summary>
+  <div class="details-content">
+    <p>1. Nyalakan lampu & AC.</p>
+    <p>2. Cek kebersihan area.</p>
+  </div>
+</details>
 ```
-:::
 
-::: tab View
-::: info
-Ini kotak info.
-:::
+Hasil:
 
-::: tip
-Ini kotak tip.
-:::
+<details class="acc">
+  <summary>Prosedur Pembukaan</summary>
+  <div class="details-content">
+    <p>1. Nyalakan lampu & AC.</p>
+    <p>2. Cek kebersihan area.</p>
+  </div>
+</details>
 
-::: warning
-Ini kotak peringatan.
-:::
+---
 
-::: danger
-Ini kotak bahaya.
-:::
+## 12. Steps
 
-::: details
-Ini konten yang bisa dibuka-tutup.
-:::
-:::
-:::
+Pengganti `:::steps` — daftar bernomor dengan badge bulat.
 
-## 12. Steps Container
-
-::: tabs
-::: tab Code
-```md
-:::steps
-1. Persiapan
-2. Pelayanan
-3. Penutupan
-:::
+```html
+<ol class="steps">
+  <li><strong>Persiapan</strong><br>Mise en place, cek alat & bahan.</li>
+  <li><strong>Pelayanan</strong><br>Terima tamu, ambil pesanan.</li>
+  <li><strong>Penutupan</strong><br>Rapikan area, tutup kasir.</li>
+</ol>
 ```
-:::
 
-::: tab View
-:::steps
-1. Persiapan
-2. Pelayanan
-3. Penutupan
-:::
-:::
-:::
+Hasil:
 
-## 13. Tabs Container
+<ol class="steps">
+  <li><strong>Persiapan</strong><br>Mise en place, cek alat & bahan.</li>
+  <li><strong>Pelayanan</strong><br>Terima tamu, ambil pesanan.</li>
+  <li><strong>Penutupan</strong><br>Rapikan area, tutup kasir.</li>
+</ol>
 
-::: tabs
-::: tab Code
-```md
-::: tabs
-::: tab Code
-Isi kode di sini.
-:::
-::: tab View
-Hasil tampilan di sini.
-:::
-:::
+> Untuk item bertingkat: gunakan `<ol>` bersarang di dalam `<li>`, atau pisahkan paragraf dengan `<br>`.
+
+---
+
+## 13. Tabs
+
+Pengganti `::: tabs` — CSS-only, tanpa JavaScript.
+
+```html
+<div class="tabs">
+  <input type="radio" name="t1" id="t1a" checked>
+  <input type="radio" name="t1" id="t1b">
+  <div class="tab-labels">
+    <label for="t1a">Code</label>
+    <label for="t1b">View</label>
+  </div>
+  <div class="tab-panel">Isi tab Code di sini.</div>
+  <div class="tab-panel">Isi tab View di sini.</div>
+</div>
 ```
-:::
 
-::: tab View
-::: tabs
-::: tab Code
-Isi kode di sini.
-:::
-::: tab View
-Hasil tampilan di sini.
-:::
-:::
-:::
-:::
+Hasil:
+
+<div class="tabs">
+  <input type="radio" name="t1" id="t1a" checked>
+  <input type="radio" name="t1" id="t1b">
+  <div class="tab-labels">
+    <label for="t1a">Code</label>
+    <label for="t1b">View</label>
+  </div>
+  <div class="tab-panel">Isi tab Code di sini.</div>
+  <div class="tab-panel">Isi tab View di sini.</div>
+</div>
+
+> Aturan:
+> - `name` / `id` wajib **unik per grup**. Grup kedua: `name="t2"`, `id="t2a"`, `id="t2b"`, dst.
+> - Urutan wajib: semua `<input>` dulu, lalu `.tab-labels`, lalu `.tab-panel`.
+> - Maksimal 5 tab per grup.
+
+---
 
 ## 14. Tabel
 
-::: tabs
-::: tab Code
 ```md
 | Item | Keterangan |
 | :--- | :--- |
 | Kopi | Disajikan panas |
 | Teh | Disajikan hangat |
 ```
-:::
 
-::: tab View
+Hasil:
+
 | Item | Keterangan |
 | :--- | :--- |
 | Kopi | Disajikan panas |
 | Teh | Disajikan hangat |
-:::
-:::
+
+---
 
 ## 15. Link
 
-::: tabs
-::: tab Code
 ```md
 [Dokumentasi VitePress](https://vitepress.dev)
 ```
-:::
 
-::: tab View
+Hasil:
+
 [Dokumentasi VitePress](https://vitepress.dev)
-:::
-:::
+
+---
 
 ## 16. Referensi / Sitasi
 
-::: tabs
-::: tab Code
-```md
-Sumber utama [[1]](#ref-1).
+Gunakan accordion (`<details>`) untuk menyembunyikan daftar referensi.
 
-::: details Lihat Referensi
-1. <a id="ref-1"></a>[EHL Hospitality Insights](https://ehl.edu)
-:::
+```html
+<p>Sumber utama [[1]](#ref-1).</p>
+
+<details class="acc">
+  <summary>Lihat Referensi</summary>
+  <div class="details-content">
+    <ol>
+      <li><a id="ref-1"></a><a href="https://ehl.edu">EHL Hospitality Insights</a></li>
+      <li><a id="ref-2"></a><a href="https://vitepress.dev">VitePress Docs</a></li>
+    </ol>
+  </div>
+</details>
 ```
-:::
 
-::: tab View
-Sumber utama [[1]](#ref-1).
+Hasil:
 
-::: details Lihat Referensi
-1. <a id="ref-1"></a>[EHL Hospitality Insights](https://ehl.edu)
-:::
-:::
-:::
+<p>Sumber utama [[1]](#ref-1).</p>
+
+<details class="acc">
+  <summary>Lihat Referensi</summary>
+  <div class="details-content">
+    <ol>
+      <li><a id="ref-1"></a><a href="https://ehl.edu">EHL Hospitality Insights</a></li>
+      <li><a id="ref-2"></a><a href="https://vitepress.dev">VitePress Docs</a></li>
+    </ol>
+  </div>
+</details>
+
+---
 
 ## 17. Gambar (Markdown)
 
-::: tabs
-::: tab Code
 ```md
 ![Restoran](https://picsum.photos/seed/hotel-restaurant/800/400)
 ```
-:::
 
-::: tab View
+Hasil:
+
 ![Restoran](https://picsum.photos/seed/hotel-restaurant/800/400)
-:::
-:::
+
+---
 
 ## 18. Gambar (HTML `img-full`)
 
-::: tabs
-::: tab Code
 ```html
 <img class="img-full" src="https://picsum.photos/seed/hotel-bar/800/400" alt="Bar hotel">
 ```
-:::
 
-::: tab View
+Hasil:
+
 <img class="img-full" src="https://picsum.photos/seed/hotel-bar/800/400" alt="Bar hotel">
-:::
-:::
+
+---
 
 ## 19. Code Fence (backtick 3)
 
-::: tabs
-::: tab Code
-````md
+```md
 ```js{2}
 const sambutan = 'Halo';
 console.log(sambutan);
 ```
-````
-:::
+```
 
-::: tab View
+Hasil:
+
 ```js{2}
 const sambutan = 'Halo';
 console.log(sambutan);
 ```
-:::
-:::
+
+---
 
 ## 20. Code Fence (backtick 4)
 
-::: tabs
-::: tab Code
-````md
-```md
-Blok kode di dalam markdown.
-```
-````
-:::
+Untuk menampilkan fence di dalam fence, pakai pembungkus 4 backtick.
 
-::: tab View
+```md
 ````md
 ```md
 Blok kode di dalam markdown.
 ```
 ````
-:::
-:::
+```
+
+Hasil:
+
+````md
+```md
+Blok kode di dalam markdown.
+```
+````
+```
+
+---
+
+## Catatan Akhir
+
+- Gunakan CSS snippet `vitepress-components.css` di Obsidian agar tampilan steps/accordion/tabs cocok.
+- Untuk konten halaman asli: ganti `:::steps` → `<ol class="steps">`, `::: details` → `<details class="acc">`, dan `::: tabs` → `<div class="tabs">`.
+- Jangan menaruh markdown mentah di dalam blok HTML; gunakan tag HTML.

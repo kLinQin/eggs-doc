@@ -34,52 +34,59 @@ export default {
 
 ## Custom Containers
 
+GitHub-style callouts render the same in VitePress and Obsidian.
+
 **Input**
 
 ```md
-::: info
-This is an info box.
-:::
+> [!NOTE]
+> This is an info box.
 
-::: tip
-This is a tip.
-:::
+> [!TIP]
+> This is a tip.
 
-::: warning
-This is a warning.
-:::
+> [!WARNING]
+> This is a warning.
 
-::: danger
-This is a dangerous warning.
-:::
-
-::: details
-This is a details block.
-:::
+> [!CAUTION]
+> This is a dangerous warning.
 ```
 
 **Output**
 
-::: info
-This is an info box.
-:::
+> [!NOTE]
+> This is an info box.
 
-::: tip
-This is a tip.
-:::
+> [!TIP]
+> This is a tip.
 
-::: warning
-This is a warning.
-:::
+> [!WARNING]
+> This is a warning.
 
-::: danger
-This is a dangerous warning.
-:::
+> [!CAUTION]
+> This is a dangerous warning.
 
-::: details
-This is a details block.
-:::
+**Collapsible block (accordion)**
 
+**Input**
+
+```html
+<details class="acc">
+  <summary>Details</summary>
+  <div class="details-content">
+    <p>This is a details block.</p>
+  </div>
+</details>
+```
+
+**Output**
+
+<details class="acc">
+  <summary>Details</summary>
+  <div class="details-content">
+    <p>This is a details block.</p>
+  </div>
+</details>
 ## More
 
 Check out the documentation for the [full list of markdown extensions](https://vitepress.dev/guide/markdown).
