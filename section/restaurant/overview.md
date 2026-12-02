@@ -79,21 +79,21 @@ Focused primarily on alcoholic and non-alcoholic beverages accompanied by light 
   <summary>View All References (15)</summary>
   <div class="details-content">
     <ol>
-      <li><a id="ref-1"></a>[Hospitality and Restaurant Overview (Agusnawar Citation)](http://blogspot.com)</li>
-      <li><a id="ref-2"></a>[Institut Pariwisata dan Bisnis Internasional - PARIS Journal (Bagyono, 2010)](https://ipb-intl.ac.id)</li>
-      <li><a id="ref-3"></a>[Jurnal Ilmiah Akomodasi Agung - AKPAR Darma Agung (I Gede Agus Mertayasa, 2020)](https://akpardarmaagung.ac.id)</li>
-      <li><a id="ref-4"></a>[Universitas Brawijaya Repository (Marsum W.A., 2005)](https://ub.ac.id)</li>
-      <li><a id="ref-5"></a>[Restaurant Operations Management: Principles and Practices - Internet Archive (Ninemeier & Hayes, 2006)](https://archive.org)</li>
-      <li><a id="ref-6"></a>[Universitas Pendidikan Ganesha Repository (Ninemeier & Hayes Citation)](http://undiksha.ac.id)</li>
-      <li><a id="ref-7"></a>[Peraturan Usaha Rumah Makan 1985 - Scribd (SK Menparpostel No. KM 73/PW 105/MPPT-85)](https://scribd.com)</li>
-      <li><a id="ref-8"></a>[Operasional Tata Hidangan - IPBI Press (I Nyoman Sudiarta)](https://ipbipress.id)</li>
-      <li><a id="ref-9"></a>[Modul Food Service 1: Pelayanan di Restoran - Politeknik Negeri Manado](https://polimdo.ac.id)</li>
-      <li><a id="ref-10"></a>[Table Service Guide - SlideShare](https://slideshare.net)</li>
-      <li><a id="ref-11"></a>[Restaurant Service Styles - Scribd](https://scribd.com)</li>
-      <li><a id="ref-12"></a>[Service Styles Presentation - SlideShare](https://slideshare.net)</li>
-      <li><a id="ref-13"></a>[Restaurant Service Styles Explained - TGP International](https://tgpinternational.com)</li>
-      <li><a id="ref-14"></a>[Types of Waiter Service Styles - StaffAny](https://staffany.com)</li>
-      <li><a id="ref-15"></a>[7 Main Types of F&B Service - LinkedIn](https://linkedin.com)</li>
+      <li><a id="ref-1"></a><a href="http://blogspot.com">Hospitality and Restaurant Overview (Agusnawar Citation)</a></li>
+      <li><a id="ref-2"></a><a href="https://ipb-intl.ac.id">Institut Pariwisata dan Bisnis Internasional - PARIS Journal (Bagyono, 2010)</a></li>
+      <li><a id="ref-3"></a><a href="https://akpardarmaagung.ac.id">Jurnal Ilmiah Akomodasi Agung - AKPAR Darma Agung (I Gede Agus Mertayasa, 2020)</a></li>
+      <li><a id="ref-4"></a><a href="https://ub.ac.id">Universitas Brawijaya Repository (Marsum W.A., 2005)</a></li>
+      <li><a id="ref-5"></a><a href="https://archive.org">Restaurant Operations Management: Principles and Practices - Internet Archive (Ninemeier & Hayes, 2006)</a></li>
+      <li><a id="ref-6"></a><a href="http://undiksha.ac.id">Universitas Pendidikan Ganesha Repository (Ninemeier & Hayes Citation)</a></li>
+      <li><a id="ref-7"></a><a href="https://scribd.com">Peraturan Usaha Rumah Makan 1985 - Scribd (SK Menparpostel No. KM 73/PW 105/MPPT-85)</a></li>
+      <li><a id="ref-8"></a><a href="https://ipbipress.id">Operasional Tata Hidangan - IPBI Press (I Nyoman Sudiarta)</a></li>
+      <li><a id="ref-9"></a><a href="https://polimdo.ac.id">Modul Food Service 1: Pelayanan di Restoran - Politeknik Negeri Manado</a></li>
+      <li><a id="ref-10"></a><a href="https://slideshare.net">Table Service Guide - SlideShare</a></li>
+      <li><a id="ref-11"></a><a href="https://scribd.com">Restaurant Service Styles - Scribd</a></li>
+      <li><a id="ref-12"></a><a href="https://slideshare.net">Service Styles Presentation - SlideShare</a></li>
+      <li><a id="ref-13"></a><a href="https://tgpinternational.com">Restaurant Service Styles Explained - TGP International</a></li>
+      <li><a id="ref-14"></a><a href="https://staffany.com">Types of Waiter Service Styles - StaffAny</a></li>
+      <li><a id="ref-15"></a><a href="https://linkedin.com">7 Main Types of F&B Service - LinkedIn</a></li>
     </ol>
   </div>
 </details>
