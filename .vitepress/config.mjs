@@ -236,7 +236,7 @@ function pageItem(abs, rel) {
   const base = path.basename(abs, '.md')
   return { text: iconFor(base) + title, link: '/' + rel.replace(/\\/g, '/').replace(/\.md$/, '') }
 }
-const SKIP_DIRS = new Set(['node_modules', 'public', '.git', '.vitepress', 'Templates'])
+const SKIP_DIRS = new Set(['node_modules', 'public', '.git', '.vitepress', 'Templates', 'images'])
 const LABELS = { fb: 'Food and Beverages' }
 
 function buildItems(absDir, relDir) {
