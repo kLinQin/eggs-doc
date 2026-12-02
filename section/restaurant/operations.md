@@ -368,8 +368,6 @@ To effectively satisfy guests who complain, **empowering the staff is the best w
 
 It is the responsibility of the supervising staff to analyze the root cause of complaints, take necessary corrective action, and ensure such complaints do not recur. All complaints made and the action taken should be recorded in a notebook for future reference. Adequate training for the staff will decrease, if not stop, the number of complaints.
 
----
-
 ## References
 
 <details class="acc">

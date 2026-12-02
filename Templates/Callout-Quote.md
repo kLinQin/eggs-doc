@@ -1,0 +1,2 @@
+> [!quote] Judul
+> Isi
