@@ -3,8 +3,10 @@
 ### 1. Espresso
 
 Espresso is a concentrated coffee made by forcing hot water under high pressure through finely ground coffee. It is usually served in a small cup and forms the base for many milk-based coffee drinks.
+
+![Blended](/images/espresso.webp)
+
 **Ingredients**
-![[instagram-post-DdS1G0DGdoY-01.jpg]]
 - Finely ground coffee
 - Hot water
 
