@@ -417,3 +417,55 @@ Sumber resep ini.[^4]
 
 > [!warning] Perhatian
 > Jangan sampai mendidih agar susu tidak pecah.
+
+
+> [!note] Note
+> Contoh callout note.
+
+> [!info] Info
+> Contoh callout info.
+
+> [!tip] Tip
+> Contoh callout tip.
+
+> [!important] Important
+> Contoh callout important.
+
+> [!warning] Warning
+> Contoh callout warning.
+
+> [!caution] Caution
+> Contoh callout caution.
+
+> [!danger] Danger
+> Contoh callout danger.
+
+> [!quote] Quote
+> Contoh callout quote.
+
+> [!abstract] Abstract
+> Contoh callout abstract.
+
+> [!summary] Summary
+> Contoh callout summary.
+
+> [!todo] Todo
+> Contoh callout todo.
+
+> [!success] Success
+> Contoh callout success.
+
+> [!question] Question
+> Contoh callout question.
+
+> [!failure] Failure
+> Contoh callout failure.
+
+> [!example] Example
+> Contoh callout example.
+
+> [!cite] Cite
+> Contoh callout cite.
+
+> [!bug] Bug
+> Contoh callout bug.

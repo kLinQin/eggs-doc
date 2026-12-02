@@ -361,47 +361,27 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
   margin-bottom: 8px;
 }
 
-/* Info / Note */
-.custom-block.info, .custom-block.note {
-  background-color: rgba(106, 155, 204, 0.1) !important;
-  border-color: rgba(106, 155, 204, 0.3) !important;
-  color: var(--vp-c-text-1) !important;
-}
-.custom-block.info .custom-block-title, .custom-block.note .custom-block-title {
-  color: #6a9bcc !important;
-}
+/* Warna unik per tipe */
+.custom-block.note { background-color: rgba(106, 155, 204, 0.1) !important; border-color: rgba(106, 155, 204, 0.3) !important; color: var(--vp-c-text-1) !important; }
+.custom-block.note .custom-block-title { color: #6a9bcc !important; }
 
-/* Tip */
-.custom-block.tip {
-  background-color: rgba(217, 119, 87, 0.1) !important;
-  border-color: rgba(217, 119, 87, 0.3) !important;
-  color: var(--vp-c-text-1) !important;
-}
-.custom-block.tip .custom-block-title {
-  color: var(--vp-c-brand-1) !important;
-}
+.custom-block.info { background-color: rgba(84, 190, 200, 0.1) !important; border-color: rgba(84, 190, 200, 0.3) !important; color: var(--vp-c-text-1) !important; }
+.custom-block.info .custom-block-title { color: #54bec8 !important; }
 
-/* Warning / Caution / Important */
-.custom-block.warning, .custom-block.caution, .custom-block.important {
-  background-color: rgba(217, 160, 91, 0.1) !important;
-  border-color: rgba(217, 160, 91, 0.3) !important;
-  color: var(--vp-c-text-1) !important;
-}
-.custom-block.warning .custom-block-title,
-.custom-block.caution .custom-block-title,
-.custom-block.important .custom-block-title {
-  color: #d9a05b !important;
-}
+.custom-block.tip { background-color: rgba(0, 191, 188, 0.1) !important; border-color: rgba(0, 191, 188, 0.3) !important; color: var(--vp-c-text-1) !important; }
+.custom-block.tip .custom-block-title { color: #00bfbc !important; }
 
-/* Danger */
-.custom-block.danger {
-  background-color: rgba(224, 113, 97, 0.1) !important;
-  border-color: rgba(224, 113, 97, 0.3) !important;
-  color: var(--vp-c-text-1) !important;
-}
-.custom-block.danger .custom-block-title {
-  color: #e07161 !important;
-}
+.custom-block.important { background-color: rgba(168, 130, 255, 0.1) !important; border-color: rgba(168, 130, 255, 0.3) !important; color: var(--vp-c-text-1) !important; }
+.custom-block.important .custom-block-title { color: #a882ff !important; }
+
+.custom-block.warning { background-color: rgba(217, 160, 91, 0.1) !important; border-color: rgba(217, 160, 91, 0.3) !important; color: var(--vp-c-text-1) !important; }
+.custom-block.warning .custom-block-title { color: #d9a05b !important; }
+
+.custom-block.caution { background-color: rgba(236, 117, 0, 0.1) !important; border-color: rgba(236, 117, 0, 0.3) !important; color: var(--vp-c-text-1) !important; }
+.custom-block.caution .custom-block-title { color: #ec7500 !important; }
+
+.custom-block.danger { background-color: rgba(224, 113, 97, 0.1) !important; border-color: rgba(224, 113, 97, 0.3) !important; color: var(--vp-c-text-1) !important; }
+.custom-block.danger .custom-block-title { color: #e07161 !important; }
 
 /* Details */
 .custom-block.details {
