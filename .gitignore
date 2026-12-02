@@ -6,3 +6,6 @@ cache/
 .vitepress/dist/
 .vitepress/cache/
 .obsidian/
+
+.obsidian/
+.obsidian.old/
