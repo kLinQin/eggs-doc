@@ -7,6 +7,7 @@ import markdownItSub from 'markdown-it-sub'
 import markdownItSup from 'markdown-it-sup'
 import markdownItMark from 'markdown-it-mark'
 import markdownItFootnote from 'markdown-it-footnote'
+import markdownItTaskLists from 'markdown-it-task-lists'
 import { katex } from '@mdit/plugin-katex'
 
 
@@ -172,9 +173,14 @@ function obsidianCalloutPlugin(md) {
   });
   md.renderer.rules.obsidian_callout_open = (tokens, idx) => {
     const { title, type, collapsed } = tokens[idx].meta;
+    if (type === 'quote') {
+      return '<div class="custom-block quote"><p class="custom-block-title">' + title + '</p>\n';
+    }
     return '<details class="custom-block ' + type + ' vp-callout"' + (collapsed ? '' : ' open') + '><summary class="custom-block-title">' + title + '</summary><div class="details-content">\n';
   };
   md.renderer.rules.obsidian_callout_close = () => '</div></details>\n';
+  md.renderer.rules.obsidian_quote_open = (tokens, idx) => '<div class="custom-block quote"><p class="custom-block-title">' + tokens[idx].meta.title + '</p>\n';
+  md.renderer.rules.obsidian_quote_close = () => '</div>\n';
 }
 
 function rootImagesPlugin() {
@@ -349,7 +355,22 @@ function obsidianBlockquoteCalloutPlugin(md) {
       const m = firstLine.match(/^\s*\[!([A-Za-z]+)([+-]?)\]\s*(.*)$/);
       if (!m) continue;
       const type = m[1].toLowerCase();
+      if (!LABELS[type]) continue;
       const collapsed = m[2] === '-';
+      if (type === 'quote') {
+        const rest = nl === -1 ? '' : full.slice(nl + 1);
+        const children = [];
+        state.md.inline.parse(rest, state.md, state.env, children);
+        const newTok = new state.Token('inline', '', 0);
+        newTok.content = rest;
+        newTok.children = children;
+        tokens[firstInline] = newTok;
+        tok.type = 'obsidian_quote_open';
+        tok.meta = { title: (m[3] || '').trim() || 'Quote' };
+        tokens[closeIdx].type = 'obsidian_quote_close';
+        i = closeIdx + 1;
+        continue;
+      }
       const rest = nl === -1 ? '' : full.slice(nl + 1);
       const children = [];
       state.md.inline.parse(rest, state.md, state.env, children);
@@ -408,6 +429,7 @@ md.use(markdownItSub)
 md.use(markdownItSup)
 md.use(markdownItMark)
 md.use(markdownItFootnote)
+        md.use(markdownItTaskLists, { enabled: false })
 md.use(katex, { throwOnError: false })
 md.use(mermaidFencePlugin)
     }
