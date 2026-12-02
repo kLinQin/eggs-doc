@@ -3,6 +3,11 @@ import markdownSteps from 'markdown-it-steps'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import markdownItSub from 'markdown-it-sub'
+import markdownItSup from 'markdown-it-sup'
+import markdownItMark from 'markdown-it-mark'
+import markdownItFootnote from 'markdown-it-footnote'
+import { katex } from '@mdit/plugin-katex'
 
 
 function mdTabsPlugin(md) {
@@ -313,10 +318,82 @@ function extractSummary(src) {
   return parts.join(' ').slice(0, 200)
 }
 
+
+function obsidianBlockquoteCalloutPlugin(md) {
+  md.core.ruler.push('obsidian-blockquote-callouts', (state) => {
+    const tokens = state.tokens;
+    const LABELS = { quote: 'Quote', abstract: 'Abstract', summary: 'Summary', todo: 'Todo', success: 'Success', question: 'Question', failure: 'Failure', example: 'Example', cite: 'Cite', bug: 'Bug' };
+    for (let i = 0; i < tokens.length; i++) {
+      const tok = tokens[i];
+      if (tok.type !== 'blockquote_open') continue;
+      let depth = 1;
+      let j = i + 1;
+      for (; j < tokens.length; j++) {
+        if (tokens[j].type === 'blockquote_open') depth++;
+        else if (tokens[j].type === 'blockquote_close') {
+          depth--;
+          if (depth === 0) break;
+        }
+      }
+      const closeIdx = j;
+      if (closeIdx >= tokens.length) continue;
+      let firstInline = -1;
+      for (let k = i + 1; k < closeIdx; k++) {
+        const tk = tokens[k];
+        if (tk.type === 'inline' && tk.content) { firstInline = k; break; }
+      }
+      if (firstInline === -1) continue;
+      const full = tokens[firstInline].content;
+      const nl = full.indexOf('\n');
+      const firstLine = nl === -1 ? full : full.slice(0, nl);
+      const m = firstLine.match(/^\s*\[!([A-Za-z]+)([+-]?)\]\s*(.*)$/);
+      if (!m) continue;
+      const type = m[1].toLowerCase();
+      const collapsed = m[2] === '-';
+      const rest = nl === -1 ? '' : full.slice(nl + 1);
+      const children = [];
+      state.md.inline.parse(rest, state.md, state.env, children);
+      const newTok = new state.Token('inline', '', 0);
+      newTok.content = rest;
+      newTok.children = children;
+      tokens[firstInline] = newTok;
+      tok.type = 'obsidian_callout_open';
+      tok.meta = { title: (m[3] || '').trim() || LABELS[type] || type, type, collapsed };
+      tokens[closeIdx].type = 'obsidian_callout_close';
+      i = closeIdx + 1;
+    }
+  });
+}
+
+function obsidianCommentPlugin(md) {
+  md.inline.ruler.before('emphasis', 'obsidian_comment', (state, silent) => {
+    if (state.src.slice(state.pos, state.pos + 2) !== '%%') return false;
+    const end = state.src.indexOf('%%', state.pos + 2);
+    if (end === -1) return false;
+    state.pos = end + 2;
+    return true;
+  });
+}
+
+function mermaidFencePlugin(md) {
+  const origFence = md.renderer.rules.fence;
+  md.renderer.rules.fence = (tokens, idx, options, env, self) => {
+    const info = tokens[idx].info.trim().split(/\s+/)[0];
+    if (info === 'mermaid') {
+      const body = tokens[idx].content;
+      return '<div class="mermaid" data-src="' + encodeURIComponent(body) + '"></div>\n';
+    }
+    return origFence(tokens, idx, options, env, self);
+  };
+}
+
 export default defineConfig({
 
   vite: {
-    plugins: [rootImagesPlugin()]
+    plugins: [rootImagesPlugin()],
+    vue: {
+      template: { compilerOptions: { isCustomElement: tag => ['center', 'u', 'kbd', 'details', 'summary'].includes(tag) } }
+    }
   },
   head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]],
   markdown: {
@@ -325,6 +402,14 @@ export default defineConfig({
       md.use(mdTabsPlugin)
       md.use(obsidianEmbedPlugin)
       md.use(obsidianCalloutPlugin)
+md.use(obsidianBlockquoteCalloutPlugin)
+md.use(obsidianCommentPlugin)
+md.use(markdownItSub)
+md.use(markdownItSup)
+md.use(markdownItMark)
+md.use(markdownItFootnote)
+md.use(katex, { throwOnError: false })
+md.use(mermaidFencePlugin)
     }
   },
   

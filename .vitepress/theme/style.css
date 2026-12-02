@@ -1166,3 +1166,52 @@ div.tabs input:nth-of-type(5):checked ~ .tab-labels label:nth-of-type(5) {
 }
 .vp-callout > .details-content > :first-child { margin-top: 0; }
 .vp-callout > .details-content > :last-child { margin-bottom: 0; }
+
+/* obsidian-extra-render */
+.custom-block.quote,
+.custom-block.abstract,
+.custom-block.summary,
+.custom-block.todo,
+.custom-block.success,
+.custom-block.question,
+.custom-block.failure,
+.custom-block.example,
+.custom-block.cite,
+.custom-block.bug {
+  background-color: rgba(138, 135, 128, 0.1) !important;
+  border-color: rgba(138, 135, 128, 0.3) !important;
+  color: var(--vp-c-text-1) !important;
+}
+.custom-block.quote .custom-block-title,
+.custom-block.abstract .custom-block-title,
+.custom-block.summary .custom-block-title,
+.custom-block.todo .custom-block-title,
+.custom-block.success .custom-block-title,
+.custom-block.question .custom-block-title,
+.custom-block.failure .custom-block-title,
+.custom-block.example .custom-block-title,
+.custom-block.cite .custom-block-title,
+.custom-block.bug .custom-block-title {
+  color: #8a8780 !important;
+}
+.dark .custom-block.quote .custom-block-title,
+.dark .custom-block.abstract .custom-block-title,
+.dark .custom-block.summary .custom-block-title,
+.dark .custom-block.todo .custom-block-title,
+.dark .custom-block.success .custom-block-title,
+.dark .custom-block.question .custom-block-title,
+.dark .custom-block.failure .custom-block-title,
+.dark .custom-block.example .custom-block-title,
+.dark .custom-block.cite .custom-block-title,
+.dark .custom-block.bug .custom-block-title {
+  color: #c9c4b8 !important;
+}
+.mermaid {
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: 6px;
+  background: var(--vp-c-bg-soft);
+  overflow-x: auto;
+  text-align: center;
+}

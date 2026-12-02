@@ -11,12 +11,14 @@
 Heading membentuk hierarki dokumen: satu `#` adalah judul utama, enam `######` adalah level terkecil. Obsidian otomatis membuat daftar isi dari heading jika kamu mengaktifkan plugin Outline.
 
 Sintaks:
+```md
 # Heading 1
 ## Heading 2
 ### Heading 3
 #### Heading 4
 ##### Heading 5
 ###### Heading 6
+```
 
 Tabel pemakaian:
 | Level | Pemakaian |
@@ -262,7 +264,7 @@ Catatan kaki menuliskan sumber di bagian bawah halaman.
 Sintaks:
 Ini kalimat dengan sumber.[^1]
 
-[^1]: Sumber detail di sini.
+[^1]: Sumber detail pertama.
 
 > [!note] Istilah
 > Penanda `[^1]` menempel langsung setelah kata, tanpa spasi di antara. Definisi ditulis di mana saja, dan Obsidian otomatis memindahkannya ke bawah halaman.
@@ -327,7 +329,7 @@ Sintaks:
   Isi tersembunyi di sini.
 </details>
 
-<center>Teks di tengah</center>
+<div style="text-align:center">Teks di tengah</div>
 <u>Garis bawah</u>
 
 > [!warning] HTML dan mode Live Preview
@@ -406,9 +408,9 @@ Sintaks:
 
 ## Referensi
 
-Sumber resep ini.[^1]
+Sumber resep ini.[^4]
 
-[^1]: Buku resep keluarga, halaman 12.
+[^4]: Buku resep keluarga, halaman 12.
 
 > [!tip] Variasi
 > Tambahkan 5 ml madu untuk rasa lebih manis.

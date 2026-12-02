@@ -15,6 +15,13 @@
     "vue": "^3.5.45"
   },
   "dependencies": {
-    "@fontsource/eb-garamond": "^5.3.0"
+    "@fontsource/eb-garamond": "^5.3.0",
+    "@mdit/plugin-katex": "^1.2.1",
+    "katex": "^0.19.1",
+    "markdown-it-footnote": "^4.0.0",
+    "markdown-it-mark": "^4.0.0",
+    "markdown-it-sub": "^2.0.0",
+    "markdown-it-sup": "^2.0.0",
+    "mermaid": "^12.4.1"
   }
 }

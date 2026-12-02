@@ -7,6 +7,8 @@ import FontChanger from './components/FontChanger.vue'
 import ThemeToggle from './components/ThemeToggle.vue'
 import ScreenActions from './components/ScreenActions.vue'
 import 'markdown-it-steps/style.css'
+import 'katex/dist/katex.min.css'
+import mermaid from 'mermaid'
 import './style.css'
 
 
@@ -57,9 +59,29 @@ export default {
     })
   },
   enhanceApp({ app, router }) {
-    const boot = () => {
+    
+function initMermaid() {
+  if (typeof document === 'undefined') return;
+  mermaid.initialize({ startOnLoad: false, theme: (document.documentElement.classList.contains('dark') ? 'dark' : 'default') });
+  document.querySelectorAll('.mermaid').forEach((el, i) => {
+    if (el.dataset.rendered) return;
+    el.dataset.rendered = '1';
+    const id = 'mermaid-' + Date.now() + '-' + i;
+    const src = el.dataset.src ? decodeURIComponent(el.dataset.src) : el.textContent.trim();
+    if (!src) return;
+    mermaid.render(id, src).then(res => { el.innerHTML = res.svg; }).catch(() => {});
+  });
+}
+
+const boot = () => {
       if (typeof document === 'undefined') return
       initTabs()
+      initMermaid()
+      const iv2 = setInterval(() => {
+        initMermaid()
+        if (!document.querySelectorAll('.mermaid').length) clearInterval(iv2)
+      }, 300)
+      setTimeout(() => clearInterval(iv2), 10000)
       const iv = setInterval(() => {
         initTabs()
         if (!document.querySelectorAll('.md-tabs-panel').length) clearInterval(iv)
@@ -137,6 +159,7 @@ export default {
       if (__origRoute) __origRoute()
       boot()
       toggleHomeScroll()
+      initMermaid()
     }
   },
 }
