@@ -1120,3 +1120,25 @@ div.tabs input:nth-of-type(5):checked ~ .tab-labels label:nth-of-type(5) {
   text-decoration-color: var(--vp-c-brand-1);
   text-underline-offset: 3px;
 }
+
+/* obsidian-collapsible-callout */
+.vp-callout > summary.custom-block-title {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.vp-callout > summary.custom-block-title::-webkit-details-marker { display: none; }
+.vp-callout > summary.custom-block-title::before {
+  content: '▸';
+  display: inline-block;
+  transition: transform 0.15s;
+}
+.vp-callout[open] > summary.custom-block-title::before { transform: rotate(90deg); }
+.vp-callout[open] > summary.custom-block-title {
+  border-bottom: 1px solid var(--vp-c-divider);
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+}
+.vp-callout > .details-content { padding-top: 4px; }

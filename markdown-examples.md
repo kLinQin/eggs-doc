@@ -71,22 +71,18 @@ GitHub-style callouts render the same in VitePress and Obsidian.
 **Input**
 
 ```html
-<details class="acc">
-  <summary>Details</summary>
-  <div class="details-content">
-    <p>This is a details block.</p>
-  </div>
-</details>
+> [!note]- Details
+> 
+> <p>This is a details block.</p>
+
 ```
 
 **Output**
 
-<details class="acc">
-  <summary>Details</summary>
-  <div class="details-content">
-    <p>This is a details block.</p>
-  </div>
-</details>
+> [!note]- Details
+> 
+> <p>This is a details block.</p>
+
 ## More
 
 Check out the documentation for the [full list of markdown extensions](https://vitepress.dev/guide/markdown).

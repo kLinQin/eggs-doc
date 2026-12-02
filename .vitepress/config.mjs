@@ -138,6 +138,40 @@ function obsidianEmbedPlugin(md) {
   });
 }
 
+function obsidianCalloutPlugin(md) {
+  const LABELS = { note: 'Note', tip: 'Tip', important: 'Important', warning: 'Warning', caution: 'Caution', danger: 'Danger' };
+  md.core.ruler.after('github-alerts', 'obsidian-callouts', (state) => {
+    const tokens = state.tokens;
+    for (let i = 0; i < tokens.length; i++) {
+      const tok = tokens[i];
+      if (tok.type !== 'github_alert_open') continue;
+      const meta = tok.meta || {};
+      const m = String(meta.title || '').match(/^([+-])\s*(.*)$/);
+      if (!m) continue;
+      let depth = 1;
+      for (let j = i + 1; j < tokens.length; j++) {
+        const t = tokens[j];
+        if (t.type === 'github_alert_open' && t.level === tok.level) depth++;
+        else if (t.type === 'github_alert_close' && t.level === tok.level) {
+          depth--;
+          if (depth === 0) {
+            tok.type = 'obsidian_callout_open';
+            t.type = 'obsidian_callout_close';
+            meta.collapsed = m[1] === '-';
+            meta.title = m[2].trim() || LABELS[meta.type] || meta.type;
+            break;
+          }
+        }
+      }
+    }
+  });
+  md.renderer.rules.obsidian_callout_open = (tokens, idx) => {
+    const { title, type, collapsed } = tokens[idx].meta;
+    return '<details class="custom-block ' + type + ' vp-callout"' + (collapsed ? '' : ' open') + '><summary class="custom-block-title">' + title + '</summary><div class="details-content">\n';
+  };
+  md.renderer.rules.obsidian_callout_close = () => '</div></details>\n';
+}
+
 function rootImagesPlugin() {
   const imgDir = path.join(ROOT, 'images');
   const mime = {
@@ -290,6 +324,7 @@ export default defineConfig({
       md.use(markdownSteps)
       md.use(mdTabsPlugin)
       md.use(obsidianEmbedPlugin)
+      md.use(obsidianCalloutPlugin)
     }
   },
   
