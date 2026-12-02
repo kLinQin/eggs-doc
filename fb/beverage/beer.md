@@ -8,9 +8,9 @@ Beer is typically divided into two main categories: **Ales** and **Lagers**. All
 
 ### Ale vs. Lager: The Two Main Categories
 
-::: tabs
-::: tab Ales
-Top-Fermenting    
+#### Ales
+
+Top-Fermenting  
 **Fermentation Process**
 
 Brewed using top-fermenting yeast (*Saccharomyces cerevisiae*) at warmer temperatures (60–72°F / 15–22°C). The yeast rises to the top during fermentation, and the process occurs relatively quickly, usually in a few days. Warmer temperatures promote esters and phenols fruity and spicy flavours.
@@ -18,10 +18,10 @@ Brewed using top-fermenting yeast (*Saccharomyces cerevisiae*) at warmer tempera
 **Flavour Profile**
 
 Complex and bold often fruity, spicy, and malty, with a wide range from bitter to sweet. Common styles: Pale Ale, IPA, Stout, and Porter.
-:::
 
-::: tab Lagers   
-Bottom-Fermenting   
+#### Lagers
+
+Bottom-Fermenting  
 **Fermentation Process**
 
 Brewed with bottom-fermenting yeast (*Saccharomyces pastorianus*) at cooler temperatures (45–55°F / 7–13°C). The yeast settles at the bottom of the fermentation vessel, and the process takes longer sometimes weeks or months. The cooler temperature yields a cleaner, crisper beer with fewer esters and phenols.
@@ -29,12 +29,10 @@ Brewed with bottom-fermenting yeast (*Saccharomyces pastorianus*) at cooler temp
 **Flavour Profile**
 
 Generally smooth, crisp, and refreshing, with subtle malt and hop balances for a cleaner taste. Popular styles: Pilsner, Helles, Bock, and Vienna Lager.
-:::
 
-::: tab Hybrid   
+#### Hybrid
+
 In addition to ales and lagers, there are hybrid styles like **Kölsch** and **Altbier**, which combine characteristics of both categories. Specialty beers such as Sour Beers and Wheat Beers also provide distinct flavours for more adventurous drinkers.
-:::
-:::
 
 ## 10 Styles of Lager Beer
 

@@ -106,6 +106,37 @@ function mdTabsPlugin(md) {
   };
   md.renderer.rules.container_md_tab_close = function () { return '</div>\n'; };
 }
+
+function rootImagesPlugin() {
+  const imgDir = path.join(ROOT, 'images');
+  const mime = {
+    '.webp': 'image/webp', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg',
+    '.png': 'image/png', '.svg': 'image/svg+xml', '.gif': 'image/gif', '.ico': 'image/x-icon'
+  };
+  return {
+    name: 'vitepress-root-images',
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        if (!req.url || !req.url.startsWith('/images/')) return next();
+        const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
+        const file = path.join(imgDir, pathname.replace(/^/images//, ''));
+        if (fs.existsSync(file) && fs.statSync(file).isFile()) {
+          res.statusCode = 200;
+          res.setHeader('Content-Type', mime[path.extname(file).toLowerCase()] || 'application/octet-stream');
+          fs.createReadStream(file).pipe(res);
+          return;
+        }
+        next();
+      });
+    },
+    closeBundle() {
+      if (!fs.existsSync(imgDir)) return;
+      const dest = path.join(ROOT, '.vitepress/dist/images');
+      fs.cpSync(imgDir, dest, { recursive: true });
+    }
+  };
+}
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
 function splitNum(name) {
@@ -217,6 +248,10 @@ function extractSummary(src) {
 }
 
 export default defineConfig({
+
+  vite: {
+    plugins: [rootImagesPlugin()]
+  },
   head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]],
   markdown: {
     config: (md) => {
