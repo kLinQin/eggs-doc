@@ -107,6 +107,37 @@ function mdTabsPlugin(md) {
   md.renderer.rules.container_md_tab_close = function () { return '</div>\n'; };
 }
 
+function obsidianEmbedPlugin(md) {
+  md.inline.ruler.before('image', 'obsidian_embed', (state, silent) => {
+    const src = state.src;
+    if (src[state.pos] !== '!' || src[state.pos + 1] !== '[' || src[state.pos + 2] !== '[') return false;
+    const close = src.indexOf(']]', state.pos + 3);
+    if (close === -1) return false;
+    let content = src.slice(state.pos + 3, close).trim();
+    if (!content || content.includes('[') || content.includes(']')) return false;
+    let width = null;
+    const bar = content.indexOf('|');
+    if (bar !== -1) {
+      const tail = content.slice(bar + 1).trim();
+      content = content.slice(0, bar).trim();
+      const wm = tail.match(/^(\d+)/);
+      if (wm) width = parseInt(wm[1], 10);
+    }
+    if (!content) return false;
+    if (!silent) {
+      const token = state.push('image', 'img', 0);
+      token.attrs = [['src', '/images/' + encodeURIComponent(content)], ['alt', content]];
+      if (width) token.attrs.push(['width', String(width)]);
+      token.children = [];
+      const t = new state.Token('text', '', 0);
+      t.content = content;
+      token.children.push(t);
+    }
+    state.pos = close + 2;
+    return true;
+  });
+}
+
 function rootImagesPlugin() {
   const imgDir = path.join(ROOT, 'images');
   const mime = {
@@ -118,6 +149,7 @@ function rootImagesPlugin() {
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
         if (!req.url || !req.url.startsWith('/images/')) return next();
+    if (req.url.includes('?import')) return next();
         const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
         const file = path.join(imgDir, pathname.replace(/^\/images\//, ''));
         if (fs.existsSync(file) && fs.statSync(file).isFile()) {
@@ -257,6 +289,7 @@ export default defineConfig({
     config: (md) => {
       md.use(markdownSteps)
       md.use(mdTabsPlugin)
+      md.use(obsidianEmbedPlugin)
     }
   },
   

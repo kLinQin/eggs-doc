@@ -1,6 +1,7 @@
 # Wine
 
-> [!NOTE] Wine has played a significant role in human history for thousands of years, shaping cultures, traditions, and social gatherings across the globe. From ancient civilizations in Mesopotamia and Egypt to the renowned vineyards of France and Italy, wine has been more than just a beverage — it has been a symbol of celebration, spirituality, and refinement.
+> [!NOTE]   
+> Wine has played a significant role in human history for thousands of years, shaping cultures, traditions, and social gatherings across the globe. From ancient civilizations in Mesopotamia and Egypt to the renowned vineyards of France and Italy, wine has been more than just a beverage — it has been a symbol of celebration, spirituality, and refinement.
 
 ## What is Wine?
 Wine is an alcoholic beverage made from the fermentation of crushed grapes. Unlike simple grape juice, wine undergoes a complex fermentation process where yeast converts the natural sugars in the fruit into alcohol, producing a vast array of flavours, aromas, and textures. The characteristics of wine depend on factors such as grape variety, climate, winemaking techniques, and ageing methods.
