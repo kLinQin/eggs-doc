@@ -971,3 +971,9 @@ body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
   opacity: 1;
   filter: invert(52%) sepia(38%) saturate(1200%) hue-rotate(330deg) brightness(95%) contrast(90%);
 }
+
+/* table-full-width */
+.vp-doc table {
+  display: table;
+  width: 100%;
+}
