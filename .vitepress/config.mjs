@@ -119,7 +119,7 @@ function rootImagesPlugin() {
       server.middlewares.use((req, res, next) => {
         if (!req.url || !req.url.startsWith('/images/')) return next();
         const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
-        const file = path.join(imgDir, pathname.replace(/^/images//, ''));
+        const file = path.join(imgDir, pathname.replace(/^\/images\//, ''));
         if (fs.existsSync(file) && fs.statSync(file).isFile()) {
           res.statusCode = 200;
           res.setHeader('Content-Type', mime[path.extname(file).toLowerCase()] || 'application/octet-stream');
