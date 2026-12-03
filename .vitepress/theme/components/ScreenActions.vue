@@ -2,7 +2,6 @@
 import { useData } from 'vitepress'
 import { computed } from 'vue'
 import ThemeToggle from './ThemeToggle.vue'
-import FontChanger from './FontChanger.vue'
 
 const { theme } = useData()
 const links = computed(() => theme.value.socialLinks || [])
@@ -25,7 +24,6 @@ const icons = {
       v-html="icons[s.icon] || ''"
     ></a>
     <ThemeToggle />
-    <FontChanger />
   </div>
 </template>
 
