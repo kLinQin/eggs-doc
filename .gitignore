@@ -9,3 +9,5 @@ cache/
 
 .obsidian/
 .obsidian.old/
+
+*.bak

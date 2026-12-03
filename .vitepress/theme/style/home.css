@@ -1,0 +1,185 @@
+/* ===== docs theme: home.css (dari style.css L773–L956) ===== */
+@media (max-width: 959px) {
+  .VPFeatures .items {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    margin: -8px !important;
+  }
+  .VPFeatures .item {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    scroll-snap-align: start;
+  }
+  .VPFeatures .items::-webkit-scrollbar {
+    display: none;
+  }
+  .VPFeatures .items {
+    scrollbar-width: none;
+  }
+}
+
+
+/* features-dots */
+.features-dots {
+  display: none;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 16px;
+}
+.features-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--vp-c-divider);
+  cursor: pointer;
+  transition: background 0.2s, width 0.2s;
+}
+.features-dot.active {
+  background: var(--vp-c-brand-1);
+  width: 16px;
+  border-radius: 3px;
+}
+@media (max-width: 959px) {
+  .features-dots {
+    display: flex;
+  }
+}
+
+
+/* hero-no-glow */
+.VPHero .image-bg {
+  display: none !important;
+}
+.VPHero .image-container {
+  background: none !important;
+}
+.VPHero .image-src {
+  max-width: 100% !important;
+  max-height: 320px !important;
+  object-fit: contain;
+}
+
+
+/* hero-image-fullwidth */
+@media (max-width: 959px) {
+  .VPHero .image {
+    width: 100% !important;
+    margin: 0 !important;
+  }
+  .VPHero .image-container {
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    transform: none !important;
+  }
+  .VPHero .image-src {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    height: auto !important;
+    object-fit: cover;
+    border-radius: 0;
+  }
+}
+
+
+/* hero-image-gap */
+@media (max-width: 959px) {
+  .VPHero .image {
+    margin-top: 32px !important;
+  }
+}
+
+
+/* hero-order */
+@media (max-width: 959px) {
+  .VPHero .main {
+    order: 1 !important;
+  }
+  .VPHero .image {
+    order: 2 !important;
+    margin-top: 32px !important;
+  }
+}
+
+
+/* home-no-vertical-scroll */
+@media (max-width: 959px) {
+  body.home-no-scroll {
+    overflow: hidden !important;
+    height: 100vh;
+  }
+}
+
+
+.sidebar-icon {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  vertical-align: -3px;
+  opacity: 0.75;
+  filter: invert(var(--vp-sidebar-icon-invert, 0));
+}
+.dark .sidebar-icon {
+  filter: invert(1);
+}
+
+
+/* sidebar-icon-active */
+.VPSidebarItem.is-link.is-active > .item > .link .sidebar-icon {
+  opacity: 1;
+  filter: invert(52%) sepia(38%) saturate(1200%) hue-rotate(330deg) brightness(95%) contrast(90%);
+}
+
+
+/* sidebar-tree-line-center */
+.VPSidebarItem > .items {
+  border-left: none !important;
+  padding-left: 16px !important;
+  position: relative;
+}
+.VPSidebarItem.level-0 > .items::before,
+.VPSidebarItem.level-1 > .items::before,
+.VPSidebarItem.level-2 > .items::before,
+.VPSidebarItem.level-3 > .items::before,
+.VPSidebarItem.level-4 > .items::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--vp-c-divider);
+}
+.VPSidebarItem.level-0 > .items::before {
+  content: none !important;
+}
+
+
+/* sidebar-indicator-shift */
+.VPSidebarItem > .item > .indicator {
+  left: -10px !important;
+}
+
+
+/* pager-icon */
+.pager-link .sidebar-icon,
+.dark .pager-link .sidebar-icon {
+  opacity: 1;
+  filter: invert(52%) sepia(38%) saturate(1200%) hue-rotate(330deg) brightness(95%) contrast(90%);
+}
+
+/* table-full-width */
+.vp-doc table {
+  display: table;
+  width: 100%;
+}
+
+/* ===== VitePress component match: steps, accordion, tabs ===== */

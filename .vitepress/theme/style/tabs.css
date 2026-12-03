@@ -1,0 +1,91 @@
+/* ===== docs theme: tabs.css (dari style.css L488–L577) ===== */
+.md-tabs {
+  margin: 16px 0;
+}
+.md-tabs-nav {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 6px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--vp-c-divider);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 767px) {
+  .md-tabs-btn {
+    padding: 5px 10px;
+    font-size: 13px;
+    flex-shrink: 0;
+  }
+}
+.md-tabs-btn {
+  appearance: none;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  background: transparent;
+  color: var(--vp-c-text-2);
+  transition: background-color 0.25s, border-color 0.25s, color 0.25s;
+}
+.md-tabs-btn:hover {
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
+}
+.md-tabs-btn.active {
+  font-weight: 600;
+}
+.md-tabs.c-tip .md-tabs-btn.active {
+  background: rgba(217, 119, 87, 0.1);
+  border-color: rgba(217, 119, 87, 0.3);
+  color: var(--vp-c-brand-1);
+}
+.md-tabs.c-tip .md-tabs-panel {
+  background: rgba(217, 119, 87, 0.08);
+  border-color: rgba(217, 119, 87, 0.3);
+}
+.md-tabs.c-info .md-tabs-btn.active {
+  background: rgba(106, 155, 204, 0.1);
+  border-color: rgba(106, 155, 204, 0.3);
+  color: #6a9bcc;
+}
+.md-tabs.c-info .md-tabs-panel {
+  background: rgba(106, 155, 204, 0.08);
+  border-color: rgba(106, 155, 204, 0.3);
+}
+.md-tabs.c-warning .md-tabs-btn.active {
+  background: rgba(217, 160, 91, 0.1);
+  border-color: rgba(217, 160, 91, 0.3);
+  color: #d9a05b;
+}
+.md-tabs.c-warning .md-tabs-panel {
+  background: rgba(217, 160, 91, 0.08);
+  border-color: rgba(217, 160, 91, 0.3);
+}
+.md-tabs.c-danger .md-tabs-btn.active {
+  background: rgba(224, 113, 97, 0.1);
+  border-color: rgba(224, 113, 97, 0.3);
+  color: #e07161;
+}
+.md-tabs.c-danger .md-tabs-panel {
+  background: rgba(224, 113, 97, 0.08);
+  border-color: rgba(224, 113, 97, 0.3);
+}
+.md-tabs-panel {
+  border: 1px solid var(--vp-c-border);
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+  padding: 16px;
+}
+.md-tabs-panel > p:first-child {
+  margin-top: 0;
+}
+.md-tabs-panel > p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* localnav-right-align */

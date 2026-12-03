@@ -1,0 +1,200 @@
+/* ===== docs theme: theme.css (dari style.css L152–L350) ===== */
+/* claude-dark */
+.dark {
+  --vp-c-bg: #141413;
+  --vp-c-bg-alt: #1a1918;
+  --vp-c-bg-elv: #1c1b1a;
+  --vp-c-bg-soft: #211f1e;
+
+  --vp-c-text-1: #e8e6dc;
+  --vp-c-text-2: #c9c4b8;
+  --vp-c-text-3: #b0aea5;
+
+  --vp-c-border: #2e2b28;
+  --vp-c-divider: #2e2b28;
+  --vp-c-gutter: #141413;
+
+  --vp-c-brand-1: #d97757;
+  --vp-c-brand-2: #ffb38a;
+  --vp-c-brand-3: #b95e3f;
+  --vp-c-brand-soft: rgba(217, 119, 87, 0.14);
+
+  --vp-c-default-1: #c9c4b8;
+  --vp-c-default-2: #b0aea5;
+  --vp-c-default-3: #8a8780;
+  --vp-c-default-soft: rgba(201, 196, 184, 0.14);
+
+  --vp-c-tip-1: #8ba173;
+  --vp-c-tip-2: #a3b18a;
+  --vp-c-tip-3: #788c5d;
+  --vp-c-tip-soft: rgba(139, 161, 115, 0.14);
+
+  --vp-c-warning-1: #d9a05b;
+  --vp-c-warning-2: #e8bd82;
+  --vp-c-warning-3: #b9843f;
+  --vp-c-warning-soft: rgba(217, 160, 91, 0.14);
+
+  --vp-c-danger-1: #e07161;
+  --vp-c-danger-2: #e08a7d;
+  --vp-c-danger-3: #b95e52;
+  --vp-c-danger-soft: rgba(224, 113, 97, 0.14);
+
+  --vp-c-important-1: #b08ab0;
+  --vp-c-important-2: #c9a6c9;
+  --vp-c-important-3: #8d6d8d;
+  --vp-c-important-soft: rgba(176, 138, 176, 0.14);
+
+  --vp-c-note-1: #6a9bcc;
+  --vp-c-note-2: #8cb4df;
+  --vp-c-note-3: #4f7aa3;
+  --vp-c-note-soft: rgba(106, 155, 204, 0.14);
+}
+
+.dark ::selection {
+  background: #3a322b;
+  color: #e8e6dc;
+}
+
+/* no-shadow */
+*, *::before, *::after {
+  box-shadow: none !important;
+  --vp-shadow-1: none;
+  --vp-shadow-2: none;
+  --vp-shadow-3: none;
+  --vp-shadow-4: none;
+  --vp-shadow-5: none;
+  --vp-c-shadow-3: none;
+}
+
+/* radius-4 */
+.VPMenu,
+.VPMenu .VPMenuLink,
+.VPDocAsideOutline .outline-link,
+.VPDocAsideOutline .outline-marker,
+.VPSidebarItem .item,
+.VPNavBarSearchButton .DocSearch-Button,
+.VPBadge,
+.VPButton,
+.VPFeature,
+.VPCarbonAds,
+.VPDocFooter .pager-link,
+.VPLocalNavOutlineDropdown .items,
+.VPLocalSearchBox,
+.VPLocalSearchBox .search-bar,
+.VPLocalSearchBox .result,
+.VPSkipLink,
+.VPTeamMembersItem,
+.VPSwitch .check,
+.custom-block,
+.vp-doc div[class*='language-'],
+.vp-doc .vp-code-group,
+.vp-doc .vp-code-group div[class*='language-'],
+.vp-doc table,
+.vp-sponsor .box {
+  border-radius: 4px !important;
+}
+
+/* light-orange */
+:root {
+  --vp-c-brand-1: #d97757;
+  --vp-c-brand-2: #e08a6d;
+  --vp-c-brand-3: #b95e3f;
+  --vp-c-brand-soft: rgba(217, 119, 87, 0.14);
+}
+
+/* hide-spotlight-layout */
+.VPNavBarMenu .nolebase-enhanced-readabilities-menu-item,
+.VPNavBarMenu .nolebase-enhanced-readabilities-spotlight,
+.VPNavBarMenu .nolebase-enhanced-readabilities-layout-switch {
+  display: none !important;
+}
+
+/* mobile-nav-fullwidth */
+@media (max-width: 767px) {
+  .VPNavScreen .container {
+    max-width: 100% !important;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+/* font-size-override */
+body, .vp-doc, .vp-doc p, .vp-doc li, .vp-doc td, .vp-doc th {
+  font-size: var(--vp-font-size-base, 16px);
+}
+
+/* switch-theme-bg */
+.dark {
+  --vp-c-neutral-inverse: var(--vp-c-bg-alt); /* Atau pakai #141413 langsung */
+}
+
+/* Menimpa warna default markdown-it-steps agar ikut tema */
+.steps .step::before,
+.steps .step-number,
+.steps .step__number {
+  background-color: var(--vp-c-brand-1) !important;
+  color: #fff !important;
+  border-color: var(--vp-c-brand-1) !important;
+}
+.steps .step::after {
+  background-color: var(--vp-c-divider) !important; /* Warna garis penghubung */
+}
+
+/* custom-steps */
+.steps ol {
+  list-style: none !important;
+  counter-reset: step-counter;
+  padding-left: 0 !important;
+}
+.steps ol > li {
+  position: relative;
+  padding-left: 2.75rem !important;
+  margin-bottom: 2rem;
+  counter-increment: step-counter;
+}
+.steps ol > li::before {
+  content: counter(step-counter);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1.75rem;
+  height: 1.75rem;
+  background: var(--vp-c-brand-1) !important;
+  color: #fff !important;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.8rem;
+  box-shadow: 0 0 0 4px var(--vp-c-bg);
+}
+.steps ol > li::after {
+  content: '';
+  position: absolute;
+  left: 0.85rem;
+  top: 1.75rem;
+  bottom: -0.5rem;
+  width: 2px;
+  background: var(--vp-c-divider) !important;
+}
+.steps ol > li:last-child::after {
+  display: none;
+}
+/* Reset list dalam */
+.steps ol > li ul {
+  list-style: disc !important;
+  padding-left: 1.5rem !important;
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+.steps ol > li ul > li {
+  padding-left: 0 !important;
+  margin-bottom: 0.25rem;
+}
+.steps ol > li ul > li::before,
+.steps ol > li ul > li::after {
+  display: none !important;
+}
+
+/* custom-callouts */
