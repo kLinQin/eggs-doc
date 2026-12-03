@@ -198,3 +198,7 @@
 .VPDocAsideOutline .outline-marker { opacity: 0 !important; }
 
 .VPDocAsideOutline .content { border-left: none !important; }
+
+.VPDocAsideOutline .outline-link:hover {
+  color: var(--vp-c-brand-1);
+}

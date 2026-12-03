@@ -20,6 +20,7 @@
 /* mobile-outline-gap-fix */
 .VPLocalNavOutlineDropdown .items {
   gap: 0;
+  overscroll-behavior: contain;
 }
 .VPLocalNavOutlineDropdown .items .header {
   position: sticky;
