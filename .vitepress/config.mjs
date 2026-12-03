@@ -452,6 +452,7 @@ md.use(mermaidFencePlugin)
   themeConfig: {
     nav: buildNav(ROOT),
     sidebar: buildSidebar(ROOT),
+    logo: '/favicon.svg',
     editLink: {
       pattern: 'https://github.com/kLinQin/eggs-doc/edit/main/:path',
       text: 'Edit this page'
