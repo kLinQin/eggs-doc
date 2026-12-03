@@ -417,6 +417,7 @@ export default defineConfig({
     }
   },
   head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]],
+  srcExclude: ['Templates/**', '**/*.bak'],
   markdown: {
     config: (md) => {
       md.use(markdownSteps)
