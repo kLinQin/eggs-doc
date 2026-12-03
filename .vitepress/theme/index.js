@@ -1,3 +1,4 @@
+import './style/scrollbar.css'
 import { h } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import ThemeToggle from './components/ThemeToggle.vue'

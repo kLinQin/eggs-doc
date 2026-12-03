@@ -138,14 +138,3 @@
   --docsearch-primary-color: var(--vp-c-brand-1) !important;
 }
 
-@media (min-width: 768px) {
-  html, body, * {
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-  }
-  html::-webkit-scrollbar,
-  body::-webkit-scrollbar,
-  *::-webkit-scrollbar {
-    display: none;
-  }
-}
