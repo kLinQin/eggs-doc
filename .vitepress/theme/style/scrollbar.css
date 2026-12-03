@@ -12,9 +12,13 @@
 }
 
 /* konten: scrollbar transparan, tipis saat hover */
+html,
+body {
+  scrollbar-width: thin;
+  scrollbar-color: var(--vp-c-brand-1) transparent;
+}
 html::-webkit-scrollbar,
 body::-webkit-scrollbar {
-  scrollbar-color: color-mix(in srgb, var(--vp-c-brand-1) 25%, transparent) transparent;
   width: 4px;
   height: 4px;
 }
