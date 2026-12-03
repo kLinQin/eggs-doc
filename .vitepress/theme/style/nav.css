@@ -194,3 +194,11 @@
 
 
 /* home-features-scroll */
+
+.VPLocalNavOutlineDropdown .outline > .VPDocOutlineItem.root > li > .VPDocOutlineItem.nested::before {
+  display: none !important;
+}
+
+.VPLocalNavOutlineDropdown .outline > ul.VPDocOutlineItem.nested::before {
+  display: none !important;
+}
