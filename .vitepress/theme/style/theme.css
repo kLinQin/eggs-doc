@@ -195,6 +195,6 @@
 
 /* custom-callouts */
 
-.VPDocAsideOutline .outline-marker { display: none !important; }
+.VPDocAsideOutline .outline-marker { opacity: 0 !important; }
 
 .VPDocAsideOutline .content { border-left: none !important; }
