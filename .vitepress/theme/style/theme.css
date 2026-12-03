@@ -194,3 +194,7 @@
 }
 
 /* custom-callouts */
+
+.VPDocAsideOutline .outline-marker { display: none !important; }
+
+.VPDocAsideOutline .content { border-left: none !important; }
