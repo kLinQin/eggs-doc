@@ -202,3 +202,11 @@
 .VPDocAsideOutline .outline-link:hover {
   color: var(--vp-c-brand-1);
 }
+
+.VPDocAsideOutline .outline-title {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--vp-c-bg);
+  padding-bottom: 8px;
+}
