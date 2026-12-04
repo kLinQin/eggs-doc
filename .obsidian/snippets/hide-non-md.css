@@ -31,3 +31,8 @@
 .nav-folder:has(.nav-folder-title[data-path="Scripts"]) {
   display: none !important;
 }
+
+/* hide-folder-Templates */
+.nav-folder:has(.nav-folder-title[data-path="Templates"]) {
+  display: none !important;
+}
