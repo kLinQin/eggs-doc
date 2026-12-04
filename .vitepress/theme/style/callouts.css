@@ -112,3 +112,59 @@
 
 
 /* heading-colors */
+
+:root {
+  --vp-custom-block-quote-border: rgba(14, 165, 233, 0.3);
+  --vp-custom-block-quote-bg: rgba(14, 165, 233, 0.10);
+  --vp-custom-block-quote-text: #075985;
+  --vp-custom-block-abstract-border: rgba(79, 70, 229, 0.3);
+  --vp-custom-block-abstract-bg: rgba(79, 70, 229, 0.10);
+  --vp-custom-block-abstract-text: #3730a3;
+  --vp-custom-block-summary-border: rgba(8, 145, 178, 0.3);
+  --vp-custom-block-summary-bg: rgba(8, 145, 178, 0.10);
+  --vp-custom-block-summary-text: #155e75;
+  --vp-custom-block-todo-border: rgba(22, 163, 74, 0.3);
+  --vp-custom-block-todo-bg: rgba(22, 163, 74, 0.10);
+  --vp-custom-block-todo-text: #166534;
+  --vp-custom-block-success-border: rgba(101, 163, 13, 0.3);
+  --vp-custom-block-success-bg: rgba(101, 163, 13, 0.10);
+  --vp-custom-block-success-text: #3f6212;
+  --vp-custom-block-question-border: rgba(219, 39, 119, 0.3);
+  --vp-custom-block-question-bg: rgba(219, 39, 119, 0.10);
+  --vp-custom-block-question-text: #9d174d;
+  --vp-custom-block-failure-border: rgba(234, 88, 12, 0.3);
+  --vp-custom-block-failure-bg: rgba(234, 88, 12, 0.10);
+  --vp-custom-block-failure-text: #7c2d12;
+  --vp-custom-block-example-border: rgba(147, 51, 234, 0.3);
+  --vp-custom-block-example-bg: rgba(147, 51, 234, 0.10);
+  --vp-custom-block-example-text: #6b21a8;
+  --vp-custom-block-cite-border: rgba(217, 119, 6, 0.3);
+  --vp-custom-block-cite-bg: rgba(217, 119, 6, 0.10);
+  --vp-custom-block-cite-text: #78350f;
+  --vp-custom-block-bug-border: rgba(225, 29, 72, 0.3);
+  --vp-custom-block-bug-bg: rgba(225, 29, 72, 0.10);
+  --vp-custom-block-bug-text: #881337;
+}
+.custom-block.quote { border-color: var(--vp-custom-block-quote-border) !important; background-color: var(--vp-custom-block-quote-bg) !important; }
+.custom-block.quote .custom-block-title { color: var(--vp-custom-block-quote-text) !important; }
+.custom-block.abstract { border-color: var(--vp-custom-block-abstract-border) !important; background-color: var(--vp-custom-block-abstract-bg) !important; }
+.custom-block.abstract .custom-block-title { color: var(--vp-custom-block-abstract-text) !important; }
+.custom-block.summary { border-color: var(--vp-custom-block-summary-border) !important; background-color: var(--vp-custom-block-summary-bg) !important; }
+.custom-block.summary .custom-block-title { color: var(--vp-custom-block-summary-text) !important; }
+.custom-block.todo { border-color: var(--vp-custom-block-todo-border) !important; background-color: var(--vp-custom-block-todo-bg) !important; }
+.custom-block.todo .custom-block-title { color: var(--vp-custom-block-todo-text) !important; }
+.custom-block.success { border-color: var(--vp-custom-block-success-border) !important; background-color: var(--vp-custom-block-success-bg) !important; }
+.custom-block.success .custom-block-title { color: var(--vp-custom-block-success-text) !important; }
+.custom-block.question { border-color: var(--vp-custom-block-question-border) !important; background-color: var(--vp-custom-block-question-bg) !important; }
+.custom-block.question .custom-block-title { color: var(--vp-custom-block-question-text) !important; }
+.custom-block.failure { border-color: var(--vp-custom-block-failure-border) !important; background-color: var(--vp-custom-block-failure-bg) !important; }
+.custom-block.failure .custom-block-title { color: var(--vp-custom-block-failure-text) !important; }
+.custom-block.example { border-color: var(--vp-custom-block-example-border) !important; background-color: var(--vp-custom-block-example-bg) !important; }
+.custom-block.example .custom-block-title { color: var(--vp-custom-block-example-text) !important; }
+.custom-block.cite { border-color: var(--vp-custom-block-cite-border) !important; background-color: var(--vp-custom-block-cite-bg) !important; }
+.custom-block.cite .custom-block-title { color: var(--vp-custom-block-cite-text) !important; }
+.custom-block.bug { border-color: var(--vp-custom-block-bug-border) !important; background-color: var(--vp-custom-block-bug-bg) !important; }
+.custom-block.bug .custom-block-title { color: var(--vp-custom-block-bug-text) !important; }
+.custom-block.summary { --callout-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z'/><path d='M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z'/></svg>"); }
+.custom-block.todo { --callout-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m9 11 3 3L22 4'/><path d='M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11'/></svg>"); }
+.custom-block.cite { --callout-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z'/></svg>"); }

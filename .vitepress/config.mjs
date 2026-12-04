@@ -368,7 +368,7 @@ function obsidianBlockquoteCalloutPlugin(md) {
         tok.type = 'obsidian_quote_open';
         tok.meta = { title: (m[3] || '').trim() || 'Quote' };
         tokens[closeIdx].type = 'obsidian_quote_close';
-        i = closeIdx + 1;
+        i = closeIdx;
         continue;
       }
       const rest = nl === -1 ? '' : full.slice(nl + 1);
@@ -378,12 +378,24 @@ function obsidianBlockquoteCalloutPlugin(md) {
       newTok.content = rest;
       newTok.children = children;
       tokens[firstInline] = newTok;
-      tok.type = 'obsidian_callout_open';
-      tok.meta = { title: (m[3] || '').trim() || LABELS[type] || type, type, collapsed };
-      tokens[closeIdx].type = 'obsidian_callout_close';
-      i = closeIdx + 1;
+      if (m[2]) {
+        tok.type = 'obsidian_callout_open';
+        tok.meta = { title: (m[3] || '').trim() || LABELS[type] || type, type, collapsed };
+        tokens[closeIdx].type = 'obsidian_callout_close';
+      } else {
+        tok.type = 'obsidian_callout_box_open';
+        tok.meta = { title: (m[3] || '').trim() || LABELS[type] || type, type };
+        tokens[closeIdx].type = 'obsidian_callout_box_close';
+      }
+      i = closeIdx;
     }
   });
+
+  md.renderer.rules.obsidian_callout_box_open = (tokens, idx) => {
+    const meta = tokens[idx].meta;
+    return '<div class="custom-block ' + meta.type + '"><p class="custom-block-title">' + meta.title + '</p>\n';
+  };
+  md.renderer.rules.obsidian_callout_box_close = () => '</div>\n';
 }
 
 function obsidianCommentPlugin(md) {
