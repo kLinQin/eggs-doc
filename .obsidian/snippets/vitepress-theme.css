@@ -74,9 +74,3 @@
   color: hsl(12, 94%, 62%) !important;
   font-weight: 600 !important;
 }
-
-/* bold-vitepress */
-.markdown-preview-view strong,
-.markdown-source-view.mod-cm6 strong {
-  color: hsl(12, 94%, 62%);
-}

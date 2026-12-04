@@ -193,16 +193,7 @@
 }
 
 
-/* strong-brand */
-.vp-doc strong {
-  color: hsl(12, 93%, 43%);
-}
-.dark .vp-doc strong {
-  color: #d97757;
-}
-:root[data-svelte-theme="svelte"] .vp-doc strong {
-  color: hsl(12, 94%, 62%);
-}
+
 
 
 /* home-features-scroll */
