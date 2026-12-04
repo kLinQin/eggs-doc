@@ -1,0 +1,33 @@
+/* Sembunyikan file non-markdown di file explorer.
+   Aktifkan via Settings > Appearance > CSS snippets. */
+.nav-file-title[data-path]:not([data-path$=".md"]):not([data-path$=".png"]):not([data-path$=".jpg"]):not([data-path$=".jpeg"]):not([data-path$=".webp"]):not([data-path$=".gif"]):not([data-path$=".svg"]) {
+  display: none !important;
+}
+
+/* hide-file-api-examples-md */
+.nav-file-title[data-path="api-examples.md"] {
+  display: none !important;
+}
+
+/* hide-file-index-md */
+.nav-file-title[data-path="index.md"] {
+  display: none !important;
+}
+
+/* hide-file-markdown-examples-md */
+.nav-file-title[data-path="markdown-examples.md"] {
+  display: none !important;
+}
+
+/* hide-folder-node_modules */
+.nav-folder:has(.nav-folder-title[data-path="node_modules"]) {
+  display: none !important;
+}
+.nav-folder:has(.nav-folder-title[data-path="public"]) {
+  display: none !important;
+}
+
+/* hide-folder-Scripts */
+.nav-folder:has(.nav-folder-title[data-path="Scripts"]) {
+  display: none !important;
+}

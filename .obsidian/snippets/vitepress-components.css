@@ -1,0 +1,78 @@
+/* VitePress component match: steps, accordion, tabs
+   Accent #d97757 (sama dengan vitepress-theme.css) */
+
+/* ===== STEPS =====
+   Cara pakai (pilih salah satu):
+   1) Callout:   > [!steps] diikuti daftar bernomor
+   2) HTML block: <div class="steps"> ... </div>
+   3) List biasa: <ol class="steps"> ... </ol> */
+.callout[data-callout="steps"],
+div.steps,
+ol.steps {
+  list-style: none;
+  counter-reset: steps-counter;
+  margin: 1em 0;
+  padding: 0;
+}
+ol.steps > li {
+  counter-increment: steps-counter;
+  position: relative;
+  padding-left: 3.4em;
+  margin: 0 0 1.3em;
+}
+ol.steps > li:last-child { margin-bottom: 0; }
+ol.steps > li::before {
+  content: counter(steps-counter);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2em;
+  height: 2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d97757;
+  color: #fff;
+  font-size: 0.85em;
+  font-weight: 700;
+  border-radius: 50%;
+  z-index: 1;
+}
+ol.steps > li::after {
+  content: '';
+  position: absolute;
+  left: calc(1em - 3px);
+  top: 2em;
+  bottom: -1.3em;
+  width: 2px;
+  transform: translateX(-50%);
+  background: var(--background-modifier-border);
+}
+ol.steps > li:last-child::after { display: none; }
+
+details.acc {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  margin: 0.75em 0;
+  overflow: hidden;
+}
+details.acc summary {
+  cursor: pointer;
+  padding: 0.6em 1em;
+  background: var(--background-secondary-alt);
+  color: #d97757;
+  font-weight: 600;
+  list-style: none;
+}
+details.acc summary::-webkit-details-marker { display: none; }
+details.acc summary::before {
+  content: '▸';
+  display: inline-block;
+  margin-right: 0.5em;
+  transition: transform 0.15s;
+}
+details.acc[open] summary::before { transform: rotate(90deg); }
+details.acc summary:hover { background: var(--background-modifier-hover); }
+details.acc[open] summary { border-bottom: 1px solid var(--background-modifier-border); }
+details.acc .details-content { padding: 0.8em 1em; }
+

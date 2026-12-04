@@ -1,0 +1,23 @@
+/* vitepress-chart.css — default palette utk obsidian-charts (cocok dgn CHART_PALETTE di VitePress) */
+.markdown-preview-view, .markdown-source-view, .block-language-chart {
+  --chart-color-1: #0ea5e9;
+  --chart-color-2: #f59e0b;
+  --chart-color-3: #8b5cf6;
+  --chart-color-4: #10b981;
+  --chart-color-5: #ef4444;
+  --chart-color-6: #3b82f6;
+}
+.block-language-chart {
+  margin: 16px 0;
+}
+.block-language-chart canvas {
+  max-width: 100%;
+}
+
+/* theme-aware chart grid */
+body.theme-dark .block-language-chart {
+  --background-modifier-border: rgba(255, 255, 255, 0.14);
+}
+body:not(.theme-dark) .block-language-chart {
+  --background-modifier-border: rgba(0, 0, 0, 0.12);
+}
