@@ -522,6 +522,28 @@ function hexToRgba(hex, a) {
   return 'rgba(' + ((n >> 16) & 255) + ', ' + ((n >> 8) & 255) + ', ' + (n & 255) + ', ' + a + ')';
 }
 
+function hexToRgb(hex) {
+  const h = String(hex || '').replace('#', '');
+  if (!h || !/^[0-9a-fA-F]+$/.test(h) || (h.length !== 3 && h.length !== 6)) return null;
+  const full = h.length === 3 ? h.split('').map(c => c + c).join('') : h;
+  const n = parseInt(full, 16);
+  return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+}
+
+function softenHex(hex, amt) {
+  const rgb = hexToRgb(hex);
+  if (!rgb) return hex;
+  const k = Math.max(0, Math.min(1, amt));
+  const mixed = rgb.map(v => Math.round(v + (255 - v) * k));
+  return 'rgb(' + mixed.join(', ') + ')';
+}
+
+function rgbaOf(hex, a) {
+  const base = softenHex(hex, 0.35);
+  const rgb = base.match(/\d+/g);
+  return 'rgba(' + rgb[0] + ', ' + rgb[1] + ', ' + rgb[2] + ', ' + a + ')';
+}
+
 function obsidianChartConfig(yaml) {
   const type = String(yaml.type || 'bar').toLowerCase();
   const labels = yaml.labels || [];
@@ -533,26 +555,47 @@ function obsidianChartConfig(yaml) {
 
   if (isFlat) {
     const s = series[0] || {};
-    datasets.push({ data: s.data || [] });
+    const rawColors = Array.isArray(s.color) && s.color.length ? s.color : (s.color ? [s.color] : CHART_PALETTE);
+    const colors = rawColors.map((c, i) => c || CHART_PALETTE[i % CHART_PALETTE.length]);
+    datasets.push({
+      data: s.data || [],
+      backgroundColor: colors.map(c => rgbaOf(c, 0.8)),
+      borderColor: colors.map(c => softenHex(c, 0.1)),
+      borderWidth: 2
+    });
   } else if (type === 'scatter') {
     for (const s of series) {
+      const color = s.color || CHART_PALETTE[0];
       datasets.push({
         label: s.title,
         data: s.data || [],
         showLine: false,
-        pointRadius: 4
+        pointRadius: 4,
+        pointBackgroundColor: rgbaOf(color, 0.85),
+        pointBorderColor: rgbaOf(color, 0.85)
       });
     }
   } else {
     for (let i = 0; i < series.length; i++) {
       const s = series[i];
-      datasets.push({
+      const color = s.color || CHART_PALETTE[i % CHART_PALETTE.length];
+      const ds = {
         label: s.title,
         data: s.data || [],
         tension: yaml.tension !== undefined ? yaml.tension : (type === 'line' ? 0.3 : 0),
         fill: s.fill !== undefined ? s.fill : (yaml.fill !== undefined ? yaml.fill : false),
         borderWidth: 2
-      });
+      };
+      if (type === 'bar') {
+        ds.backgroundColor = rgbaOf(color, 0.5);
+        ds.borderColor = rgbaOf(color, 0.85);
+      } else {
+        ds.borderColor = rgbaOf(color, 0.9);
+        ds.pointBackgroundColor = rgbaOf(color, 0.9);
+        ds.pointBorderColor = rgbaOf(color, 0.9);
+        ds.backgroundColor = rgbaOf(color, 0.25);
+      }
+      datasets.push(ds);
     }
   }
 
