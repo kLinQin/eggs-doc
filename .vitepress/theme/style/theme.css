@@ -284,3 +284,68 @@
   --shiki-token-punctuation: var(--shiki-color-text);
   --shiki-token-link: var(--shiki-token-keyword);
 }
+
+/* no-transition saat mode svelte */
+:root[data-svelte-theme] *,
+:root[data-svelte-theme] *::before,
+:root[data-svelte-theme] *::after {
+  transition: none !important;
+}
+
+/* ===== svelte light (netral) ===== */
+:root:not(.dark) {
+  --vp-c-bg: hsl(0, 0%, 100%);
+  --vp-c-bg-alt: hsl(0, 0%, 99.3%);
+  --vp-c-bg-elv: hsl(0, 0%, 98.2%);
+  --vp-c-bg-soft: hsl(0, 0%, 95%);
+
+  --vp-c-text-1: hsl(0, 0%, 15%);
+  --vp-c-text-2: hsl(0, 0%, 40%);
+  --vp-c-text-3: hsl(0, 0%, 50%);
+
+  --vp-c-border: hsl(0, 0%, 92%);
+  --vp-c-divider: hsl(0, 0%, 92%);
+  --vp-c-gutter: hsl(0, 0%, 100%);
+
+  --vp-c-brand-1: hsl(12, 93%, 43%);
+  --vp-c-brand-2: hsl(12, 93%, 52%);
+  --vp-c-brand-3: hsl(12, 93%, 43%);
+  --vp-c-brand-soft: hsla(12, 93%, 43%, 0.14);
+
+  --vp-c-default-1: hsl(0, 0%, 40%);
+  --vp-c-default-2: hsl(0, 0%, 50%);
+  --vp-c-default-3: hsl(0, 0%, 60%);
+  --vp-c-default-soft: hsla(0, 0%, 40%, 0.14);
+
+  --vp-c-tip-1: hsl(140, 40%, 35%);
+  --vp-c-tip-2: hsl(140, 40%, 45%);
+  --vp-c-tip-3: hsl(140, 40%, 30%);
+  --vp-c-tip-soft: hsla(140, 40%, 35%, 0.14);
+
+  --vp-c-warning-1: hsl(30, 100%, 30%);
+  --vp-c-warning-2: hsl(30, 100%, 40%);
+  --vp-c-warning-3: hsl(30, 100%, 25%);
+  --vp-c-warning-soft: hsla(30, 100%, 30%, 0.14);
+
+  --vp-c-danger-1: hsl(0, 70%, 40%);
+  --vp-c-danger-2: hsl(0, 70%, 50%);
+  --vp-c-danger-3: hsl(0, 70%, 35%);
+  --vp-c-danger-soft: hsla(0, 70%, 40%, 0.14);
+
+  --vp-c-note-1: hsl(204, 100%, 38%);
+  --vp-c-note-2: hsl(204, 100%, 48%);
+  --vp-c-note-3: hsl(204, 100%, 33%);
+  --vp-c-note-soft: hsla(204, 100%, 38%, 0.14);
+
+  --vp-c-important-1: hsl(280, 60%, 45%);
+  --vp-c-important-2: hsl(280, 60%, 55%);
+  --vp-c-important-3: hsl(280, 60%, 40%);
+  --vp-c-important-soft: hsla(280, 60%, 45%, 0.14);
+
+  --vp-c-neutral-inverse: hsl(0, 0%, 15%);
+  --vp-c-shadow-3: rgba(0, 0, 0, 0.14);
+}
+
+:root:not(.dark) ::selection {
+  background: hsla(204, 100%, 63%, 0.3);
+}

@@ -1,16 +1,28 @@
 /* ===== docs theme: typography.css (dari style.css L464–L487) ===== */
-.vp-doc h1 { color: var(--vp-c-brand-3); }
-.vp-doc h2 { color: var(--vp-c-brand-1); }
-.vp-doc h3 { color: var(--vp-c-brand-2); }
-.vp-doc h4 { color: #e79a80; }
-.vp-doc h5 { color: #ecb39e; }
-.vp-doc h6 { color: #f0c6b8; }
-.dark .vp-doc h1 { color: #ffb38a; }
-.dark .vp-doc h2 { color: var(--vp-c-brand-1); }
-.dark .vp-doc h3 { color: var(--vp-c-brand-2); }
-.dark .vp-doc h4 { color: #e79a80; }
-.dark .vp-doc h5 { color: #ecb39e; }
-.dark .vp-doc h6 { color: #f0c6b8; }
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3,
+.vp-doc h4,
+.vp-doc h5,
+.vp-doc h6 {
+  color: hsl(12, 93%, 43%);
+}
+.dark .vp-doc h1,
+.dark .vp-doc h2,
+.dark .vp-doc h3,
+.dark .vp-doc h4,
+.dark .vp-doc h5,
+.dark .vp-doc h6 {
+  color: #d97757;
+}
+:root[data-svelte-theme="svelte"] .vp-doc h1,
+:root[data-svelte-theme="svelte"] .vp-doc h2,
+:root[data-svelte-theme="svelte"] .vp-doc h3,
+:root[data-svelte-theme="svelte"] .vp-doc h4,
+:root[data-svelte-theme="svelte"] .vp-doc h5,
+:root[data-svelte-theme="svelte"] .vp-doc h6 {
+  color: hsl(12, 94%, 62%);
+}
 
 
 /* outline-active-color */
