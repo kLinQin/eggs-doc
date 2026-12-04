@@ -1,6 +1,8 @@
 /* VitePress theme match: Svelte accent hsl(12, 94%, 62%) */
 
 /* ===== TABLES ===== */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=EB+Garamond:wght@400;500;600&family=Fira+Mono&family=Fira+Sans:wght@400;500;600;700&display=swap');
+
 .markdown-preview-view table,
 .markdown-source-view.mod-cm6 table {
   border-collapse: collapse;
@@ -73,4 +75,83 @@
 .markdown-source-view.mod-cm6 ol > li::marker {
   color: hsl(12, 94%, 62%) !important;
   font-weight: 600 !important;
+}
+
+/* VitePress typography sync */
+body {
+  --font-text-theme: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  --font-interface-theme: 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-monospace-theme: 'Fira Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 {
+  font-family: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  font-size: 21px;
+  line-height: 1.405;
+}
+
+.markdown-preview-view p,
+.markdown-preview-view li,
+.markdown-source-view.mod-cm6 .cm-line {
+  line-height: 1.405;
+}
+
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6,
+.markdown-source-view.mod-cm6 .HyperMD-header-1,
+.markdown-source-view.mod-cm6 .HyperMD-header-2,
+.markdown-source-view.mod-cm6 .HyperMD-header-3,
+.markdown-source-view.mod-cm6 .HyperMD-header-4,
+.markdown-source-view.mod-cm6 .HyperMD-header-5,
+.markdown-source-view.mod-cm6 .HyperMD-header-6 {
+  font-family: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  line-height: 1.2;
+}
+
+.markdown-preview-view h1,
+.markdown-source-view.mod-cm6 .HyperMD-header-1 {
+  font-size: 36px;
+}
+
+.markdown-preview-view h2,
+.markdown-source-view.mod-cm6 .HyperMD-header-2 {
+  font-size: 30px;
+}
+
+.markdown-preview-view h3,
+.markdown-source-view.mod-cm6 .HyperMD-header-3 {
+  font-size: 28px;
+}
+
+.markdown-preview-view h4,
+.markdown-source-view.mod-cm6 .HyperMD-header-4 {
+  font-size: 24px;
+}
+
+.markdown-preview-view h5,
+.markdown-source-view.mod-cm6 .HyperMD-header-5 {
+  font-size: 20px;
+}
+
+.markdown-preview-view h6,
+.markdown-source-view.mod-cm6 .HyperMD-header-6 {
+  font-size: 16px;
+}
+
+.markdown-preview-view code,
+.markdown-source-view.mod-cm6 .cm-inline-code,
+.markdown-source-view.mod-cm6 .HyperMD-codeblock {
+  font-family: 'Fira Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@media (min-width: 960px) {
+  .markdown-preview-view h1,
+  .markdown-source-view.mod-cm6 .HyperMD-header-1 {
+    font-size: 54px;
+  }
 }

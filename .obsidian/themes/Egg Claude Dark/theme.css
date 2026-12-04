@@ -70,18 +70,10 @@
 }
 
 .markdown-source-view.mod-cm6 h1,
-.markdown-source-view.mod-cm6 h2,
-.markdown-source-view.mod-cm6 h3,
-.markdown-source-view.mod-cm6 h4,
-.markdown-source-view.mod-cm6 h5,
-.markdown-source-view.mod-cm6 h6 { color: hsl(12, 94%, 62%); }
+.markdown-source-view.mod-cm6 h2 { color: hsl(12, 94%, 62%); }
 
 .markdown-preview-view h1,
-.markdown-preview-view h2,
-.markdown-preview-view h3,
-.markdown-preview-view h4,
-.markdown-preview-view h5,
-.markdown-preview-view h6 {
+.markdown-preview-view h2 {
   color: hsl(12, 94%, 62%);
 }
 
