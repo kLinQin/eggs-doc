@@ -247,7 +247,7 @@ function pageItem(abs, rel) {
   const base = path.basename(abs, '.md')
   return { text: iconFor(base) + title, link: '/' + rel.replace(/\\/g, '/').replace(/\.md$/, '') }
 }
-const SKIP_DIRS = new Set(['node_modules', 'public', '.git', '.vitepress', 'Templates', 'images'])
+const SKIP_DIRS = new Set(['node_modules', 'public', '.git', '.vitepress', 'Templates', 'images', 'Scripts'])
 const LABELS = { fb: 'Food and Beverages' }
 
 function buildItems(absDir, relDir) {
@@ -637,7 +637,7 @@ export default defineConfig({
     }
   },
   head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]],
-  srcExclude: ['Templates/**', '**/*.bak'],
+  srcExclude: ['Templates/**', 'Scripts/**', '**/*.bak'],
   markdown: {
     config: (md) => {
       md.use(markdownSteps)
