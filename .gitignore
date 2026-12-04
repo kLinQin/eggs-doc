@@ -8,4 +8,6 @@ cache/
 .obsidian/*
 !.obsidian/snippets/
 !.obsidian/snippets/*
+!.obsidian/themes/
+!.obsidian/themes/**
 .obsidian.old/

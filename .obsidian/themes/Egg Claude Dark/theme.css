@@ -1,0 +1,93 @@
+.theme-dark {
+  --background-primary: hsl(220, 10%, 12%);
+  --background-primary-alt: hsl(220, 10%, 13%);
+  --background-secondary: hsl(220, 8%, 10%);
+  --background-secondary-alt: hsl(220, 12%, 14%);
+  --background-modifier-border: hsl(220, 15%, 22%);
+  --background-modifier-border-hover: hsl(220, 15%, 30%);
+  --background-modifier-box-shadow: rgba(0, 0, 0, 0.3);
+  --background-modifier-hover: hsl(220, 14%, 18%);
+  --background-modifier-active-hover: hsl(220, 15%, 21%);
+  --background-modifier-error: #e07161;
+  --background-modifier-error-hover: #e08a7d;
+  --background-modifier-success: #788c5d;
+  --background-modifier-message: hsl(220, 12%, 16%);
+  --background-modifier-cover: hsla(220, 10%, 12%, 0.85);
+
+  --text-normal: hsl(220, 2%, 90%);
+  --text-muted: hsl(220, 5%, 65%);
+  --text-faint: hsl(220, 5%, 55%);
+  --text-accent: hsl(12, 94%, 62%);
+  --text-accent-hover: hsl(12, 94%, 72%);
+  --text-error: #e07161;
+  --text-success: hsl(140, 40%, 72%);
+  --text-highlight-bg: hsla(41, 37%, 68%, 0.25);
+  --text-highlight-bg-active: hsla(41, 37%, 68%, 0.35);
+  --text-selection: hsla(204, 100%, 63%, 0.3);
+  --text-on-accent: hsl(220, 10%, 12%);
+
+  --interactive-normal: hsl(220, 12%, 14%);
+  --interactive-hover: hsl(220, 14%, 18%);
+  --interactive-accent: hsl(12, 94%, 62%);
+  --interactive-accent-hover: hsl(12, 94%, 70%);
+  --interactive-accent-strong: hsl(12, 94%, 72%);
+
+  --scrollbar-bg: transparent;
+  --scrollbar-thumb-bg: hsl(220, 15%, 25%);
+  --scrollbar-active-thumb-bg: hsl(220, 15%, 32%);
+
+  --titlebar-background: hsl(220, 10%, 12%);
+  --titlebar-background-focused: hsl(220, 10%, 12%);
+  --divider-color: hsl(220, 15%, 22%);
+  --blockquote-border: hsl(220, 15%, 22%);
+  --checkbox-border-color: hsl(220, 15%, 32%);
+  --input-focus-border-color: hsl(12, 94%, 62%);
+  --input-focus-outline: 1px solid hsl(12, 94%, 62%);
+
+  --code-background: hsl(220, 10%, 13%);
+  --code-normal: hsl(45, 7%, 75%);
+  --code-comment: hsl(0, 0%, 55%);
+  --code-keyword: hsl(204, 88%, 65%);
+  --code-value: hsl(41, 37%, 68%);
+  --code-string: hsl(41, 37%, 68%);
+  --code-function: hsl(19, 67%, 75%);
+  --code-property: hsl(220, 3%, 80%);
+  --code-punctuation: hsl(220, 5%, 65%);
+  --code-operator: hsl(220, 3%, 80%);
+  --code-tag: hsl(12, 94%, 62%);
+  --code-attribute: hsl(204, 88%, 65%);
+  --code-number: hsl(41, 37%, 68%);
+  --code-type: hsl(204, 88%, 65%);
+  --code-important: hsl(12, 94%, 62%);
+
+  --graph-text: hsl(220, 3%, 80%);
+  --graph-line: hsl(220, 15%, 22%);
+  --graph-node: hsl(220, 5%, 65%);
+  --graph-node-focused: hsl(12, 94%, 62%);
+  --graph-node-unresolved: hsl(220, 5%, 55%);
+  --graph-node-attachment: hsl(204, 88%, 65%);
+  --graph-node-tag: hsl(140, 40%, 65%);
+}
+
+.markdown-source-view.mod-cm6 h1,
+.markdown-source-view.mod-cm6 h2,
+.markdown-source-view.mod-cm6 h3,
+.markdown-source-view.mod-cm6 h4,
+.markdown-source-view.mod-cm6 h5,
+.markdown-source-view.mod-cm6 h6 { color: hsl(12, 94%, 62%); }
+
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6 {
+  color: hsl(12, 94%, 62%);
+}
+
+.markdown-preview-view h2,
+.markdown-source-view.mod-cm6 h2 {
+  border-top: 1px solid var(--background-modifier-border);
+  padding-top: 24px;
+  margin: 48px 0 16px;
+}
