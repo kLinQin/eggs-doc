@@ -469,3 +469,138 @@ Sumber resep ini.[^4]
 
 > [!bug] Bug
 > Contoh callout bug.
+
+
+
+---
+
+## Contoh Chart (Uji Render)
+
+> Catatan: format ` ```chart ` adalah plugin Obsidian "Charts". Di situs VitePress blok ini tampil sebagai kode, bukan chart.
+
+### Bar
+
+```chart
+type: bar
+labels: [Jan, Feb, Mar, Apr, Mei, Jun]
+series:
+  - title: Penjualan (juta)
+    data: [40, 55, 48, 70, 85, 92]
+    color: "#0ea5e9"
+  - title: Target
+    data: [50, 50, 50, 50, 50, 50]
+    color: "#94a3b8"
+tension: 0.2
+width: 80%
+labelColors: false
+fill: false
+beginAtZero: true
+bestFit: false
+bestFitTitle: undefined
+bestFitNumber: 0
+```
+
+### Line
+
+```chart
+type: line
+labels: [Senin, Selasa, Rabu, Kamis, Jumat, Sabtu]
+series:
+  - title: Pengunjung
+    data: [120, 150, 135, 180, 210, 260]
+    color: "#f59e0b"
+  - title: Transaksi
+    data: [90, 110, 100, 140, 165, 200]
+    color: "#8b5cf6"
+tension: 0.3
+width: 80%
+labelColors: false
+fill: false
+beginAtZero: true
+bestFit: false
+bestFitTitle: undefined
+bestFitNumber: 0
+```
+
+### Pie
+
+```chart
+type: pie
+labels: [Kopi, Teh, Jus, Mocktail]
+series:
+  - data: [45, 30, 15, 25]
+    color: ["#7c3aed", "#0ea5e9", "#f59e0b", "#10b981"]
+width: 80%
+labelColors: false
+```
+
+### Doughnut
+
+```chart
+type: doughnut
+labels: [Sarapan, Makan Siang, Makan Malam, Camilan]
+series:
+  - data: [30, 40, 25, 15]
+    color: ["#ef4444", "#3b82f6", "#22c55e", "#eab308"]
+width: 80%
+labelColors: false
+```
+
+### Radar
+
+```chart
+type: radar
+labels: [Rasa, Harga, Kebersihan, Pelayanan, Suasana]
+series:
+  - title: Kafe A
+    data: [4, 3, 5, 4, 3]
+    color: "#8b5cf6"
+  - title: Kafe B
+    data: [3, 4, 4, 5, 4]
+    color: "#f97316"
+width: 80%
+labelColors: false
+fill: false
+```
+
+### PolarArea
+
+```chart
+type: polarArea
+labels: [Appetizer, Main Course, Dessert, Minuman]
+series:
+  - data: [25, 35, 15, 25]
+    color: ["#06b6d4", "#f43f5e", "#a3e635", "#eab308"]
+width: 80%
+labelColors: false
+```
+
+### Scatter
+
+```chart
+type: scatter
+labels: [08.00, 10.00, 12.00, 14.00, 16.00, 18.00]
+series:
+  - title: Order per Jam
+    data:
+      - x: 8
+        y: 12
+      - x: 10
+        y: 25
+      - x: 12
+        y: 40
+      - x: 14
+        y: 38
+      - x: 16
+        y: 30
+      - x: 18
+        y: 22
+    color: "#22c55e"
+tension: 0
+width: 80%
+labelColors: false
+fill: false
+beginAtZero: true
+bestFit: false
+```
+
