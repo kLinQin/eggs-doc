@@ -15,7 +15,7 @@
 @media (max-width: 767px) {
   .md-tabs-btn {
     padding: 5px 10px;
-    font-size: 13px;
+    font-size: var(--vp-font-size-ui-small);
     flex-shrink: 0;
   }
 }
@@ -24,7 +24,7 @@
   border: 1px solid transparent;
   border-radius: 6px;
   padding: 6px 14px;
-  font-size: 14px;
+  font-size: var(--vp-font-size-tab);
   font-weight: 500;
   cursor: pointer;
   background: transparent;

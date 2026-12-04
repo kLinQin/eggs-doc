@@ -189,7 +189,7 @@
 
 /* sidebar-caret-size */
 .VPSidebarItem .caret-icon {
-  font-size: 20px !important;
+  font-size: var(--vp-font-size-caret) !important;
 }
 
 

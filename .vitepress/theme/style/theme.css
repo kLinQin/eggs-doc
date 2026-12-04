@@ -162,7 +162,7 @@
   align-items: center;
   justify-content: center;
   font-weight: bold;
-  font-size: 0.8rem;
+  font-size: var(--vp-font-size-note);
   box-shadow: 0 0 0 4px var(--vp-c-bg);
 }
 .steps ol > li::after {
@@ -221,9 +221,9 @@
   --vp-c-bg-elv: hsl(var(--sk-bg-hue), 12%, 14%);
   --vp-c-bg-soft: hsl(var(--sk-bg-hue), 14%, 16%);
 
-  --vp-c-text-1: hsl(var(--sk-bg-hue), 2%, 90%);
-  --vp-c-text-2: hsl(var(--sk-bg-hue), 3%, 80%);
-  --vp-c-text-3: hsl(var(--sk-bg-hue), 5%, 65%);
+  --vp-c-text-1: hsl(var(--sk-bg-hue), 3%, 80%);
+  --vp-c-text-2: hsl(var(--sk-bg-hue), 5%, 65%);
+  --vp-c-text-3: hsl(var(--sk-bg-hue), 5%, 55%);
 
   --vp-c-border: hsl(var(--sk-bg-hue), 15%, 22%);
   --vp-c-divider: hsl(var(--sk-bg-hue), 15%, 22%);

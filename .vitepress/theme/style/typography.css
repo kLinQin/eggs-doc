@@ -1,26 +1,71 @@
+:root {
+  --vp-font-family-base: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  --vp-font-family-heading: 'DM Serif Display', 'EB Garamond', Georgia, serif;
+  --vp-font-family-mono: 'Fira Mono', ui-monospace, SFMono-Regular, monospace;
+  --vp-font-family-body: 'EB Garamond', Georgia, 'Times New Roman', serif;
+
+  --vp-font-size-h1: 2.25rem;
+  --vp-font-size-h2: 1.875rem;
+  --vp-font-size-h3: 28px;
+  --vp-font-size-h4: 24px;
+  --vp-font-size-h5: 20px;
+  --vp-font-size-h6: 16px;
+  --vp-font-size-body: 1.3125rem;
+  --vp-font-size-body-small: 1rem;
+  --vp-font-size-ui-small: 0.8125rem;
+  --vp-font-size-ui-medium: 1rem;
+  --vp-font-size-ui-large: 1.875rem;
+  --vp-font-size-code: 0.875rem;
+  --vp-font-size-outline: 14px;
+  --vp-font-size-small-em: 0.85em;
+  --vp-font-size-label: 0.9em;
+  --vp-font-size-caret: 20px;
+  --vp-font-size-tab: 0.8125rem;
+  --vp-font-size-note: 0.8rem;
+
+  --vp-line-height-heading: 1.2;
+  --vp-line-height-body: 1.5;
+  --vp-line-height-body-small: calc(1.5 * var(--vp-font-size-body-small));
+
+  --vp-font-h1: 500 var(--vp-font-size-h1) / 1.2 var(--vp-font-family-heading);
+  --vp-font-h2: 500 var(--vp-font-size-h2) / 1.2 var(--vp-font-family-heading);
+  --vp-font-h3: 500 var(--vp-font-size-h3) / 1.2 var(--vp-font-family-heading);
+  --vp-font-h4: 500 var(--vp-font-size-h4) / 1.2 var(--vp-font-family-heading);
+  --vp-font-h5: 500 var(--vp-font-size-h5) / 1.2 var(--vp-font-family-heading);
+  --vp-font-h6: 500 var(--vp-font-size-h6) / 1.2 var(--vp-font-family-heading);
+  --vp-font-body: 400 var(--vp-font-size-body) / var(--vp-line-height-body) var(--vp-font-family-body);
+  --vp-font-code: 400 var(--vp-font-size-code) / 1.7 var(--vp-font-family-mono);
+}
+
+@media (min-width: 960px) {
+  :root {
+    --vp-font-size-h1: 3.375rem;
+  }
+}
+
+.VPNavBar,
+.VPSidebar,
+.VPButton,
+.VPDocAside,
+.VPFooter,
+.VPLocalSearchBox,
+.VPLocalNavOutlineDropdown button,
+.VPLocalNavOutlineDropdown .outline-link,
+.VPLocalNavOutlineDropdown .top-link {
+  font-family: 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
 /* ===== docs theme: typography.css (dari style.css L464–L487) ===== */
 .vp-doc h1,
-.vp-doc h2,
-.vp-doc h3,
-.vp-doc h4,
-.vp-doc h5,
-.vp-doc h6 {
+.vp-doc h2 {
   color: hsl(12, 93%, 43%);
 }
 .dark .vp-doc h1,
-.dark .vp-doc h2,
-.dark .vp-doc h3,
-.dark .vp-doc h4,
-.dark .vp-doc h5,
-.dark .vp-doc h6 {
+.dark .vp-doc h2 {
   color: #d97757;
 }
 :root[data-svelte-theme="svelte"] .vp-doc h1,
-:root[data-svelte-theme="svelte"] .vp-doc h2,
-:root[data-svelte-theme="svelte"] .vp-doc h3,
-:root[data-svelte-theme="svelte"] .vp-doc h4,
-:root[data-svelte-theme="svelte"] .vp-doc h5,
-:root[data-svelte-theme="svelte"] .vp-doc h6 {
+:root[data-svelte-theme="svelte"] .vp-doc h2 {
   color: hsl(12, 94%, 62%);
 }
 
@@ -48,4 +93,117 @@
   bottom: 0;
   width: 1px;
   background: var(--vp-c-divider);
+}
+
+/* svelte-style heading font */
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3,
+.vp-doc h4,
+.vp-doc h5,
+.vp-doc h6 {
+  font-family: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+}
+
+.vp-doc h1 {
+  font-size: var(--vp-font-size-h1);
+}
+.vp-doc h2 {
+  font-size: var(--vp-font-size-h2);
+}
+.vp-doc h3 {
+  font-size: var(--vp-font-size-h3);
+}
+.vp-doc h4 {
+  font-size: var(--vp-font-size-h4);
+}
+.vp-doc h5 {
+  font-size: var(--vp-font-size-h5);
+}
+.vp-doc h6 {
+  font-size: var(--vp-font-size-h6);
+}
+
+@media (min-width: 960px) {
+  .vp-doc h1 {
+    font-size: var(--vp-font-size-h1);
+  }
+}
+
+:root {
+  --vp-font-size-xs: 13px;
+  --vp-font-size-md: 18px;
+}
+
+.vp-doc,
+.vp-doc p {
+  font-size: var(--vp-font-size-body);
+}
+
+.vp-doc p {
+  line-height: var(--vp-line-height-body);
+}
+
+.vp-doc code {
+  font-size: var(--vp-font-size-code);
+}
+
+.vp-doc strong {
+  font-weight: 400;
+}
+
+/* elemen lain ikut 24px */
+.vp-doc table,
+.vp-doc th,
+.vp-doc td,
+.vp-doc .custom-block,
+.vp-doc .custom-block p,
+.vp-doc .custom-block.details summary,
+.vp-doc .custom-block.details > p,
+.vp-doc .custom-block.details > ul,
+.vp-doc .custom-block.details > ol,
+.vp-doc details.acc summary,
+.vp-doc details.acc .details-content,
+.vp-doc details.acc .details-content p {
+  font-size: var(--vp-font-size-body);
+}
+
+.VPDocAsideOutline .outline-link {
+  font-size: var(--vp-font-size-outline);
+}
+
+.VPLocalNavOutlineDropdown .outline-link {
+  font-size: 16px;
+}
+
+.VPLocalNavOutlineDropdown .top-link {
+  font-size: 16px;
+}
+
+.container > button.menu,
+.VPLocalNavOutlineDropdown > button {
+  font-family: 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+}
+
+.VPLastUpdated {
+  font-family: 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.edit-link-button {
+  font-family: 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.prev-next .desc,
+.prev-next .title {
+  font-family: 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.vp-doc .details-content a[href] {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--vp-c-brand-1);
 }
