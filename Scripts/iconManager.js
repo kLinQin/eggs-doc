@@ -1,6 +1,7 @@
 module.exports = async (tp) => {
   const vault = tp.app.vault;
   const SNIPPET = '.obsidian/snippets/folder-icon.css';
+  const ICON_MAP = 'public/icon-map.json';
   const NL = String.fromCharCode(10);
 
   const ICON_DIR = 'public/icons';
@@ -97,6 +98,26 @@ module.exports = async (tp) => {
     }
   }
 
+  async function readMap() {
+    try {
+      const raw = await vault.adapter.read(ICON_MAP);
+      return JSON.parse(raw);
+    } catch (e) {
+      return {};
+    }
+  }
+
+  async function writeMap(map) {
+    await vault.adapter.write(ICON_MAP, JSON.stringify(map, null, 2) + NL);
+  }
+
+  async function setMapEntry(key, value) {
+    const map = await readMap();
+    if (value === null) delete map[key];
+    else map[key] = value;
+    await writeMap(map);
+  }
+
   async function writeCss(text, crlf) {
     const out = crlf ? text.split(NL).join('\r\n') : text;
     await vault.adapter.write(SNIPPET, out);
@@ -156,6 +177,7 @@ module.exports = async (tp) => {
     let folderPath = '';
     let filePath = '';
     let pickedIcon = FOLDER_ICONS.folder;
+    let pickedIconName = 'folder';
     let pickedColor = '#d97757';
 
     const lama = document.getElementById('templater-icon-modal');
@@ -288,6 +310,7 @@ module.exports = async (tp) => {
         if (ic.markup === pickedIcon) btn.style.borderColor = 'var(--interactive-accent)';
         btn.addEventListener('click', () => {
           pickedIcon = ic.markup;
+          pickedIconName = ic.name;
           renderIcons();
         });
         iconGrid.appendChild(btn);
@@ -381,6 +404,7 @@ module.exports = async (tp) => {
         if (ext) {
           pickedIcon = ext.inner || (kind === 'folder' ? FOLDER_ICONS.folder : FILE_ICONS.file);
           pickedColor = ext.color || '#d97757';
+          readMap().then(m => { if (m[target] && m[target].icon) pickedIconName = m[target].icon; });
         } else {
           pickedIcon = kind === 'folder' ? FOLDER_ICONS.folder : FILE_ICONS.file;
           pickedColor = '#d97757';
@@ -422,6 +446,7 @@ module.exports = async (tp) => {
           lines.push('');
         }
         await writeCss(lines.join(NL), crlf);
+        await setMapEntry(target, { kind, icon: pickedIconName || null, inner: pickedIcon, color: kind === 'folder' ? pickedColor : null });
         new Notice('Ikon ' + kind + ' ' + target + ' disimpan. Reload Obsidian agar snippet aktif.');
         close(null);
       });
@@ -436,6 +461,7 @@ module.exports = async (tp) => {
         if (blk) {
           lines.splice(blk.start, blk.end - blk.start + 1);
           await writeCss(lines.join(NL), crlf);
+          await setMapEntry(target, null);
           new Notice('Aturan ikon ' + kind + ' ' + target + ' dihapus.');
         close(null);
         } else {
