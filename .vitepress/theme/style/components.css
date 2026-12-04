@@ -266,3 +266,9 @@ div.custom-block.cite .custom-block-title { color: var(--vp-custom-block-cite-te
 div.custom-block.bug { border-color: var(--vp-custom-block-bug-border) !important; background-color: var(--vp-custom-block-bug-bg) !important; }
 div.custom-block.bug .custom-block-title { color: var(--vp-custom-block-bug-text) !important; }
 .dark div.custom-block.bug .custom-block-title { color: #fda4af !important; }
+.chart-block {
+  width: 100%;
+  margin: 16px 0;
+}
+.chart-block canvas { max-width: 100%; }
+.chart-error { font-size: 0.85em; color: var(--vp-c-text-2); overflow-x: auto; }

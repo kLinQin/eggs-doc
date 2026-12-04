@@ -420,6 +420,171 @@ function mermaidFencePlugin(md) {
   };
 }
 
+
+function yamlParse(src) {
+  const lines = src.replace(/\r/g, '').split('\n');
+  const toks = [];
+  for (const l of lines) {
+    if (!l.trim() || l.trim()[0] === '#') continue;
+    const indent = l.match(/^ */)[0].length;
+    toks.push({ indent, text: l.slice(indent) });
+  }
+  let pos = 0;
+
+  function parseScalar(s) {
+    const v = s.trim();
+    if (v === 'true') return true;
+    if (v === 'false') return false;
+    if (v === 'null' || v === '~') return null;
+    if (v === 'undefined') return undefined;
+    if (v === '') return '';
+    if (v[0] === '[') return parseInlineArray(v);
+    if ((v[0] === '"' && v[v.length - 1] === '"') || (v[0] === "'" && v[v.length - 1] === "'")) {
+      try { return JSON.parse(v); } catch { return v.slice(1, -1); }
+    }
+    if (/^-?\d+(\.\d+)?$/.test(v)) return Number(v);
+    return v;
+  }
+
+  function parseInlineArray(s) {
+    const inner = s.slice(1, -1);
+    const parts = [];
+    let cur = '', depth = 0, q = null;
+    for (const ch of inner) {
+      if (q) { cur += ch; if (ch === q) q = null; }
+      else if (ch === '"' || ch === "'") { q = ch; cur += ch; }
+      else if (ch === '[' || ch === '(') { depth++; cur += ch; }
+      else if (ch === ']' || ch === ')') { depth--; cur += ch; }
+      else if (ch === ',' && depth === 0) { parts.push(cur.trim()); cur = ''; }
+      else cur += ch;
+    }
+    if (cur.trim()) parts.push(cur.trim());
+    return parts.map(p => parseScalar(p));
+  }
+
+  function parseChildren(indent) {
+    if (pos >= toks.length) return null;
+    if (toks[pos].indent < indent) return null;
+    const real = toks[pos].indent;
+    return toks[pos].text.startsWith('- ') ? parseSeq(real) : parseMap(real);
+  }
+
+  function parseMap(indent) {
+    const obj = {};
+    while (pos < toks.length && toks[pos].indent === indent) {
+      const t = toks[pos];
+      const m = t.text.match(/^([A-Za-z_][\w.-]*):(?:\s+(.*))?$/);
+      if (!m) { pos++; continue; }
+      const rest = m[2];
+      if (rest !== undefined && rest.trim() !== '') { obj[m[1]] = parseScalar(rest); pos++; }
+      else { pos++; obj[m[1]] = parseChildren(indent + 1); }
+    }
+    return obj;
+  }
+
+  function parseSeq(indent) {
+    const arr = [];
+    while (pos < toks.length && toks[pos].indent === indent && toks[pos].text.startsWith('- ')) {
+      const m = toks[pos].text.slice(2).match(/^([A-Za-z_][\w.-]*):(?:\s+(.*))?$/);
+      if (!m) { arr.push(parseScalar(toks[pos].text.slice(2))); pos++; continue; }
+      const item = {};
+      const rest = m[2];
+      if (rest !== undefined && rest.trim() !== '') { item[m[1]] = parseScalar(rest); pos++; }
+      else { pos++; item[m[1]] = parseChildren(indent + 2); }
+      while (pos < toks.length && toks[pos].indent > indent) {
+        const t = toks[pos];
+        if (t.indent !== indent + 2) { pos++; continue; }
+        const mm = t.text.match(/^([A-Za-z_][\w.-]*):(?:\s+(.*))?$/);
+        if (!mm) { pos++; continue; }
+        const r2 = mm[2];
+        if (r2 !== undefined && r2.trim() !== '') { item[mm[1]] = parseScalar(r2); pos++; }
+        else { pos++; item[mm[1]] = parseChildren(indent + 3); }
+      }
+      arr.push(item);
+    }
+    return arr;
+  }
+
+  return parseMap(0);
+}
+
+function escHtml(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+const CHART_PALETTE = ['#0ea5e9', '#f59e0b', '#8b5cf6', '#10b981', '#ef4444', '#3b82f6'];
+
+function hexToRgba(hex, a) {
+  const h = String(hex || '').replace('#', '');
+  if (!h || !/^[0-9a-fA-F]+$/.test(h) || (h.length !== 3 && h.length !== 6)) return hex;
+  const full = h.length === 3 ? h.split('').map(c => c + c).join('') : h;
+  const n = parseInt(full, 16);
+  return 'rgba(' + ((n >> 16) & 255) + ', ' + ((n >> 8) & 255) + ', ' + (n & 255) + ', ' + a + ')';
+}
+
+function obsidianChartConfig(yaml) {
+  const type = String(yaml.type || 'bar').toLowerCase();
+  const labels = yaml.labels || [];
+  const series = yaml.series || [];
+  const datasets = [];
+  const opts = { responsive: true, maintainAspectRatio: true };
+  const scales = {};
+  const isFlat = type === 'pie' || type === 'doughnut' || type === 'polararea' || type === 'polar-area';
+
+  if (isFlat) {
+    const s = series[0] || {};
+    datasets.push({ data: s.data || [] });
+  } else if (type === 'scatter') {
+    for (const s of series) {
+      datasets.push({
+        label: s.title,
+        data: s.data || [],
+        showLine: false,
+        pointRadius: 4
+      });
+    }
+  } else {
+    for (let i = 0; i < series.length; i++) {
+      const s = series[i];
+      datasets.push({
+        label: s.title,
+        data: s.data || [],
+        tension: yaml.tension !== undefined ? yaml.tension : (type === 'line' ? 0.3 : 0),
+        fill: s.fill !== undefined ? s.fill : (yaml.fill !== undefined ? yaml.fill : false),
+        borderWidth: 2
+      });
+    }
+  }
+
+  if (yaml.beginAtZero) {
+    scales.y = { beginAtZero: true };
+    if (type === 'radar') scales.r = { beginAtZero: true };
+  }
+  if (Object.keys(scales).length) opts.scales = scales;
+  if (datasets.length > 1 || (datasets[0] && datasets[0].label)) {
+    opts.plugins = { legend: { display: true } };
+  }
+
+  return { type: type === 'polararea' ? 'polarArea' : type, data: { labels, datasets }, options: opts, width: yaml.width || '80%' };
+}
+
+function chartFencePlugin(md) {
+  const origFence = md.renderer.rules.fence;
+  md.renderer.rules.fence = (tokens, idx, options, env, self) => {
+    const info = tokens[idx].info.trim().split(/\s+/)[0];
+    if (info !== 'chart') return origFence(tokens, idx, options, env, self);
+    let yaml;
+    try {
+      yaml = yamlParse(tokens[idx].content);
+      if (!yaml || typeof yaml !== 'object' || Array.isArray(yaml)) throw new Error('bad yaml');
+    } catch (e) {
+      return '<pre class="chart-block chart-error"><code>' + escHtml(tokens[idx].content) + '</code></pre>\n';
+    }
+    const cfg = obsidianChartConfig(yaml);
+    return '<div class="chart-block" data-chart="' + escHtml(JSON.stringify(cfg)) + '"><canvas></canvas></div>\n';
+  };
+}
+
 export default defineConfig({
 
   vite: {
@@ -445,6 +610,7 @@ md.use(markdownItFootnote)
         md.use(markdownItTaskLists, { enabled: false })
 md.use(katex, { throwOnError: false })
 md.use(mermaidFencePlugin)
+md.use(chartFencePlugin)
     }
   },
   

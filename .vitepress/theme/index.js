@@ -15,6 +15,7 @@ import './style/home.css'
 import './style/components.css'
 import { initTabs } from './scripts/tabs.js'
 import { initMermaid } from './scripts/mermaid.js'
+import { initCharts } from './scripts/chart.js'
 import { toggleHomeScroll, featuresIndicator } from './scripts/home.js'
 import { asideAutoScroll, bindAsideAutoScroll } from './scripts/aside-scroll.js'
 
@@ -22,9 +23,11 @@ function boot() {
   if (typeof document === 'undefined') return
   initTabs()
   initMermaid()
+  initCharts()
   const iv2 = setInterval(() => {
     initMermaid()
-    if (!document.querySelectorAll('.mermaid').length) clearInterval(iv2)
+    initCharts()
+    if (!document.querySelectorAll('.mermaid, .chart-block[data-chart]').length) clearInterval(iv2)
   }, 300)
   setTimeout(() => clearInterval(iv2), 10000)
   const iv = setInterval(() => {
@@ -53,6 +56,7 @@ export default {
       boot()
       toggleHomeScroll()
       initMermaid()
+      initCharts()
     }
   },
 }
