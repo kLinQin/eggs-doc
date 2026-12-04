@@ -185,12 +185,7 @@
 /* ===== VitePress component match: steps, accordion, tabs ===== */
 
 
-/* table horizontal scroll on mobile and tablet */
-@media (max-width: 959px) {
-  .vp-doc table {
-    display: block;
-    width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-  }
+.vp-doc .table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
