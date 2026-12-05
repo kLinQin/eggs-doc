@@ -26,7 +26,30 @@
   position: sticky;
   top: 0;
   z-index: 5;
-  box-shadow: 0 1px 0 var(--vp-c-divider);
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+/* localnav-bottom-link: mirror dari top-link, sticky bawah */
+.VPLocalNavOutlineDropdown .items .footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  background-color: var(--vp-c-bg-soft);
+  border-top: 1px solid var(--vp-c-divider);
+  box-shadow: 0 -1px 0 var(--vp-c-divider);
+}
+.VPLocalNavOutlineDropdown .items .bottom-link {
+  display: block;
+  padding: 0 16px;
+  line-height: 48px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'Fira Sans', sans-serif;
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+  transition: color 0.25s;
+}
+.VPLocalNavOutlineDropdown .items .bottom-link:hover {
+  color: var(--vp-c-brand-2);
 }
 
 

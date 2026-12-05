@@ -64,12 +64,38 @@ const PageNavBar = defineComponent({
   }
 })
 
+function bindLocalNavFooter() {
+  const apply = () => {
+    const items = document.querySelector('.VPLocalNavOutlineDropdown .items');
+    if (!items || items.querySelector('.bottom-link')) return;
+    const footer = document.createElement('div');
+    footer.className = 'footer';
+    const link = document.createElement('a');
+    link.className = 'bottom-link';
+    link.href = '#';
+    link.textContent = 'Go to bottom';
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const openBtn = document.querySelector('.VPLocalNavOutlineDropdown > button.open');
+      if (openBtn) openBtn.click();
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      window.scrollTo({ top: Math.max(0, max), behavior: 'smooth' });
+    });
+    footer.appendChild(link);
+    items.appendChild(footer);
+  };
+  const mo = new MutationObserver(apply);
+  mo.observe(document.body, { childList: true, subtree: true });
+  apply();
+}
+
 function boot() {
   if (typeof document === 'undefined') return
   initTabs()
   initMermaid()
   initCharts()
   initTables()
+  bindLocalNavFooter()
   const iv2 = setInterval(() => {
     initMermaid()
     initCharts()
@@ -106,6 +132,7 @@ export default {
       initMermaid()
       initCharts()
       initTables()
+      bindLocalNavFooter()
     }
   },
 }
