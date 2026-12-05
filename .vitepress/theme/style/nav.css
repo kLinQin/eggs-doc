@@ -193,6 +193,46 @@
   font-size: var(--vp-font-size-caret) !important;
 }
 
+/* sidebar-github-sticky */
+.VPSidebar {
+  padding-bottom: 0 !important;
+}
+.VPSidebar .nav {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+.sidebar-github-container {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  margin-top: auto;
+  margin-right: -32px;
+  margin-left: -32px;
+  display: flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 32px;
+  border-top: 1px solid var(--vp-c-border);
+  background: var(--vp-sidebar-bg-color);
+}
+.sidebar-github {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--vp-c-text-2);
+  text-decoration: none;
+  transition: color 0.25s;
+}
+.sidebar-github:hover {
+  color: var(--vp-c-brand-1);
+}
+.sidebar-github-icon {
+  display: flex;
+}
+
 
 
 
