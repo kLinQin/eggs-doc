@@ -291,3 +291,10 @@
   font-weight: 400;
   font-display: optional;
 }
+
+/* mobile-body-20 */
+@media (max-width: 959px) {
+  :root {
+    --vp-font-size-body: 1.27rem;
+  }
+}
