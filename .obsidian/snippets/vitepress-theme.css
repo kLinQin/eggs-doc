@@ -156,3 +156,11 @@ body {
     font-size: 54px;
   }
 }
+
+/* mobile-body-20 (sync VitePress) */
+@media (max-width: 959px) {
+  .markdown-preview-view,
+  .markdown-source-view.mod-cm6 {
+    font-size: 1.24rem;
+  }
+}
