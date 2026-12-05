@@ -1,0 +1,7 @@
+.nav-files-container::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+.nav-files-container {
+  scrollbar-width: none;
+}
