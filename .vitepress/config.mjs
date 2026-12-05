@@ -669,9 +669,6 @@ export default defineConfig({
     }
   },
   head: [
-    ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
-    ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=EB+Garamond:wght@400;500&family=Fira+Mono&family=Fira+Sans:wght@400;500;600&display=swap' }],
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
   ],
   srcExclude: ['Templates/**', 'Scripts/**', '**/*.bak'],
