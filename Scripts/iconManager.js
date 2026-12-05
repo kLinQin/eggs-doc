@@ -76,14 +76,14 @@ module.exports = async (tp) => {
   }
 
   function svgMarkup(inner) {
-    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + inner + '</svg>';
+    return "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'>" + inner.replace(/"/g, "'") + "</svg>";
   }
 
   function makeBlock(kind, path, inner, color) {
     const lines = [];
     const icKey = kind === 'folder' ? 'folder' : 'file';
     lines.push('.nav-' + kind + '-title[data-path="' + escAttr(path) + '"] {');
-    lines.push("  --" + icKey + "-icon: url('data:image/svg+xml," + svgMarkup(inner) + "');");
+    lines.push("  --" + icKey + "-icon: url(\"data:image/svg+xml," + svgMarkup(inner) + "\");");
     if (kind === 'folder' && color) lines.push('  color: ' + color + ';');
     lines.push('}');
     return lines;
