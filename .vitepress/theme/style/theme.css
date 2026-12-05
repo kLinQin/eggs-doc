@@ -6,7 +6,7 @@
   --vp-c-bg-elv: #1c1b1a;
   --vp-c-bg-soft: #211f1e;
 
-  --vp-c-text-1: #e8e6dc;
+  --vp-c-text-1: #b9b8b0;
   --vp-c-text-2: #c9c4b8;
   --vp-c-text-3: #b0aea5;
 
@@ -221,7 +221,7 @@
   --vp-c-bg-elv: hsl(var(--sk-bg-hue), 12%, 14%);
   --vp-c-bg-soft: hsl(var(--sk-bg-hue), 14%, 16%);
 
-  --vp-c-text-1: hsl(var(--sk-bg-hue), 3%, 80%);
+  --vp-c-text-1: hsl(var(--sk-bg-hue), 3%, 75%);
   --vp-c-text-2: hsl(var(--sk-bg-hue), 5%, 65%);
   --vp-c-text-3: hsl(var(--sk-bg-hue), 5%, 55%);
 

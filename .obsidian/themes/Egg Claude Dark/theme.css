@@ -14,7 +14,7 @@
   --background-modifier-message: hsl(220, 12%, 16%);
   --background-modifier-cover: hsla(220, 10%, 12%, 0.85);
 
-  --text-normal: hsl(220, 2%, 90%);
+  --text-normal: #b9b8b0;
   --text-muted: hsl(220, 5%, 65%);
   --text-faint: hsl(220, 5%, 55%);
   --text-accent: hsl(12, 94%, 62%);
