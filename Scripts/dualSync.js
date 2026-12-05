@@ -7,7 +7,12 @@ module.exports = async (tp) => {
 
   function scrollTarget(leaf) {
     if (!leaf || !leaf.view || !leaf.view.containerEl) return null;
-    return leaf.view.containerEl.querySelector('.cm-scroller, .markdown-preview-view');
+    const el = leaf.view.containerEl;
+    const candidates = el.querySelectorAll('.cm-scroller, .markdown-preview-view, .markdown-reading-view, .view-content');
+    for (const c of candidates) {
+      if (c.scrollHeight > c.clientHeight && getComputedStyle(c).overflowY !== 'visible') return c;
+    }
+    return candidates[0] || null;
   }
 
   function fileOpenFn(file) {
@@ -21,24 +26,36 @@ module.exports = async (tp) => {
     }
   }
 
+  let lastSourceTop = null;
+
   function onScroll(e) {
+    if (!e.currentTarget.classList.contains('cm-scroller')) return;
     const el = e.currentTarget;
+    if (!el.classList.contains('cm-scroller')) return;
     const leaves = ws.getLeavesOfType('markdown');
-    if (leaves.length !== 2) return;
+    if (leaves.length < 2) return;
     const from = leaves.find(l => scrollTarget(l) === el);
     if (!from) return;
-    const to = leaves.find(l => l !== from);
+    const to = leaves.find(l => l !== from && scrollTarget(l));
     const target = scrollTarget(to);
     if (!target) return;
     const maxA = el.scrollHeight - el.clientHeight;
     const maxB = target.scrollHeight - target.clientHeight;
     if (maxA <= 0 || maxB <= 0) return;
-    target.scrollTop = (el.scrollTop / maxA) * maxB;
+    if (lastSourceTop === null) {
+      lastSourceTop = el.scrollTop;
+      return;
+    }
+    const d = el.scrollTop - lastSourceTop;
+    lastSourceTop = el.scrollTop;
+    target.scrollTop = Math.max(0, Math.min(maxB, target.scrollTop + d * (maxB / maxA)));
   }
 
   let bound = [];
 
   function bindScroll() {
+    lastSourceTop = null;
+
     for (const el of bound) el.removeEventListener('scroll', onScroll);
     bound = [];
     for (const leaf of ws.getLeavesOfType('markdown')) {
