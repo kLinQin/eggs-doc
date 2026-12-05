@@ -16,6 +16,12 @@
     max-height: calc(100vh - var(--vp-nav-height) - 56px) !important;
   }
 }
+/* localnav-dropdown-height-mobile: lebih pendek di mobile */
+@media (max-width: 959px) {
+  .VPLocalNavOutlineDropdown .items {
+    max-height: calc(var(--vp-vh, 100vh) - 140px) !important;
+  }
+}
 
 /* mobile-outline-gap-fix */
 .VPLocalNavOutlineDropdown .items {
