@@ -207,7 +207,7 @@
 .vp-doc .details-content a[href] {
   color: inherit;
   text-decoration: underline;
-  text-decoration-color: var(--vp-c-brand-1);
+
 }
 
 .vp-doc li + li {
