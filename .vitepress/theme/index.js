@@ -3,6 +3,7 @@ import { h, defineComponent } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import ThemeToggle from './components/ThemeToggle.vue'
 import ScreenActions from './components/ScreenActions.vue'
+import SmartImg from './components/SmartImg.vue'
 import 'markdown-it-steps/style.css'
 import 'katex/dist/katex.min.css'
 import './style/base.css'
@@ -121,6 +122,7 @@ export default {
     })
   },
   enhanceApp({ app, router }) {
+    app.component('SmartImg', SmartImg)
     boot()
     toggleHomeScroll()
     featuresIndicator()

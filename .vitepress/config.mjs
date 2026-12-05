@@ -646,6 +646,20 @@ function chartFencePlugin(md) {
   };
 }
 
+function smartImgPlugin(md) {
+  const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+  md.renderer.rules.image = function (tokens, idx, options, env, self) {
+    const token = tokens[idx];
+    const src = token.attrGet('src') || '';
+    const alt = token.attrGet('alt') || '';
+    const width = token.attrGet('width');
+    let html = '<SmartImg src="' + esc(src) + '" alt="' + esc(alt) + '"';
+    if (width) html += ' width="' + esc(width) + '"';
+    html += '></SmartImg>';
+    return html;
+  };
+}
+
 export default defineConfig({
 
   vite: {
@@ -677,6 +691,7 @@ md.use(markdownItFootnote)
 md.use(katex, { throwOnError: false })
 md.use(mermaidFencePlugin)
 md.use(chartFencePlugin)
+md.use(smartImgPlugin)
     }
   },
   
