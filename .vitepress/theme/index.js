@@ -32,6 +32,38 @@ const SidebarFooter = defineComponent({
   }
 })
 
+const PageNavBar = defineComponent({
+  name: 'PageNavBar',
+  setup() {
+    const scrollTo = (pos) => {
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - window.innerHeight;
+      const target = pos === 'top' ? 0 : pos === 'bottom' ? max : max / 2;
+      window.scrollTo({ top: Math.max(0, target), behavior: 'smooth' });
+    };
+    const ICONS = {
+      'arrow-up': '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 15h18"/><path d="m9 10 3-3 3 3"/></svg>',
+      'arrow-middle': '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 17h8"/><path d="M8 7h8"/></svg>',
+      'arrow-bottom': '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 15h18"/><path d="m15 8-3 3-3-3"/></svg>'
+    };
+    const btn = (icon, label, pos) => h('button', {
+      class: 'page-nav-btn',
+      type: 'button',
+      title: label,
+      'aria-label': label,
+      onClick: () => scrollTo(pos)
+    }, [
+      h('span', { class: 'page-nav-icon', innerHTML: ICONS[icon] || '' }),
+      h('span', { class: 'page-nav-label' }, label)
+    ]);
+    return () => h('div', { class: 'page-nav-bar' }, [
+      btn('arrow-up', 'Atas', 'top'),
+      btn('arrow-middle', 'Tengah', 'middle'),
+      btn('arrow-bottom', 'Bawah', 'bottom')
+    ]);
+  }
+})
+
 function boot() {
   if (typeof document === 'undefined') return
   initTabs()
@@ -58,6 +90,7 @@ export default {
       'nav-bar-content-after': () => h('div', { class: 'nav-actions' }, [h(ThemeToggle)]),
       'nav-screen-content-after': () => h(ScreenActions),
       'sidebar-nav-after': () => h(SidebarFooter),
+      'aside-bottom': () => h(PageNavBar),
     })
   },
   enhanceApp({ app, router }) {

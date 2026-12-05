@@ -232,6 +232,63 @@
 .sidebar-github-icon {
   display: flex;
 }
+/* aside-github-pinned: bottom bar selalu nempel di bawah aside TOC (mirip sidenav) */
+@media (min-width: 960px) {
+  .VPDoc .aside-container {
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  .VPDoc .aside-curtain {
+    display: none;
+  }
+  .VPDoc .aside-content {
+    height: 100%;
+    min-height: 0 !important;
+    padding-bottom: 0;
+  }
+  .VPDoc .VPDocAside {
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+  }
+  .VPDoc .VPDocAsideOutline {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+  }
+  .VPDocAside .page-nav-bar {
+    display: flex;
+    align-items: stretch;
+    height: 40px;
+    border-top: 1px solid var(--vp-c-border);
+    background: var(--vp-c-bg);
+    flex-shrink: 0;
+  }
+  .VPDocAside .page-nav-btn {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    color: var(--vp-c-text-2);
+    cursor: pointer;
+    transition: color 0.25s, background-color 0.25s;
+  }
+  .VPDocAside .page-nav-label {
+    font-size: 10px;
+    line-height: 1;
+    letter-spacing: 0.02em;
+  }
+  .VPDocAside .page-nav-btn:hover {
+    color: var(--vp-c-brand-1);
+    background: var(--vp-c-bg-soft);
+  }
+  .VPDocAside .page-nav-icon { display: block; }
+}
+
 
 
 
