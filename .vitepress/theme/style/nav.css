@@ -36,6 +36,7 @@
 }
 
 .VPNavBarExtra {
+  display: none !important;
   margin-right: 0 !important;
 }
 
@@ -103,12 +104,12 @@
 /* nav-responsive-actions */
 @media (max-width: 959px) {
   .nav-actions {
-    display: none !important;
+    display: flex !important;
   }
   .VPNavScreenAppearance {
     display: none !important;
   }
-  .VPNavScreen .container .social-links {
+  .screen-actions-row {
     display: none !important;
   }
 }
@@ -121,7 +122,7 @@
     display: none !important;
   }
   .nav-actions {
-    display: none !important;
+    display: flex !important;
   }
   .VPNavBarHamburger {
     display: flex !important;

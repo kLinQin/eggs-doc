@@ -31,8 +31,9 @@ onMounted(() => {
   let saved = 'light'
   try { saved = localStorage.getItem(STORAGE_KEY) || '' } catch {}
   if (saved === 'svelte') applyMode('svelte')
-  else if (saved === 'dark' || (saved === '' && isDark.value)) applyMode('dark')
-  else applyMode('light')
+  else if (saved === 'dark') applyMode('dark')
+  else if (saved === 'light') applyMode('light')
+  else applyMode('svelte')
 })
 
 const label = () => {

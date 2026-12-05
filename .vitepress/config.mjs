@@ -722,8 +722,6 @@ md.use(chartFencePlugin)
 
 
 
-    socialLinks: [
-      { icon: 'github', link: 'https://github.com/kLinQin/eggs-doc' }
-    ]
+
   }
 })
