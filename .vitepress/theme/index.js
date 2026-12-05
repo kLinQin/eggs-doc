@@ -67,6 +67,7 @@ const PageNavBar = defineComponent({
 })
 
 function bindLocalNavFooter() {
+  if (typeof window === 'undefined' || typeof MutationObserver === 'undefined') return
   const apply = () => {
     const items = document.querySelector('.VPLocalNavOutlineDropdown .items');
     if (!items || items.querySelector('.bottom-link')) return;
