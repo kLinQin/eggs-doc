@@ -261,6 +261,12 @@
 .sidebar-github-icon {
   display: flex;
 }
+.sidebar-github-copyright {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--vp-c-text-3);
+  white-space: nowrap;
+}
 /* aside-github-pinned: bottom bar selalu nempel di bawah aside TOC (mirip sidenav) */
 @media (min-width: 960px) {
   .VPDoc .aside-container {

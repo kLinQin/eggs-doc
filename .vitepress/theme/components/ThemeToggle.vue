@@ -51,8 +51,8 @@ const label = () => {
     :aria-label="mounted ? label() : 'Toggle theme'"
     @click="cycle"
   >
-    <svg v-if="mounted && mode === 'svelte'" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
-      <path d="M19.5 3.5c-1.9-1.9-5-1.9-6.9 0L4.8 11.3a4.5 4.5 0 0 0 0 6.4 4.4 4.4 0 0 0 3.2 1.3c1.2 0 2.4-.5 3.3-1.4l1.9-1.9-1.7-1.7-1.9 1.9a2 2 0 0 1-2.8 0 2 2 0 0 1 0-2.8l7.8-7.8a2 2 0 0 1 2.8 0 2 2 0 0 1 0 2.8l-1.9 1.9 1.7 1.7 1.9-1.9c1.9-1.9 1.9-5 0-6.9zM8.9 14.9a2 2 0 0 0 2.8 0l7.8-7.8a2 2 0 0 0-2.8-2.8l-1.9 1.9-1.7-1.7 1.9-1.9c1.9-1.9 5-1.9 6.9 0 1.9 1.9 1.9 5 0 6.9l-7.8 7.8c-.9.9-2.1 1.4-3.3 1.4-1.2 0-2.4-.5-3.3-1.4a4.5 4.5 0 0 1 0-6.4l7.8-7.8 1.7 1.7-7.8 7.8a2 2 0 0 0 0 2.8z"/>
+    <svg v-if="mounted && mode === 'svelte'" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 5h4"/><path d="M20 3v4"/><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/>
     </svg>
     <svg v-else-if="mounted && mode === 'dark'" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="12" cy="12" r="4"></circle>
