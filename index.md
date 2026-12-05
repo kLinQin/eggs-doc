@@ -2,9 +2,6 @@
 layout: home
 
 hero:
-  image:
-    src: /images/hotel.webp
-    alt: Hotel Knowledge
   name: Hotel Knowledge
   text: Hotel operations & menu guide
   tagline: Quick reference for restaurant, banquet, bar, and daily menus

@@ -189,3 +189,26 @@
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
 }
+
+/* hero-alt-match-brand */
+.VPHero .VPButton.alt {
+  border-color: var(--vp-button-brand-border);
+  color: var(--vp-button-brand-text);
+  background-color: var(--vp-button-brand-bg);
+}
+.VPHero .VPButton.alt:hover {
+  border-color: var(--vp-button-brand-hover-border);
+  color: var(--vp-button-brand-hover-text);
+  background-color: var(--vp-button-brand-hover-bg);
+}
+.VPHero .VPButton.alt:active {
+  border-color: var(--vp-button-brand-active-border);
+  color: var(--vp-button-brand-active-text);
+  background-color: var(--vp-button-brand-active-bg);
+}
+
+/* feature-font-fira-sans */
+.VPFeature .title,
+.VPFeature .details {
+  font-family: 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
