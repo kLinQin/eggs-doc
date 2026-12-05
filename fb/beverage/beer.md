@@ -1,6 +1,7 @@
 # Beer
 
-Beer, one of the world's oldest and most widely consumed alcoholic beverages, comes in a vast variety of styles and flavours. Understanding the different types of beer can be a daunting task, but once you get the basics, it's easier to navigate the world of craft beers and international brews.
+> [!quote]
+> Beer, one of the world's oldest and most widely consumed alcoholic beverages, comes in a vast variety of styles and flavours. Understanding the different types of beer can be a daunting task, but once you get the basics, it's easier to navigate the world of craft beers and international brews.
 
 ## Main Types of Beer
 

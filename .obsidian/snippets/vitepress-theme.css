@@ -160,6 +160,6 @@ body {
 @media (max-width: 959px) {
   .markdown-preview-view,
   .markdown-source-view.mod-cm6 {
-    font-size: 1.50rem;
+    font-size: 1.20rem;
   }
 }
