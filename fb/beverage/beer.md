@@ -4,7 +4,7 @@ Beer, one of the world's oldest and most widely consumed alcoholic beverages, co
 
 ## Main Types of Beer
 
-Beer is typically divided into two main categories: **Ales** and **Lagers**. All beers fall into one of these two broad categories. This classification depends on the type of yeast used during fermentation and the temperature at which the beer is fermented.
+Beer is typically divided into two main categories: **Ales** and **Lagers**. This classification depends on the type of yeast used during fermentation and the temperature at which the beer is fermented.
 
 ### Ale vs. Lager: The Two Main Categories
 
@@ -35,8 +35,6 @@ Generally smooth, crisp, and refreshing, with subtle malt and hop balances for a
 In addition to ales and lagers, there are hybrid styles like **Kölsch** and **Altbier**, which combine characteristics of both categories. Specialty beers such as Sour Beers and Wheat Beers also provide distinct flavours for more adventurous drinkers.
 
 ## 10 Styles of Lager Beer
-
-Lagers are known for their clean, crisp flavours, making them one of the most widely enjoyed beer types.
 
 ### 1. Pilsner
 A popular pale lager known for its crisp, refreshing taste, light golden colour, and balanced hop bitterness. Originating in the Czech Republic, it offers a clean, smooth finish and is often light-bodied with subtle floral or spicy hop notes. Variations include Czech and German Pilsner.
