@@ -21,7 +21,6 @@
 .markdown-source-view.mod-cm6 th {
   background-color: var(--background-secondary-alt);
   color: var(--text-muted);
-  font-weight: 600;
   text-align: left;
 }
 .markdown-preview-view tbody tr:nth-child(2n),
@@ -69,12 +68,10 @@
 .markdown-preview-view ul > li::marker,
 .markdown-source-view.mod-cm6 ul > li::marker {
   color: hsl(12, 94%, 62%) !important;
-  font-weight: 600 !important;
 }
 .markdown-preview-view ol > li::marker,
 .markdown-source-view.mod-cm6 ol > li::marker {
   color: hsl(12, 94%, 62%) !important;
-  font-weight: 600 !important;
 }
 
 /* VitePress typography sync */
