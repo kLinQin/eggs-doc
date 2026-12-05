@@ -1,106 +1,66 @@
-/* ===== docs theme: tabs.css (dari style.css L488–L577) ===== */
-.md-tabs {
+.tabs-container {
+  --tabs-border-color: var(--vp-c-divider);
   margin: 16px 0;
+  border: 1px solid var(--tabs-border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--vp-c-bg);
 }
-.md-tabs-nav {
+.tabs-nav {
   display: flex;
-  flex-wrap: nowrap;
-  gap: 6px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--vp-c-divider);
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
+  align-items: stretch;
+  background: var(--vp-c-bg-alt);
+  border-bottom: 1px solid var(--tabs-border-color);
 }
-
-@media (max-width: 767px) {
-  .md-tabs-btn {
-    padding: 5px 10px;
-    font-size: var(--vp-font-size-ui-small);
-    flex-shrink: 0;
-  }
+.tabs-nav-item-wrapper {
+  flex: 1 1 0;
+  display: flex;
+  min-width: 0;
 }
-.md-tabs-btn {
-  appearance: none;
-  border: 1px solid transparent;
-  border-radius: 6px;
-  padding: 6px 14px;
-  font-size: var(--vp-font-size-tab);
-  font-weight: 500;
-  cursor: pointer;
-  background: transparent;
-  color: var(--vp-c-text-2);
-  transition: background-color 0.25s, border-color 0.25s, color 0.25s;
-}
-.md-tabs-btn:hover {
-  background: var(--vp-c-bg-soft);
-  color: var(--vp-c-text-1);
-}
-.md-tabs-btn.active {
+.tabs-nav-item {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: 10px 18px;
+  font-size: 0.875rem;
   font-weight: 600;
+  line-height: 1.4;
+  color: var(--vp-c-text-2);
+  background: transparent;
+  border-right: 1px solid var(--tabs-border-color);
+  cursor: pointer;
+  transition: color .15s ease, background-color .15s ease;
+  user-select: none;
 }
-:root {
-  --tab-tip-bg: rgba(214, 58, 10, 0.1);
-  --tab-tip-border: rgba(214, 58, 10, 0.3);
-  --tab-tip-color: hsl(12, 93%, 43%);
+.tabs-nav-item:last-child { border-right: none; }
+.tabs-nav-item:hover {
+  color: var(--vp-c-text-1);
+  background: rgba(128, 128, 128, .08);
 }
-.dark {
-  --tab-tip-bg: rgba(217, 119, 87, 0.1);
-  --tab-tip-border: rgba(217, 119, 87, 0.3);
-  --tab-tip-color: #d97757;
+.tabs-nav-item-active,
+.tabs-nav-item-active:hover {
+  color: var(--vp-c-brand-1);
+  font-weight: 700;
+  background: var(--vp-c-default-soft, var(--vp-c-bg-alt));
 }
-:root[data-svelte-theme="svelte"] {
-  --tab-tip-bg: rgba(249, 106, 60, 0.1);
-  --tab-tip-border: rgba(249, 106, 60, 0.3);
-  --tab-tip-color: hsl(12, 94%, 62%);
+.tabs-nav-item-md {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
 }
-.md-tabs.c-tip .md-tabs-btn.active {
-  background: var(--tab-tip-bg);
-  border-color: var(--tab-tip-border);
-  color: var(--tab-tip-color);
+.tabs-nav-item-md p {
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
-.md-tabs.c-tip .md-tabs-panel {
-  background: var(--tab-tip-bg);
-  border-color: var(--tab-tip-border);
+.tabs-contents { background: var(--vp-c-bg); }
+.tabs-content { display: none; padding: 20px 24px; }
+.tabs-content-active { display: block; }
+@media (max-width: 640px) {
+  .tabs-nav-item-wrapper { flex-wrap: wrap; }
+  .tabs-nav-item { flex: 1 1 auto; }
 }
-.md-tabs.c-info .md-tabs-btn.active {
-  background: rgba(106, 155, 204, 0.1);
-  border-color: rgba(106, 155, 204, 0.3);
-  color: #6a9bcc;
-}
-.md-tabs.c-info .md-tabs-panel {
-  background: rgba(106, 155, 204, 0.08);
-  border-color: rgba(106, 155, 204, 0.3);
-}
-.md-tabs.c-warning .md-tabs-btn.active {
-  background: rgba(217, 160, 91, 0.1);
-  border-color: rgba(217, 160, 91, 0.3);
-  color: #d9a05b;
-}
-.md-tabs.c-warning .md-tabs-panel {
-  background: rgba(217, 160, 91, 0.08);
-  border-color: rgba(217, 160, 91, 0.3);
-}
-.md-tabs.c-danger .md-tabs-btn.active {
-  background: rgba(224, 113, 97, 0.1);
-  border-color: rgba(224, 113, 97, 0.3);
-  color: #e07161;
-}
-.md-tabs.c-danger .md-tabs-panel {
-  background: rgba(224, 113, 97, 0.08);
-  border-color: rgba(224, 113, 97, 0.3);
-}
-.md-tabs-panel {
-  border: 1px solid var(--vp-c-border);
-  border-top: none;
-  border-radius: 0 0 6px 6px;
-  padding: 16px;
-}
-.md-tabs-panel > p:first-child {
-  margin-top: 0;
-}
-.md-tabs-panel > p:last-child {
-  margin-bottom: 0;
-}
-
-
-/* localnav-right-align */

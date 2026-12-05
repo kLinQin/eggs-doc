@@ -11,108 +11,6 @@ import markdownItTaskLists from 'markdown-it-task-lists'
 import { katex } from '@mdit/plugin-katex'
 
 
-function mdTabsPlugin(md) {
-  const COLONS = /^:{3,}/;
-
-  function findOpening(line) {
-    const m = line.replace(COLONS, '').trim().match(/^tabs(?:\s+(.+))?$/);
-    return m ? (m[1] || '').trim() : null;
-  }
-  function findTab(line) {
-    const m = line.replace(COLONS, '').trim().match(/^tab(?:\s+(.*))?$/);
-    return m ? (m[1] || '').trim() : null;
-  }
-
-  function rule(state, startLine, endLine, silent) {
-    const line = state.getLines(startLine, startLine + 1, 0, true).trim();
-    const info = findOpening(line);
-    if (info === null) return false;
-    if (silent) return true;
-
-
-    const tabs = [];
-    let current = null;
-    let depth = 1;
-    let tabDepth = 0;
-    let inFence = false;
-    let cur = startLine + 1;
-
-    while (cur < endLine) {
-      const ln = state.getLines(cur, cur + 1, 0, true).trim();
-
-      if (/^ {0,3}`{3,}/.test(ln)) {
-        if (!inFence) {
-          inFence = ln.match(/^ {0,3}(`+)/)[1].length;
-        } else {
-          const mm = ln.match(/^ {0,3}(`+)s*$/);
-          if (mm && mm[1].length >= inFence) inFence = false;
-        }
-        cur++;
-        continue;
-      }
-      if (inFence) { cur++; continue; }
-
-      if (/^:{3,}$/.test(ln)) {
-        if (tabDepth > 0) {
-          tabDepth--;
-        } else if (depth > 1) {
-          depth--;
-        } else if (current) {
-          current.end = cur;
-          tabs.push(current);
-          current = null;
-        } else {
-          depth--;
-          if (depth === 0) break;
-        }
-      } else if (/^:{3,}/.test(ln)) {
-        const isTabs = findOpening(ln) !== null;
-        const isTab = findTab(ln) !== null;
-        if (isTab && tabDepth === 0 && depth === 1) {
-          if (current) { current.end = cur; tabs.push(current); }
-          current = { start: cur + 1, label: findTab(ln) };
-        } else if (isTabs) {
-          depth++;
-        } else if (current) {
-          tabDepth++;
-        }
-      }
-      cur++;
-    }
-
-    if (current) { current.end = cur; tabs.push(current); }
-
-    if (!tabs.length) return false;
-
-    const tOpen = state.push('container_md_tabs_open', 'div', 1);
-    tOpen.info = info;
-
-    for (const tb of tabs) {
-      const o = state.push('container_md_tab_open', 'div', 1);
-      o.info = tb.label;
-      state.md.block.tokenize(state, tb.start, tb.end);
-      state.push('container_md_tab_close', 'div', -1);
-    }
-
-    state.push('container_md_tabs_close', 'div', -1);
-    state.line = cur + 1;
-    return true;
-  }
-
-  md.block.ruler.before('fence', 'md_tabs', rule);
-
-  md.renderer.rules.container_md_tabs_open = function (tokens, idx) {
-    const color = (tokens[idx].info.match(/\b(tip|info|warning|danger)\b/) || [])[1] || 'tip';
-    return '<div class="md-tabs c-' + color + '">\n';
-  };
-  md.renderer.rules.container_md_tabs_close = function () { return '</div>\n'; };
-  md.renderer.rules.container_md_tab_open = function (tokens, idx) {
-    const label = tokens[idx].info.replace(/"/g, '&quot;');
-    return '<div class="md-tabs-panel" data-label="' + label + '">\n';
-  };
-  md.renderer.rules.container_md_tab_close = function () { return '</div>\n'; };
-}
-
 function obsidianEmbedPlugin(md) {
   md.inline.ruler.before('image', 'obsidian_embed', (state, silent) => {
     const src = state.src;
@@ -660,6 +558,33 @@ function smartImgPlugin(md) {
   };
 }
 
+function obsidianTabsFencePlugin(md) {
+  const origFence = md.renderer.rules.fence;
+  md.renderer.rules.fence = (tokens, idx, options, env, self) => {
+    const info = tokens[idx].info.trim().split(/\s+/)[0];
+    if (info !== 'tabs') return origFence(tokens, idx, options, env, self);
+    const src = tokens[idx].content.replace(/\r/g, '').split('\n');
+    const tabs = [];
+    let cur = null;
+    for (const line of src) {
+      const m = line.match(/^tab:\s*(.*)$/);
+      if (m) {
+        if (cur) tabs.push(cur);
+        cur = { label: (m[1] || '').trim() || 'Tab', body: [] };
+      } else if (cur) {
+        cur.body.push(line);
+      }
+    }
+    if (cur) tabs.push(cur);
+    if (!tabs.length) return '<pre><code>' + escHtml(tokens[idx].content) + '</code></pre>\n';
+    const payload = tabs.map(t => ({ label: t.label, html: md.render(t.body.join('\n')) }));
+    let json = JSON.stringify(payload);
+    json = json.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/'/g, '&#39;');
+    return '<Tabs :tabs=\'' + json + '\' />\n';
+  };
+}
+
+
 export default defineConfig({
 
   vite: {
@@ -675,7 +600,6 @@ export default defineConfig({
   markdown: {
     config: (md) => {
       md.use(markdownSteps)
-      md.use(mdTabsPlugin)
       md.use(obsidianEmbedPlugin)
       md.use(obsidianCalloutPlugin)
 md.use(obsidianBlockquoteCalloutPlugin)
@@ -688,6 +612,7 @@ md.use(markdownItFootnote)
 md.use(katex, { throwOnError: false })
 md.use(mermaidFencePlugin)
 md.use(chartFencePlugin)
+md.use(obsidianTabsFencePlugin)
 md.use(smartImgPlugin)
     }
   },
