@@ -6,7 +6,7 @@
   --background-modifier-border: hsl(220, 15%, 22%);
   --background-modifier-border-hover: hsl(220, 15%, 30%);
   --background-modifier-box-shadow: rgba(0, 0, 0, 0.3);
-  --background-modifier-hover: hsl(220, 14%, 18%);
+  --background-modifier-hover: hsl(220, 14%, 16%);
   --background-modifier-active-hover: hsl(220, 15%, 21%);
   --background-modifier-error: #e07161;
   --background-modifier-error-hover: #e08a7d;
@@ -14,7 +14,7 @@
   --background-modifier-message: hsl(220, 12%, 16%);
   --background-modifier-cover: hsla(220, 10%, 12%, 0.85);
 
-  --text-normal: #b9b8b0;
+  --text-normal: hsl(220, 3%, 75%);
   --text-muted: hsl(220, 5%, 65%);
   --text-faint: hsl(220, 5%, 55%);
   --text-accent: hsl(12, 94%, 62%);
@@ -30,11 +30,11 @@
   --interactive-hover: hsl(220, 14%, 18%);
   --interactive-accent: hsl(12, 94%, 62%);
   --interactive-accent-hover: hsl(12, 94%, 70%);
-  --interactive-accent-strong: hsl(12, 94%, 72%);
+  --interactive-accent-strong: hsl(15, 100%, 35%);
 
   --scrollbar-bg: transparent;
-  --scrollbar-thumb-bg: hsl(220, 15%, 25%);
-  --scrollbar-active-thumb-bg: hsl(220, 15%, 32%);
+  --scrollbar-thumb-bg: hsl(12, 94%, 62%);
+  --scrollbar-active-thumb-bg: hsl(12, 94%, 72%);
 
   --titlebar-background: hsl(220, 10%, 12%);
   --titlebar-background-focused: hsl(220, 10%, 12%);
@@ -44,19 +44,19 @@
   --input-focus-border-color: hsl(12, 94%, 62%);
   --input-focus-outline: 1px solid hsl(12, 94%, 62%);
 
-  --code-background: hsl(220, 10%, 13%);
+  --code-background: hsl(220, 14%, 16%);
   --code-normal: hsl(45, 7%, 75%);
   --code-comment: hsl(0, 0%, 55%);
   --code-keyword: hsl(204, 88%, 65%);
-  --code-value: hsl(41, 37%, 68%);
+  --code-value: hsl(45, 7%, 75%);
   --code-string: hsl(41, 37%, 68%);
   --code-function: hsl(19, 67%, 75%);
-  --code-property: hsl(220, 3%, 80%);
-  --code-punctuation: hsl(220, 5%, 65%);
-  --code-operator: hsl(220, 3%, 80%);
+  --code-property: hsl(45, 7%, 75%);
+  --code-punctuation: hsl(45, 7%, 75%);
+  --code-operator: hsl(45, 7%, 75%);
   --code-tag: hsl(12, 94%, 62%);
   --code-attribute: hsl(204, 88%, 65%);
-  --code-number: hsl(41, 37%, 68%);
+  --code-number: hsl(45, 7%, 75%);
   --code-type: hsl(204, 88%, 65%);
   --code-important: hsl(12, 94%, 62%);
 
@@ -67,6 +67,12 @@
   --graph-node-unresolved: hsl(220, 5%, 55%);
   --graph-node-attachment: hsl(204, 88%, 65%);
   --graph-node-tag: hsl(140, 40%, 65%);
+}
+
+body {
+  --font-interface: 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-text: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  --font-monospace: 'Fira Mono', ui-monospace, SFMono-Regular, monospace;
 }
 
 .markdown-source-view.mod-cm6 h1,
@@ -82,4 +88,17 @@
   border-top: 1px solid var(--background-modifier-border);
   padding-top: 24px;
   margin: 48px 0 16px;
+}
+
+.markdown-preview-view a.internal-link,
+.markdown-source-view.mod-cm6 .cm-hmd-internal-link {
+  text-decoration: underline;
+  text-decoration-color: hsl(12, 94%, 62%);
+  text-underline-offset: 3px;
+}
+.markdown-preview-view a.external-link,
+.markdown-source-view.mod-cm6 .cm-link {
+  text-decoration: underline;
+  text-decoration-color: hsl(12, 94%, 62%);
+  text-underline-offset: 3px;
 }

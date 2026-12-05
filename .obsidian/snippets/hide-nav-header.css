@@ -1,0 +1,4 @@
+/* Hide file explorer header (new note / folder / sort / collapse + search) */
+.nav-header {
+  display: none !important;
+}

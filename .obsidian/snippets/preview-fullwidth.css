@@ -1,0 +1,14 @@
+/* Preview selalu full width (override readable line width) */
+.markdown-preview-view,
+.markdown-preview-view .markdown-preview-sizer,
+.markdown-preview-view .markdown-preview-sizer > div {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+.markdown-preview-view .markdown-preview-sizer {
+  margin-inline: 0 !important;
+}
+.markdown-preview-view .markdown-preview-section {
+  max-width: 100% !important;
+  width: 100% !important;
+}

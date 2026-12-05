@@ -1,7 +1,7 @@
 /* VitePress theme match: Svelte accent hsl(12, 94%, 62%) */
 
 /* ===== TABLES ===== */
-@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=EB+Garamond:wght@400;500;600&family=Fira+Mono&family=Fira+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=EB+Garamond:wght@400;500;700;600&family=Fira+Mono&family=Fira+Sans:wght@400;500;600;700&display=swap');
 
 .markdown-preview-view table,
 .markdown-source-view.mod-cm6 table {
@@ -85,13 +85,13 @@ body {
 .markdown-source-view.mod-cm6 {
   font-family: 'EB Garamond', Georgia, 'Times New Roman', serif;
   font-size: 23px;
-  line-height: 1.405;
+  line-height: 1.30;
 }
 
 .markdown-preview-view p,
 .markdown-preview-view li,
 .markdown-source-view.mod-cm6 .cm-line {
-  line-height: 1.405;
+  line-height: 1.30;
 }
 
 .markdown-preview-view h1,
@@ -107,7 +107,9 @@ body {
 .markdown-source-view.mod-cm6 .HyperMD-header-5,
 .markdown-source-view.mod-cm6 .HyperMD-header-6 {
   font-family: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  font-weight: 500;
   line-height: 1.2;
+  letter-spacing: 0.01em;
 }
 
 .markdown-preview-view h1,
@@ -144,6 +146,8 @@ body {
 .markdown-source-view.mod-cm6 .cm-inline-code,
 .markdown-source-view.mod-cm6 .HyperMD-codeblock {
   font-family: 'Fira Mono', ui-monospace, SFMono-Regular, monospace;
+  font-size: 14px;
+  line-height: 1.7;
 }
 
 @media (min-width: 960px) {
