@@ -1,59 +1,72 @@
 # Wine
 
-> [!NOTE]   
-> Wine has played a significant role in human history for thousands of years, shaping cultures, traditions, and social gatherings across the globe. From ancient civilizations in Mesopotamia and Egypt to the renowned vineyards of France and Italy, wine has been more than just a beverage — it has been a symbol of celebration, spirituality, and refinement.
+> [!NOTE]
+> Wine telah memainkan peran penting dalam human history selama ribuan tahun, membentuk budaya, tradisi, dan pertemuan sosial di seluruh dunia.   
+> Dari peradaban kuno di Mesopotamia dan Mesir hingga kebun anggur terkenal di Prancis dan Italia, wine telah menjadi lebih dari sekadar minuman: wine telah menjadi simbol perayaan, spiritualitas, dan refinement.
 
-## What is Wine?
-Wine is an alcoholic beverage made from the fermentation of crushed grapes. Unlike simple grape juice, wine undergoes a complex fermentation process where yeast converts the natural sugars in the fruit into alcohol, producing a vast array of flavours, aromas, and textures. The characteristics of wine depend on factors such as grape variety, climate, winemaking techniques, and ageing methods.
+## Apa itu Wine?
+Wine adalah alcoholic beverage yang dibuat dari fermentasi crushed grapes. Berbeda dengan grape juice sederhana, wine melalui proses fermentasi complex di mana yeast mengubah gula alami dalam buah menjadi alkohol, menghasilkan berbagai macam flavour, aroma, dan tekstur. Karakteristik wine bergantung pada faktor-faktor seperti grape variety, iklim, winemaking techniques, dan ageing methods.
 
-## Wine Classifications
+## Klasifikasi Wine
 
 ### 1. Still Wines
-These are non-effervescent wines, meaning they do not have bubbles. The three main types are:
-- **Red Wine** – Made from dark-coloured grapes with prolonged skin contact, giving it rich colour and tannins.
-- **White Wine** – Made from either white or red grapes, but the skins are removed early in the process.
-- **Rosé Wine** – Made by allowing limited contact with red grape skins, giving it a pink hue.
+Ini adalah wine non-effervescent, artinya tidak memiliki gelembung. Tiga jenis utamanya adalah:
+- **Red Wine**   
+Terbuat dari dark-coloured grapes dengan skin contact yang lama, memberikannya rich colour dan  tannins.
+- **White Wine**   
+Terbuat dari white atau red grapes, tetapi kulitnya dibuang di awal proses.
+- **Rosé Wine**   
+Dibuat dengan membiarkan kontak terbatas dengan kulit red grape, memberikannya rona merah muda.
 
 ### 2. Sparkling Wines
-Sparkling wines contain significant levels of carbonation, achieved through secondary fermentation. Examples include:
-- **Champagne (France)** – Made using the traditional method with fine, persistent bubbles.
-- **Prosecco (Italy)** – Known for its light, fruity, and crisp taste.
-- **Cava (Spain)** – A Spanish sparkling wine that offers great value.
+Sparkling wines mengandung carbonation tingkat signifikan, dicapai melalui secondary fermentation. Contohnya mencakup:
+- **Champagne (Prancis)**   
+Dibuat menggunakan metode tradisional dengan persistent bubbles.
+- **Prosecco (Italia)**   
+Dikenal karena rasanya yang light, fruity, dan crisp.
+- **Cava (Spanyol)**   
+Sparkling wine Spanyol yang menawarkan great value.
 
 ### 3. Fortified Wines
-Fortified wines have distilled spirits added, increasing their alcohol content and enhancing their flavour profiles. Common types include:
-- **Port (Portugal)** – Typically sweet, with dark fruit and caramel flavours.
-- **Sherry (Spain)** – Ranges from dry to sweet, with nutty and saline notes.
-- **Madeira (Portugal)** – Heated during ageing, giving it a unique caramelized taste.
+Fortified wines memiliki distilled spirits yang ditambahkan, meningkatkan kandungan alkohol dan memperkaya flavour profiles. Jenis umumnya mencakup:
+- **Port (Portugal)**   
+Biasanya sweet, dengan flavour dark fruit dan caramel.
+- **Sherry (Spanyol)**   
+Berkisar dari dry hingga sweet, dengan notes nutty dan saline.
+- **Madeira (Portugal)**   
+Dipanaskan selama ageing, memberikannya rasa caramelized yang unik.
 
 ### 4. Dessert Wines
-These wines are naturally sweet, either from the grape's sugar or fermentation techniques. Examples include:
-- **Sauternes (France)** – Made from botrytized grapes, offering intense honey and apricot flavours.
-- **Ice Wine (Canada/Germany)** – Made from grapes frozen on the vine, resulting in a highly concentrated sweet wine.
-- **Tokaji (Hungary)** – A luxurious golden-hued sweet wine with rich flavours.
+Wine-wine ini secara alami sweet, baik dari grape's sugar maupun fermentation techniques. Contohnya mencakup:
+- **Sauternes (Prancis)**   
+Dibuat dari botrytized grapes, menawarkan flavour honey dan apricot yang intens.
+- **Ice Wine (Kanada/Jerman)**   
+Dibuat dari  grapes frozen di vine, menghasilkan wine sweet yang sangat pekat.
+- **Tokaji (Hungaria)**   
+Wine sweet berwarna golden yang mewah dengan rich flavours.
 
 ## 1. Red Wines
-Red wines are made from dark-coloured grapes with extended skin contact, resulting in deep colour, bold tannins, and complex flavours. Varieties like Cabernet Sauvignon, Merlot, and Pinot Noir range from full-bodied to light, offering notes of dark berries, spices, and earthy undertones. Their ageing potential and diverse profiles make them a favourite among wine lovers.
+Red wines dibuat dari dark-coloured grapes dengan skin contact yang lebih lama, menghasilkan deep colour, tannins bold, dan flavour complex. Varietas seperti Cabernet Sauvignon, Merlot, dan Pinot Noir berkisar dari full-bodied hingga light, menawarkan notes dark berries, rempah/spices, dan undertones earthy.
 
 ### Red Wine Varieties
 
 #### Cabernet Sauvignon
-A bold, full-bodied red wine with dark fruit flavours and firm tannins, making it ideal for aging. It is one of the most widely grown grape varieties, known for its structure and depth.
+Red wine yang bold dan full-bodied dengan flavour dark fruit dan firm tannins, menjadikannya ideal untuk aging.
 
 ![Cabernet Sauvignon](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/cabernet-sauvignon-wine-bottle-1024x572.webp)
 
 | Aspect | Detail |
 | :--- | :--- |
-| Flavours | Blackcurrant, blackberry, cedar, tobacco, dark chocolate, spice, and vanilla (when aged in oak) |
+| Flavours | Blackcurrant, blackberry, cedar, tobacco, dark chocolate, spice, dan vanilla (saat di-aged dalam oak) |
 | Alcohol Content | 13.5% – 15% |
 | Food Pairing | Grilled steak, lamb, aged cheddar, portobello mushrooms |
-| Ideal Glass | Bordeaux glass — tall with a broad bowl to enhance aromas and soften tannins |
-| Key Regions | Bordeaux (France, Left Bank); Napa Valley & Sonoma (USA); Coonawarra & Margaret River (Australia); Chile, Argentina, South Africa |
+| Ideal Glass | Bordeaux glass: tinggi dengan mangkuk lebar untuk meningkatkan aroma dan soften tannins |
+| Key Regions | Bordeaux (Prancis, Left Bank); Napa Valley & Sonoma (AS); Coonawarra & Margaret River (Australia); Chili, Argentina, Afrika Selatan |
 | Mostly Used In | Bordeaux blends, Napa Valley Cabernet, Super Tuscans |
-| Other Notes | Often aged in oak barrels, developing complex vanilla and spice notes over time |
+| Other Notes | Sering di-aged dalam oak barrels, mengembangkan notes vanilla dan spice complex seiring waktu |
 
 #### Merlot
-A smooth, medium-bodied red wine with soft tannins and juicy fruit flavours, making it an easy-drinking choice. It is often blended with Cabernet Sauvignon to add softness.
+Red wine yang smooth dan medium-bodied dengan soft tannins dan juicy fruit flavours, menjadikannya pilihan yang mudah diminum. Ia sering dicampur dengan Cabernet Sauvignon untuk menambah softness.
 
 ![Merlot](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/merlot-red-wine-glass-bottle-1024x572.webp)
 
@@ -61,42 +74,42 @@ A smooth, medium-bodied red wine with soft tannins and juicy fruit flavours, mak
 | :--- | :--- |
 | Flavours | Plum, cherry, chocolate, vanilla, mocha, cedar |
 | Alcohol Content | 13% – 14.5% |
-| Food Pairing | Roasted duck, pasta with tomato sauce, grilled vegetables, soft cheeses |
-| Ideal Glass | Bordeaux glass — helps bring out fruitiness while softening tannins |
-| Key Regions | Bordeaux (France, Right Bank – Pomerol, Saint-Émilion); California & Washington (USA); Italy, Chile, Argentina |
+| Food Pairing | Roasted duck, pasta dengan tomato sauce, grilled vegetables, soft cheeses |
+| Ideal Glass | Bordeaux glass: membantu menonjolkan fruitiness sambil softening tannins |
+| Key Regions | Bordeaux (Prancis, Right Bank: Pomerol, Saint-Émilion); California & Washington (AS); Italia, Chili, Argentina |
 | Mostly Used In | Bordeaux blends, Merlot varietals, Right Bank Bordeaux wines |
-| Other Notes | Compared to Cabernet Sauvignon, Merlot is fruitier with a smoother mouthfeel |
+| Other Notes | Dibandingkan Cabernet Sauvignon, Merlot lebih fruitier dengan mouthfeel lebih smooth |
 
 #### Pinot Noir
-A delicate, light-bodied red wine with bright red fruit flavours and high acidity. Known for its elegance, it often has earthy and floral notes. It is one of the most challenging grapes to grow, but produces some of the world's most refined wines.
+Red wine yang delicate dan light-bodied dengan flavour red fruit flavours dan high acidity. Dikenal karena elegansi, ia sering memiliki notes earthy dan floral. Ini adalah salah satu challenging grapes untuk ditanam, tetapi menghasilkan sebagian wine paling refined di dunia.
 
 | Aspect | Detail |
 | :--- | :--- |
-| Flavours | Strawberry, cherry, raspberry, cranberry, floral, earthy, and mushroom notes |
+| Flavours | Strawberry, cherry, raspberry, cranberry, floral, earthy, dan notes mushroom |
 | Alcohol Content | 12% – 14% |
 | Food Pairing | Roast chicken, salmon, mushroom dishes, Brie cheese |
-| Ideal Glass | Burgundy glass — a larger bowl helps concentrate delicate aromas |
-| Key Regions | Burgundy & Champagne (France); Oregon & California (USA); New Zealand, Germany |
+| Ideal Glass | Burgundy glass: mangkuk lebih besar membantu memekatkan aroma delicate |
+| Key Regions | Burgundy & Champagne (Prancis); Oregon & California (AS); Selandia Baru, Jerman |
 | Mostly Used In | Burgundy wines, Champagne, Oregon Pinot Noir |
-| Other Notes | Highly terroir-driven; flavours vary significantly based on where it is grown |
+| Other Notes | Sangat terroir-driven; flavour bervariasi signifikan tergantung tempat tumbuhnya |
 
 #### Syrah / Shiraz
-A rich, full-bodied red wine known for its dark berry fruit flavours and spicy, peppery notes. In France it is called Syrah (more structured); in Australia it is known as Shiraz (fruitier and bolder).
+Red wine yang rich dan full-bodied dikenal karena flavour dark berry dan notes spicy serta peppery. Di Prancis disebut Syrah (lebih structured); di Australia dikenal sebagai Shiraz (lebih fruitier dan bolder).
 
 ![Syrah / Shiraz](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/syrah-shiraz-dark-red-wine-bottle-1024x579.webp)
 
 | Aspect | Detail |
 | :--- | :--- |
-| Flavours | Blackberry, blueberry, plum, black pepper, violet, smoky, and chocolate |
+| Flavours | Blackberry, blueberry, plum, black pepper, violet, smoky, dan chocolate |
 | Alcohol Content | 13.5% – 15.5% |
-| Food Pairing | BBQ ribs, grilled lamb, spicy sausages, aged cheeses |
-| Ideal Glass | Bordeaux glass — enhances fruit flavours while softening bold tannins |
-| Key Regions | Rhône Valley (France); Barossa Valley & McLaren Vale (Australia); USA, South Africa |
+| Food Pairing | Iga BBQ, grilled lamb, spicy sausages, aged cheeses |
+| Ideal Glass | Bordeaux glass: meningkatkan flavour buah sambil softening tannins bold |
+| Key Regions | Rhône Valley (Prancis); Barossa Valley & McLaren Vale (Australia); AS, Afrika Selatan |
 | Mostly Used In | Rhône wines, Australian Shiraz, Syrah blends |
-| Other Notes | Often blended with Grenache and Mourvèdre in Rhône to create complex wines |
+| Other Notes | Sering dicampur dengan Grenache dan Mourvèdre di Rhône untuk menciptakan complex wines |
 
 #### Zinfandel
-A medium to full-bodied red wine with bold, jammy fruit flavours and a signature peppery finish. It is often high in alcohol and can range from dry to slightly sweet.
+Red wine medium hingga full-bodied dengan bold dan jammy fruit flavours serta signature peppery finish. Ia sering beralkohol tinggi dan bisa berkisar dari dry hingga sedikit sweet.
 
 ![Zinfandel](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/zinfandel-red-wine-bottle-glass-1024x579.webp)
 
@@ -105,68 +118,68 @@ A medium to full-bodied red wine with bold, jammy fruit flavours and a signature
 | Flavours | Blackberry, raspberry, jam, black pepper, spice |
 | Alcohol Content | 14% – 16% |
 | Food Pairing | BBQ dishes, spicy foods, pizza, hard cheeses |
-| Ideal Glass | Universal red wine glass — maintains balance between fruit and spice aromas |
-| Key Regions | California (USA), Italy (as Primitivo), Croatia |
-| Other Notes | Old Vine Zinfandels (grown 50+ years) are more complex and intense in flavour |
+| Ideal Glass | Universal red wine glass: maintains balance antara fruit dan spice aromas |
+| Key Regions | California (AS), Italia (sebagai Primitivo), Kroasia |
+| Other Notes | Old Vine Zinfandels (ditanam 50+ tahun) lebih complex dan intens dalam flavour |
 
 #### Tempranillo
-A dry, medium to full-bodied red wine grape that defines Spain's most renowned wines. With a perfect balance of acidity and tannins, it evolves beautifully over time, gaining depth and complexity.
+Dry, medium to full-bodied red wine grape yang mendefinisikan wine paling terkenal di Spanyol. Dengan perfect balance antara acidity dan tannins, ia berkembang indah seiring waktu, memperoleh depth dan complexity.
 
 | Aspect | Detail |
 | :--- | :--- |
-| Flavours | Cherry, plum, leather, tobacco, vanilla, and dried fig |
-| Key Regions | Rioja & Ribera del Duero (Spain); Portugal, Argentina |
+| Flavours | Cherry, plum, leather, tobacco, vanilla, dan dried fig |
+| Key Regions | Rioja & Ribera del Duero (Spanyol); Portugal, Argentina |
 | Mostly Used In | Rioja wines, Ribera del Duero wines, Spanish blends |
 
 #### Malbec
-Originally from France but now synonymous with Argentina, Malbec is a full-bodied red wine known for its deep colour and rich, velvety texture. It offers bold fruit flavours with smooth tannins, making it highly approachable.
+Awalnya dari Prancis tetapi kini identik dengan Argentina, Malbec adalah red wine full-bodied yang dikenal karena deep colour dan tekstur rich serta velvety. Ia menawarkan bold fruit flavours dengan tannins smooth, menjadikannya highly approachable.
 
 | Aspect | Detail |
 | :--- | :--- |
-| Flavours | Black plum, dark chocolate, blackberry, and coffee |
-| Key Regions | Mendoza (Argentina); Cahors (France); Chile, USA |
+| Flavours | Black plum, dark chocolate, blackberry, dan coffee |
+| Key Regions | Mendoza (Argentina); Cahors (Prancis); Chili, AS |
 | Mostly Used In | Argentine Malbec, Cahors wines |
 
 #### Sangiovese
-A dry, medium to full-bodied red grape that serves as the foundation for many iconic Italian wines. Known for its bright red fruit flavours, firm tannins, and high acidity, it develops complexity with age.
+Dry, medium to full-bodied red grape yang menjadi fondasi banyak wine ikonik Italia. Dikenal karena flavour red fruit flavours, firm tannins, dan high acidity, ia mengembangkan complexity seiring age.
 
 | Aspect | Detail |
 | :--- | :--- |
-| Flavours | Red cherry, dried herbs, tomato, leather, and tobacco |
-| Key Regions | Tuscany (Italy, Chianti, Brunello di Montalcino); California, Argentina |
+| Flavours | Red cherry, dried herbs, tomato, leather, dan tobacco |
+| Key Regions | Tuscany (Italia, Chianti, Brunello di Montalcino); California, Argentina |
 | Mostly Used In | Chianti, Brunello di Montalcino, Super Tuscans |
 
 #### Grenache
-Known for its bold fruit flavours and high alcohol content, Grenache is a dry red wine grape that ranges from medium to full-bodied. It thrives in warm climates, producing wines with juicy red berry notes, spice, and subtle earthiness.
+Dikenal karena bold fruit flavours dan high alcohol content, Grenache adalah dry red wine grape yang berkisar dari medium hingga full-bodied. Ia tumbuh subur di iklim hangat, menghasilkan wine dengan notes red berry juicy, spice, dan earthiness halus.
 
 | Aspect | Detail |
 | :--- | :--- |
-| Flavours | Strawberry, raspberry, cinnamon, leather, and spice |
-| Key Regions | Southern Rhône (France, Châteauneuf-du-Pape); Garnacha (Spain); California, Australia |
+| Flavours | Strawberry, raspberry, cinnamon, leather, dan spice |
+| Key Regions | Southern Rhône (Prancis, Châteauneuf-du-Pape); Garnacha (Spanyol); California, Australia |
 | Mostly Used In | Châteauneuf-du-Pape, GSM blends (Grenache, Syrah, Mourvèdre) |
 
 ## 2. White Wines
-White wines are made from either white or red grapes, but the skins are removed early in the process, resulting in a pale colour and crisp profile. Varieties like Chardonnay, Sauvignon Blanc, and Riesling range from light and citrusy to rich and aromatic.
+White wines dibuat dari anggur putih atau merah, tetapi kulitnya dibuang di awal proses, menghasilkan warna pucat dan profil crisp. Varietas seperti Chardonnay, Sauvignon Blanc, dan Riesling berkisar dari light dan citrusy hingga rich dan aromatik.
 
 ### White Wine Varieties
 
 #### Chardonnay
-A versatile white wine ranging from crisp and citrusy to rich and buttery, depending on region and winemaking style. Unoaked Chardonnay (e.g., Chablis) is fresh and mineral-driven; oaked versions (e.g., California) are creamy and full-bodied.
+White wine serbaguna yang berkisar dari crisp dan citrusy hingga rich dan buttery, tergantung wilayah dan gaya winemaking. Unoaked Chardonnay (mis., Chablis) segar dan mineral-driven; versi oaked (mis., California) creamy dan full-bodied.
 
 ![Chardonnay](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/chardonnay-white-wine-glass-bottle-1024x579.webp)
 
 | Aspect | Detail |
 | :--- | :--- |
-| Flavours | Green apple, citrus, pear, vanilla, butter (when aged in oak), tropical fruits |
+| Flavours | Green apple, citrus, pear, vanilla, butter (saat di-aged dalam oak), tropical fruits |
 | Alcohol Content | 12% – 15% |
-| Food Pairing | Roasted chicken, seafood, creamy pasta, soft cheeses |
-| Ideal Glass | Chardonnay glass — a wider bowl enhances richness and aromas, especially for oaked varieties |
-| Key Regions | Burgundy & Champagne (France); California (USA); Australia, Chile, Italy |
+| Food Pairing | Roast chicken, seafood, pasta creamy, soft cheeses |
+| Ideal Glass | Chardonnay glass: mangkuk lebih lebar meningkatkan richness dan aroma, terutama untuk varietas oaked |
+| Key Regions | Burgundy & Champagne (Prancis); California (AS); Australia, Chili, Italia |
 | Mostly Used In | Burgundy wines, California Chardonnay, Champagne |
-| Other Notes | Oaked Chardonnay has a creamy texture; unoaked is more refreshing and mineral-driven |
+| Other Notes | Oaked Chardonnay memiliki tekstur creamy; unoaked lebih menyegarkan dan mineral-driven |
 
 #### Sauvignon Blanc
-A refreshing, high-acidity white wine known for its vibrant citrus and herbal flavours. New Zealand Sauvignon Blancs are intensely tropical and grassy; French versions (Sancerre, Loire Valley) are more mineral-driven and elegant.
+White wine menyegarkan dengan high acidity, dikenal karena flavour citrus dan herbal yang hidup. Sauvignon Blanc Selandia Baru sangat tropis dan grassy; versi Prancis (Sancerre, Loire Valley) lebih mineral-driven dan elegan.
 
 ![Sauvignon Blanc](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/sauvignon-blanc-crisp-white-wine-1024x579.webp)
 
@@ -174,29 +187,29 @@ A refreshing, high-acidity white wine known for its vibrant citrus and herbal fl
 | :--- | :--- |
 | Flavours | Lime, grapefruit, green apple, grass, gooseberry, tropical notes |
 | Alcohol Content | 12% – 14% |
-| Food Pairing | Goat cheese, grilled vegetables, sushi, light seafood |
-| Ideal Glass | Sauvignon Blanc glass — narrow bowl to preserve acidity and highlight fresh aromas |
-| Key Regions | Loire Valley & Bordeaux (France); Marlborough (New Zealand); California, Chile |
+| Food Pairing | Keju kambing, grilled vegetables, sushi, seafood ringan |
+| Ideal Glass | Sauvignon Blanc glass: mangkuk sempit untuk menjaga acidity dan menonjolkan aroma segar |
+| Key Regions | Loire Valley & Bordeaux (Prancis); Marlborough (Selandia Baru); California, Chili |
 | Mostly Used In | Sancerre, New Zealand Sauvignon Blanc, Bordeaux whites |
-| Other Notes | Often unoaked, with a crisp and clean finish |
+| Other Notes | Sering unoaked, dengan finish crisp dan bersih |
 
 #### Riesling
-A highly aromatic white wine ranging from bone-dry to lusciously sweet. German Rieslings (Mosel, Rheingau) are famous for balancing acidity and sweetness; Alsace (France) and Australian Rieslings tend to be drier and more citrusy.
+White wine sangat aromatik yang berkisar dari bone-dry hingga lusciously sweet. Riesling Jerman (Mosel, Rheingau) terkenal menyeimbangkan acidity dan sweetness; Riesling Alsace (Prancis) dan Australia cenderung lebih dry dan lebih citrusy.
 
 ![Riesling](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/riesling-sweet-white-wine-bottle-1024x579.webp)
 
 | Aspect | Detail |
 | :--- | :--- |
-| Flavours | Peach, apricot, lime, honey, citrus, floral notes, and petrol (in aged wines) |
+| Flavours | Peach, apricot, lime, honey, citrus, floral notes, dan petrol (di wine aged) |
 | Alcohol Content | 8% – 13% |
-| Food Pairing | Spicy Asian cuisine, pork, seafood, blue cheese |
-| Ideal Glass | Riesling glass — tall and narrow to focus delicate aromas and maintain crispness |
-| Key Regions | Mosel & Rheingau (Germany); Alsace (France); Eden Valley & Clare Valley (Australia); USA |
+| Food Pairing | Masakan Asia pedas, babi, seafood, blue cheese |
+| Ideal Glass | Riesling glass: tinggi dan sempit untuk memfokuskan aroma delicate dan menjaga crispness |
+| Key Regions | Mosel & Rheingau (Jerman); Alsace (Prancis); Eden Valley & Clare Valley (Australia); AS |
 | Mostly Used In | German Rieslings, Alsace Rieslings, Finger Lakes Rieslings |
-| Other Notes | German Rieslings often develop a hint of petrol aroma as they age |
+| Other Notes | Riesling Jerman sering mengembangkan sedikit aroma petrol seiring penuaan |
 
 #### Pinot Grigio
-A light-bodied, crisp white wine with bright acidity and refreshing fruit flavours. Italian Pinot Grigio (Veneto) is dry and citrusy; Pinot Gris from Alsace is richer, more textured, and sometimes off-dry.
+White wine light-bodied dan crisp dengan acidity cerah dan flavour buah menyegarkan. Pinot Grigio Italia (Veneto) dry dan citrusy; Pinot Gris dari Alsace lebih rich, lebih bertekstur, dan terkadang off-dry.
 
 ![Pinot Grigio](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/pinot-grigio-light-white-wine-glass-1024x579.webp)
 
@@ -204,14 +217,14 @@ A light-bodied, crisp white wine with bright acidity and refreshing fruit flavou
 | :--- | :--- |
 | Flavours | Green apple, pear, citrus, white peach, white flowers, almond, minerality |
 | Alcohol Content | 11% – 13.5% |
-| Food Pairing | Light salads, seafood, grilled chicken, soft cheeses |
-| Ideal Glass | Standard white wine glass — slightly tapered rim to focus aromas while maintaining freshness |
-| Key Regions | Veneto & Friuli (Italy); Alsace (France); Oregon & California (USA) |
+| Food Pairing | Salad ringan, seafood, Roast chicken, soft cheeses |
+| Ideal Glass | Standard white wine glass: tepi sedikit meruncing untuk memfokuskan aroma sambil menjaga kesegaran |
+| Key Regions | Veneto & Friuli (Italia); Alsace (Prancis); Oregon & California (AS) |
 | Mostly Used In | Italian Pinot Grigio, Alsace Pinot Gris |
-| Other Notes | Italian Pinot Grigio is lighter and more acidic; Alsace Pinot Gris has a fuller body |
+| Other Notes | Pinot Grigio Italia lebih ringan dan lebih acidic; Alsace Pinot Gris memiliki body lebih penuh |
 
 #### Gewürztraminer
-A highly aromatic white wine known for its exotic lychee and floral aromas. It has a fuller body than most whites and can range from dry to sweet. Alsace produces the most famous examples; German versions tend to be sweeter.
+White wine sangat aromatik dikenal karena aroma lychee eksotis dan floral. Ia memiliki body lebih penuh daripada kebanyakan white dan bisa berkisar dari dry hingga sweet. Alsace menghasilkan contoh paling terkenal; versi Jerman cenderung lebih sweet.
 
 ![Gewürztraminer](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/gewurztraminer-aromatic-white-wine-1024x579.webp)
 
@@ -219,46 +232,46 @@ A highly aromatic white wine known for its exotic lychee and floral aromas. It h
 | :--- | :--- |
 | Flavours | Lychee, rose petal, ginger, honey, tropical fruits, baking spices |
 | Alcohol Content | 12% – 14.5% |
-| Food Pairing | Spicy foods, Asian cuisine, strong cheeses, fruit-based dishes |
-| Ideal Glass | Aromatic white wine glass — a slightly larger bowl to enhance floral and spice aromas |
-| Key Regions | Alsace (France); Germany; California & Oregon (USA); New Zealand |
+| Food Pairing | spicy foods, masakan Asia, keju kuat, hidangan berbasis buah |
+| Ideal Glass | Aromatic white wine glass: mangkuk sedikit lebih besar untuk meningkatkan aroma floral dan spice |
+| Key Regions | Alsace (Prancis); Jerman; California & Oregon (AS); Selandia Baru |
 | Mostly Used In | Alsace Gewürztraminer, German Gewürztraminer |
-| Other Notes | Best enjoyed slightly chilled to enhance its aromatic complexity |
+| Other Notes | Paling nikmat dinikmati sedikit dingin untuk meningkatkan kompleksitas aromatiknya |
 
 #### Chenin Blanc
-A highly versatile white wine grape that ranges from dry to sweet, with bright acidity and complex flavours. It can produce everything from crisp, mineral-driven wines to rich, honeyed styles, depending on ripeness and winemaking techniques.
+Anggur putih sangat serbaguna yang berkisar dari dry hingga sweet, dengan acidity cerah dan flavour complex. Ia dapat menghasilkan segala sesuatu mulai dari wine crisp dan mineral-driven hingga style rich honeyed, tergantung kematangan dan winemaking techniques.
 
 | Aspect | Detail |
 | :--- | :--- |
-| Flavours | Apple, pear, honey, floral, and nutty |
-| Key Regions | Loire Valley (France); South Africa; California |
+| Flavours | Apple, pear, honey, floral, dan nutty |
+| Key Regions | Loire Valley (Prancis); Afrika Selatan; California |
 | Mostly Used In | Vouvray, South African Chenin Blanc |
 
 #### Viognier
-A full-bodied, dry white wine prized for its rich texture and expressive aromatics. It offers lush flavours of stone fruit, citrus, and floral notes, often with a hint of spice, and thrives in warm climates.
+White wine kering full-bodied yang dihargai karena tekstur rich dan aromatics ekspresif. Ia menawarkan flavour lush dari stone fruit, citrus, dan notes floral, sering kali dengan sentuhan spice, dan tumbuh subur di iklim hangat.
 
 | Aspect | Detail |
 | :--- | :--- |
-| Flavours | Apricot, peach, honeysuckle, and citrus |
-| Key Regions | Rhône Valley (France); California (USA); Australia, South Africa |
+| Flavours | Apricot, peach, honeysuckle, dan citrus |
+| Key Regions | Rhône Valley (Prancis); California (AS); Australia, Afrika Selatan |
 | Mostly Used In | Rhône whites, California Viognier, Australian Viognier |
 
 #### Muscat (Moscato)
-An aromatic white wine known for its naturally sweet, fruity flavours and floral aromas. Typically light-bodied with low acidity, it is often made in a lightly sparkling (frizzante) or dessert wine style.
+White wine aromatik dikenal karena flavour sweet alami dan fruity serta aroma floral. Biasanya light-bodied dengan acidity rendah, sering dibuat dalam gaya lightly sparkling (frizzante) atau dessert wine.
 
 | Aspect | Detail |
 | :--- | :--- |
-| Flavours | Orange blossom, peach, grape, and honey |
-| Key Regions | Piedmont (Italy); Rhône & Languedoc (France); Spain, Australia |
+| Flavours | Orange blossom, peach, grape, dan honey |
+| Key Regions | Piedmont (Italia); Rhône & Languedoc (Prancis); Spanyol, Australia |
 | Mostly Used In | Moscato d'Asti, Muscat de Beaumes de Venise |
 
 ## 3. Rosé Wines
-Rosé wines are made by allowing limited contact with red grape skins, giving them a delicate pink hue and a refreshing profile. They balance the fruitiness of red wines with the crispness of whites, offering flavours ranging from strawberry and citrus to floral and herbal notes.
+Rosé wines dibuat dengan membiarkan kontak terbatas dengan kulit anggur merah, memberi mereka rona merah muda halus dan profil menyegarkan. Mereka menyeimbangkan fruitiness red wines dengan crispness whites, menawarkan flavour mulai dari strawberry dan citrus hingga notes floral dan herbal.
 
 ### Rosé Wine Styles
 
 #### Provence Rosé
-A dry, light-bodied rosé with delicate floral and citrus notes, known for its elegance and refreshing character. Produced primarily in Provence, France, it is the benchmark for high-quality rosé.
+Rosé kering light-bodied dengan notes floral dan citrus halus, dikenal karena elegansi dan karakter menyegarkannya. Diproduksi terutama di Provence, Prancis, ini adalah tolok ukur untuk rosé berkualitas tinggi.
 
 ![Provence Rosé](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/provence-rose-wine-glass-bottle-1024x579.webp)
 
@@ -266,13 +279,13 @@ A dry, light-bodied rosé with delicate floral and citrus notes, known for its e
 | :--- | :--- |
 | Flavours | Strawberry, peach, citrus, rose petals, herbs |
 | Alcohol Content | 12% – 13.5% |
-| Food Pairing | Grilled seafood, Mediterranean dishes, goat cheese, fresh salads |
-| Ideal Glass | Rosé wine glass — a slightly tapered bowl to enhance fruit and floral aromas |
-| Key Regions | Provence (France), Languedoc (France), California (USA), Italy |
-| Other Notes | Often made from Grenache, Syrah, and Mourvèdre, giving a dry and crisp finish |
+| Food Pairing | Seafood panggang, hidangan Mediterania, keju kambing, salad segar |
+| Ideal Glass | Rosé wine glass: mangkuk sedikit meruncing untuk meningkatkan aroma buah dan floral |
+| Key Regions | Provence (Prancis), Languedoc (Prancis), California (AS), Italia |
+| Other Notes | Sering dibuat dari Grenache, Syrah, dan Mourvèdre, memberikan finish dry dan crisp |
 
 #### White Zinfandel
-A semi-sweet to sweet rosé with bright fruit flavours and a smooth, easy-drinking profile. Popular in the United States, it is often lighter in alcohol and more approachable.
+Rosé semi-sweet hingga sweet dengan flavour buah cerah dan profil smooth yang mudah diminum. Populer di Amerika Serikat, sering lebih ringan dalam alkohol dan lebih approachable.
 
 ![White Zinfandel](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/white-zinfandel-sweet-rose-wine-1024x579.webp)
 
@@ -280,18 +293,18 @@ A semi-sweet to sweet rosé with bright fruit flavours and a smooth, easy-drinki
 | :--- | :--- |
 | Flavours | Strawberry, raspberry, melon, citrus, honey |
 | Alcohol Content | 9% – 11% |
-| Food Pairing | Spicy foods, fruit salads, light desserts, soft cheeses |
-| Ideal Glass | Standard white wine glass — enhances fresh fruit aromas while maintaining a crisp finish |
-| Key Regions | California (USA) |
-| Other Notes | Made from Zinfandel grapes using a short maceration process, giving its signature pink colour and sweet taste |
+| Food Pairing | spicy foods, salad buah, pencuci mulut ringan, soft cheeses |
+| Ideal Glass | Standard white wine glass: meningkatkan aroma buah segar sambil menjaga finish crisp |
+| Key Regions | California (AS) |
+| Other Notes | Dibuat dari anggur Zinfandel menggunakan proses maceration singkat, memberikan warna pink khas dan rasa sweet |
 
 ## 4. Sparkling Wines
-Sparkling wines are fizzy, refreshing, and perfect for celebrations. Made using traditional (Champagne) or tank (Prosecco) methods, they range from dry to sweet with vibrant acidity and fine bubbles.
+Sparkling wines bersoda, menyegarkan, dan sempurna untuk perayaan. Dibuat menggunakan metode tradisional (Champagne) atau tank (Prosecco), mereka berkisar dari dry hingga sweet dengan acidity hidup dan gelembung halus.
 
 ### Types of Sparkling Wines
 
 #### Champagne
-A luxurious sparkling wine known for its fine bubbles, crisp acidity, and complex flavours. It undergoes traditional bottle fermentation. Only wines from the Champagne region of France can be labeled as Champagne.
+Sparkling wine mewah dikenal karena gelembung halus, acidity crisp, dan flavour complex. Ia menjalani fermentasi botol tradisional. Hanya wine dari kawasan Champagne di Prancis yang dapat diberi label Champagne.
 
 ![Champagne](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/champagne-bottle-flute-glass-bubbles-1024x579.webp)
 
@@ -299,13 +312,13 @@ A luxurious sparkling wine known for its fine bubbles, crisp acidity, and comple
 | :--- | :--- |
 | Flavours | Green apple, citrus, brioche, almond, minerality |
 | Alcohol Content | 12% – 12.5% |
-| Food Pairing | Oysters, caviar, sushi, fried foods, soft cheeses |
-| Ideal Glass | Flute glass — tall and narrow to preserve carbonation and concentrate aromas |
-| Key Regions | Champagne (France) |
-| Other Notes | Made from Chardonnay, Pinot Noir, and Pinot Meunier; aged on lees for added richness |
+| Food Pairing | Tiram, kaviar, sushi, makanan goreng, soft cheeses |
+| Ideal Glass | Flute glass: tinggi dan sempit untuk menjaga carbonation dan memekatkan aroma |
+| Key Regions | Champagne (Prancis) |
+| Other Notes | Dibuat dari Chardonnay, Pinot Noir, dan Pinot Meunier; di-aged di atas lees untuk richness tambahan |
 
 #### Prosecco
-A light-bodied, fruity, and refreshing sparkling wine from Italy. Produced using the Charmat method, resulting in a fresh, fruit-forward profile with softer bubbles.
+Sparkling wine Italia yang light-bodied, fruity, dan menyegarkan. Diproduksi menggunakan metode Charmat, menghasilkan profil segar dan fruit-forward dengan gelembung lebih lembut.
 
 ![Prosecco](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/prosecco-italian-sparkling-wine-1024x579.webp)
 
@@ -313,13 +326,13 @@ A light-bodied, fruity, and refreshing sparkling wine from Italy. Produced using
 | :--- | :--- |
 | Flavours | Green apple, pear, peach, floral, citrus |
 | Alcohol Content | 11% – 12% |
-| Food Pairing | Light appetizers, seafood, fresh fruit, prosciutto |
-| Ideal Glass | Tulip glass — slightly wider than a flute to enhance aromas while maintaining bubbles |
-| Key Regions | Veneto (Italy) |
-| Other Notes | Made primarily from the Glera grape; typically enjoyed young to preserve its fresh character |
+| Food Pairing | Hidangan pembuka ringan, seafood, buah segar, prosciutto |
+| Ideal Glass | Tulip glass: sedikit lebih lebar daripada flute untuk meningkatkan aroma sambil menjaga gelembung |
+| Key Regions | Veneto (Italia) |
+| Other Notes | Dibuat terutama dari anggur Glera; biasanya dinikmati muda untuk menjaga karakter segarnya |
 
 #### Cava
-A crisp and dry Spanish sparkling wine made using the traditional method, similar to Champagne. It has fine bubbles and balanced acidity, making it a great alternative to more expensive sparkling wines.
+Sparkling wine Spanyol yang crisp dan dry dibuat menggunakan metode tradisional, mirip Champagne. Ia memiliki gelembung halus dan acidity seimbang, menjadikannya alternatif bagus untuk sparkling wine yang lebih mahal.
 
 ![Cava](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/cava-spanish-sparkling-wine-bottle-1024x579.webp)
 
@@ -327,18 +340,18 @@ A crisp and dry Spanish sparkling wine made using the traditional method, simila
 | :--- | :--- |
 | Flavours | Green apple, lemon, almond, toast, mineral notes |
 | Alcohol Content | 11.5% – 12.5% |
-| Food Pairing | Tapas, seafood paella, grilled vegetables, Manchego cheese |
-| Ideal Glass | Flute glass — maintains bubbles while highlighting fresh aromas |
-| Key Regions | Penedès (Spain) |
-| Other Notes | Made from Macabeo, Xarel·lo, and Parellada grapes; offers excellent value |
+| Food Pairing | Tapas, seafood paella, grilled vegetables, keju Manchego |
+| Ideal Glass | Flute glass: menjaga gelembung sambil menonjolkan aroma segar |
+| Key Regions | Penedès (Spanyol) |
+| Other Notes | Dibuat dari anggur Macabeo, Xarel·lo, dan Parellada; menawarkan nilai luar biasa |
 
 ## 5. Fortified Wines
-Fortified wines are rich, flavorful wines with added grape spirits (usually brandy) to enhance alcohol content and longevity. Styles like Port, Sherry, and Madeira range from dry to sweet, offering deep complexity and bold flavours.
+Fortified wines adalah wine kaya dan penuh flavour dengan grape spirits tambahan (biasanya brandy) untuk meningkatkan kandungan alkohol dan umur simpan. Style seperti Port, Sherry, dan Madeira berkisar dari dry hingga sweet, menawarkan complexity dalam dan flavour bold.
 
 ### Styles of Fortified Wines
 
 #### Port
-A rich, sweet, and full-bodied fortified wine from Portugal, traditionally enjoyed as a dessert wine. It comes in various styles, including Ruby, Tawny, and Vintage Port.
+Fortified wine yang rich, sweet, dan full-bodied dari Portugal, secara tradisional dinikmati sebagai dessert wine. Ia hadir dalam berbagai gaya, termasuk Ruby, Tawny, dan Vintage Port.
 
 ![Port](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/port-wine-glass-bottle-dark-red-1024x579.webp)
 
@@ -346,13 +359,13 @@ A rich, sweet, and full-bodied fortified wine from Portugal, traditionally enjoy
 | :--- | :--- |
 | Flavours | Dark berries, chocolate, caramel, nuts, dried fruit, spice |
 | Alcohol Content | 19% – 22% |
-| Food Pairing | Blue cheese, dark chocolate, nuts, caramel desserts |
-| Ideal Glass | Port glass — small bowl with a narrow rim to concentrate aromas |
+| Food Pairing | Blue cheese, dark chocolate, nuts, pencuci mulut caramel |
+| Ideal Glass | Port glass: mangkuk kecil dengan tepi sempit untuk memekatkan aroma |
 | Key Regions | Douro Valley (Portugal) |
-| Other Notes | Made by fortifying with grape spirits during fermentation, preserving natural sweetness |
+| Other Notes | Dibuat dengan fortifying menggunakan grape spirits selama fermentasi, menjaga sweetness alami |
 
 #### Sherry
-A fortified wine from Spain with a wide range of styles, from dry (Fino, Manzanilla) to sweet (Pedro Ximénez, Cream Sherry).
+Fortified wine dari Spanyol dengan berbagai macam gaya, dari dry (Fino, Manzanilla) hingga sweet (Pedro Ximénez, Cream Sherry).
 
 ![Sherry](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/sherry-wine-bottle-glass-spanish-tapas-1024x579.webp)
 
@@ -360,13 +373,13 @@ A fortified wine from Spain with a wide range of styles, from dry (Fino, Manzani
 | :--- | :--- |
 | Flavours | Almonds, citrus, dried fruit, caramel, nutmeg |
 | Alcohol Content | 15% – 22% |
-| Food Pairing | Olives, cured meats, seafood, roasted nuts |
-| Ideal Glass | Copita glass — narrow to enhance delicate aromas |
-| Key Regions | Jerez (Spain) |
-| Other Notes | Undergoes a unique aging process under a layer of yeast called "flor" or through oxidative aging |
+| Food Pairing | Zaitun, daging asap, seafood, kacang panggang |
+| Ideal Glass | Copita glass: sempit untuk meningkatkan aroma delicate |
+| Key Regions | Jerez (Spanyol) |
+| Other Notes | Menjalani proses aging unik di bawah lapisan yeast bernama "flor" atau melalui oxidative aging |
 
 #### Madeira
-A fortified wine from Portugal's Madeira Islands, known for its longevity and complex caramelized flavours due to the heating process called *estufagem*.
+Fortified wine dari Kepulauan Madeira, Portugal, dikenal karena umur simpannya yang panjang dan flavour caramelized complex akibat proses pemanasan bernama *estufagem*.
 
 ![Madeira](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/madeira-wine-bottle-aged-portuguese-1024x579.webp)
 
@@ -374,18 +387,18 @@ A fortified wine from Portugal's Madeira Islands, known for its longevity and co
 | :--- | :--- |
 | Flavours | Toasted nuts, caramel, dried fruit, burnt sugar, spice |
 | Alcohol Content | 18% – 20% |
-| Food Pairing | Roasted meats, hard cheeses, rich desserts |
-| Ideal Glass | Tulip glass — slightly wider than a Port glass to enhance aromas |
+| Food Pairing | Daging panggang, hard cheeses, pencuci mulut kaya |
+| Ideal Glass | Tulip glass: sedikit lebih lebar daripada Port glass untuk meningkatkan aroma |
 | Key Regions | Madeira (Portugal) |
-| Other Notes | Comes in various styles, from dry (Sercial) to very sweet (Malmsey) |
+| Other Notes | Hadir dalam berbagai gaya, dari dry (Sercial) hingga sangat sweet (Malmsey) |
 
 ## 6. Dessert Wines
-Dessert wines are lusciously sweet wines made from late-harvested, botrytized, or frozen grapes, offering intense flavours and rich textures. They can be still, sparkling, or fortified.
+Dessert wines adalah wine yang lusciously sweet dibuat dari anggur late-harvested, botrytized, atau beku, menawarkan flavour intens dan tekstur kaya. Mereka bisa still, sparkling, atau fortified.
 
 ### Styles of Dessert Wines
 
 #### Sauternes
-A luxurious, golden-hued French dessert wine made from botrytized grapes, resulting in intense sweetness and complexity.
+Dessert wine Prancis mewah berwarna golden dibuat dari anggur botrytized, menghasilkan sweetness dan complexity yang intens.
 
 ![Sauternes](https://foodandbeverageknowledge.com/wp-content/uploads/2021/05/sauternes-sweet-wine-bottle-glass-1024x579.webp)
 
@@ -393,46 +406,46 @@ A luxurious, golden-hued French dessert wine made from botrytized grapes, result
 | :--- | :--- |
 | Flavours | Apricot, honey, caramel, citrus, almond, spice |
 | Alcohol Content | 13% – 15% |
-| Food Pairing | Foie gras, blue cheese, crème brûlée, fruit tarts |
-| Ideal Glass | Small white wine glass — enhances rich aromas and balanced acidity |
-| Key Regions | Bordeaux (France) |
-| Other Notes | Made from Sémillon, Sauvignon Blanc, and Muscadelle grapes affected by noble rot (Botrytis cinerea) |
+| Food Pairing | Foie gras, blue cheese, crème brûlée, pai buah |
+| Ideal Glass | Small white wine glass: meningkatkan aroma kaya dan acidity seimbang |
+| Key Regions | Bordeaux (Prancis) |
+| Other Notes | Dibuat dari anggur Sémillon, Sauvignon Blanc, dan Muscadelle yang terkena noble rot (Botrytis cinerea) |
 
 #### Tokaji (Tokay)
-A historic Hungarian dessert wine made from Furmint grapes affected by noble rot, creating intense sweetness and acidity.
+Dessert wine Hungaria bersejarah dibuat dari anggur Furmint yang terkena noble rot, menciptakan sweetness dan acidity intens.
 
 | Aspect | Detail |
 | :--- | :--- |
 | Flavours | Dried apricot, honey, orange peel, nuts, spice |
 | Alcohol Content | 10% – 12% |
-| Food Pairing | Aged cheeses, duck liver pâté, pastries, nuts |
-| Ideal Glass | Small dessert wine glass — concentrates aromatic intensity |
-| Key Regions | Tokaj (Hungary) |
-| Other Notes | Classified by sweetness level (Puttonyos), ranging from mildly sweet to extremely rich and syrupy |
+| Food Pairing | aged cheeses, duck liver pâté, kue kering, kacang |
+| Ideal Glass | Small dessert wine glass: memekatkan intensitas aromatik |
+| Key Regions | Tokaj (Hungaria) |
+| Other Notes | Diklasifikasikan berdasarkan tingkat sweetness (Puttonyos), mulai dari sedikit sweet hingga sangat kaya dan sirup |
 
-## Wine Factors
+## Faktor-faktor Wine
 1. **Grape Variety**   
-The type of grape significantly impacts a wine's flavour and structure.
+Jenis anggur berdampak signifikan pada flavour dan struktur wine.
 2. **Terroir**   
-A combination of soil, climate, and location, affecting the taste of wine.
+Kombinasi tanah, iklim, dan lokasi, memengaruhi rasa wine.
 3. **Winemaking Techniques**
-   - **Fermentation**: impacts acidity, alcohol, and flavour.
-   - **Ageing**: oak barrels add complexity, while stainless steel preserves freshness.
+   - **Fermentation**: berdampak pada acidity, alkohol, dan flavour.
+   - **Ageing**: oak barrels menambah complexity, sementara stainless steel menjaga kesegaran.
 
-## Wine and Food Pairing
+## Wine dan Food Pairing
 1. **Complementary Pairings**
-   - Rich meats with full-bodied reds (e.g., Cabernet Sauvignon & steak).
-   - Light dishes with crisp whites (e.g., Sauvignon Blanc & seafood).
-2. **Contrasting Pairings**: Sweet wines with spicy food (e.g., Riesling & Thai cuisine).
+   - Daging kaya dengan full-bodied reds (mis., Cabernet Sauvignon & steak).
+   - Hidangan ringan dengan crisp whites (mis., Sauvignon Blanc & seafood).
+1. **Contrasting Pairings**: Wine sweet dengan spicy foods (mis., Riesling & masakan Thai).
 
-## Taste Wine
+## Menikmati Wine
 1. **Look**   
-observe colour and clarity.
+perhatikan warna dan kejernihan.
 2. **Swirl**   
-aerates the wine, releasing aromas.
+mengaerasikan wine, melepaskan aroma.
 3. **Smell**   
-identify fruit, floral, and spice notes.
+identifikasi notes buah, floral, dan spice.
 4. **Sip**   
-assess sweetness, acidity, tannins, and body.
+nilai sweetness, acidity, tannins, dan body.
 5. **Savor**   
-note the length of the finish.
+perhatikan panjang finish.

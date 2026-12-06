@@ -1,7 +1,7 @@
 # Beer
 
 > [!INFO]
-> Beer, salah satu minuman beralkohol tertua dan paling banyak dikonsumsi di dunia, hadir dalam berbagai macam style dan flavour. 
+> Beer, salah satu minuman beralkohol tertua dan paling banyak dikonsumsi di dunia.
 
 ## Jenis Utama Beer
 
@@ -14,7 +14,7 @@ tab: Ales
 Top-Fermenting  
 **Proses Fermentasi**
 
-Dibuat menggunakan ragi top-fermenting (*Saccharomyces cerevisiae*) pada suhu yang lebih hangat (60–72°F / 15–22°C). Ragi naik ke permukaan selama fermentasi, dan prosesnya berlangsung relatif cepat, biasanya dalam beberapa hari saja. Suhu yang lebih hangat mendorong terbentuknya ester dan fenol, flavour fruity dan spicy.
+Dibuat menggunakan ragi top-fermenting (*Saccharomyces cerevisiae*) pada suhu yang lebih hangat (60–72°F / 15–22°C). Ragi naik ke permukaan selama fermentasi, dan prosesnya berlangsung relatif cepat, biasanya dalam beberapa hari. Suhu yang lebih hangat mendorong terbentuknya ester dan fenol, flavour fruity dan spicy.
 
 **Flavour Profile**
 
@@ -40,70 +40,70 @@ Selain ales dan lagers, ada juga style hybrid seperti **Kölsch** dan **Altbier*
 ### 1. Pilsner
 Pale lager populer yang dikenal dengan rasa crisp dan refreshing, warna light golden , serta balanced hop bitterness. Berasal dari Republik Ceko, beer ini menawarkan akhir rasa yang clean dan smooth, sering kali light-bodied dengan sedikit aroma hop floral atau spicy. Variasinya mencakup Czech dan German Pilsner.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
 | Pale straw hingga golden | Crisp, floral, dan herbal hop bitterness diimbangi mild malt sweetness | 4–5.5% ABV | Pilsner Urquell, Heineken, Stella Artois |
 
 ### 2. American Lager
 Lager light-bodied yang dikenal dengan rasa clean, crisp, dan mild flavour. Biasanya pale dan golden, dengan bitterness low ke moderate hop serta akhir rasa yang smooth dan refreshing. Style ini menekankan drinkability (mudah diminum).
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
 | Pale straw hingga light gold | Light-bodied dengan mild malt sweetness, low bitterness, dan high carbonation | 4–5% ABV | Budweiser, Coors Light, Miller Lite |
 
 ### 3. Vienna Lager
 Lager medium-bodied dengan warna rich amber dan flavour yang smooth dan malty. Menampilkan rasa sweetness yang diimbangi mild hop bitterness, dengan karakter malt yang toasty.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
-| Amber hingga reddish-brown | Toasty, malty sweetness dengan sentuhan caramel dan mild hop bitterness | 4.5–5.5% ABV | Samuel Adams Boston Lager, Dos Equis Amber |
+| Amber hingga reddish-brown | Toasty, malty sweetness dengan hints caramel dan mild hop bitterness | 4.5–5.5% ABV | Samuel Adams Boston Lager, Dos Equis Amber |
 
 ### 4. Dunkel
 Lager Jerman gelap dengan flavour malty kaya (caramel, chocolate, dan toasted bread) serta bitterness yang rendah.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
 | Dark brown | Rich, malty flavours: caramel, chocolate, dan toasted bread dengan low bitterness | 4.5–6% ABV | Ayinger Altbairisch Dunkel, Hofbräu Dunkel |
 
 ### 5. Bock
 Strong Lager dan malty yang secara tradisional dibuat di Jerman. Berwarna dark amber hingga cokelat, beer ini menawarkan rasa rich, full-bodied dengan flavour caramel, toffee, dan dark fruits, serta smooth mouthfeel.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
 | Dark amber hingga brown | Sweet, malty dengan caramel, toffee, dan flavour toasted; minimal bitterness | 6–7.5% ABV | Shiner Bock, Einbecker Ur-Bock |
 
 ### 6. Helles
 Lager pale dan golden dari Jerman yang dikenal dengan soft malt sweetness dan mild hop bitterness. Lighter dan less hoppy dibandingkan Pilsner, beer ini smooth dengan malt character halus dan crisp finish.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
 | Pale gold | Malt-forward dengan flavour sedikit Sweet dan bready; low hop bitterness | 4.5–5.5% ABV | Weihenstephaner Helles, Spaten Premium Lager |
 
 ### 7. Märzen (Oktoberfest)
 Style tradisional Jerman yang sering dikaitkan dengan Oktoberfest. Berwarna amber hingga copper dengan flavour malty yang sedikit Sweet, menampilkan toasted bread dan caramel yang diimbangi gentle hop bitterness.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
 | Amber hingga copper | Malty sweetness dengan flavour toasted bread yang smooth; mild bitterness dan clean finish | 5–6% ABV | Paulaner Oktoberfest, Ayinger Märzen |
 
 ### 8. Schwarzbier
-Lager Jerman gelap dengan warna deep black namun mild flavour dan smooth. Meski penampilannya gelap, beer ini tidak heavy, menawarkan flavour roasted malt yang soft dengan sentuhan chocolate dan coffee.
+Lager Jerman gelap dengan warna deep black namun mild flavour dan smooth. Meski penampilannya gelap, beer ini tidak heavy, menawarkan flavour roasted malt yang soft dengan hints chocolate dan coffee.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
-| Dark brown hingga black | Smooth dengan flavour roasted malt, sentuhan chocolate, coffee, dan caramel; light body dan mild bitterness | 4–5% ABV | Köstritzer Schwarzbier, Einbecker Schwarzbier |
+| Dark brown hingga black | Smooth dengan flavour roasted malt, hints chocolate, coffee, dan caramel; light body dan mild bitterness | 4–5% ABV | Köstritzer Schwarzbier, Einbecker Schwarzbier |
 
 ### 9. Baltic Porter
 Dark Lager dan strong yang berasal dari kawasan Baltik. Menampilkan rich malt profil dengan flavour chocolate, caramel, dan dark fruits, sering kali dengan sedikit smokiness dan warming finish.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
 | Dark brown hingga black | Rich malt sweetness dengan flavour chocolate, dark fruits, dan caramel; smooth, dengan low hop bitterness | 6.5–9.5% ABV | Baltika #6 Porter, Zywiec Porter |
 
 ### 10. Dortmunder Export
-Lager pale dan golden yang berasal dari Dortmund, Jerman. Menyeimbangkan malt sweetness dan bitterness hop, dengan alcohol content yang sedikit lebih tinggi daripada pale lager lainnya.
+Lager pale dan golden yang berasal dari Dortmund, Jerman. balancing malt sweetness dan bitterness hop, dengan alcohol content yang sedikit lebih tinggi daripada pale lager lainnya.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
 | Pale gold | Balanced antara Malty sweetness dan bitterness hop, dengan flavour yang sedikit stronger daripada Helles | 5–6% ABV | DAB Original, Great Lakes Dortmunder Gold |
 
@@ -114,114 +114,114 @@ Ales adalah beer top-fermented yang biasanya dibuat pada suhu lebih hangat, sehi
 ### 1. Pale Ale
 Ale medium-bodied yang dikenal dengan balanced malt and hop profile. Biasanya berwarna amber, dengan karakter malt yang toasty dilengkapi moderate hop bitterness.
 
-| Colour | Taste | Alcohol | Examples |
-| --- | --- | --- | --- |
+| Colour              | rasa                                                                                  | Alcohol      | Examples                              |
+| ------------------- | ------------------------------------------------------------------------------------- | ------------ | ------------------------------------- |
 | Golden hingga amber | Balanced malt sweetness dengan moderate hop bitterness; sering kali floral dan fruity | 4.5–6.5% ABV | Sierra Nevada Pale Ale, Bass Pale Ale |
 
 ### 2. India Pale Ale (IPA)
 Style hop-forward yang menonjol karena bold bitterness dan flavour intensnya. Dengan aroma citrus, pine, dan floral, IPA bisa berkisar dari light hingga deep amber.
 
-| Colour | Taste | Alcohol | Examples |
-| --- | --- | --- | --- |
+| Colour                      | rasa                                                                                | Alcohol      | Examples                              |
+| --------------------------- | ----------------------------------------------------------------------------------- | ------------ | ------------------------------------- |
 | Pale gold hingga deep amber | Bitterness hop bold dengan flavour citrus, pine, dan tropical fruit; malt sweetness | 5.5–7.5% ABV | Dogfish Head 60 Minute IPA, Stone IPA |
 
 ### 3. Brown Ale
-Ale malty dengan warna deep amber hingga cokelat, dikenal dengan flavour nutty, caramel, dan toffee, sering kali dengan sentuhan chocolate atau roasted malt.
+Ale malty dengan warna deep amber hingga cokelat, dikenal dengan flavour nutty, caramel, dan toffee, sering kali dengan hints chocolate atau roasted malt.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
 | Amber hingga dark brown | Malty dengan flavour caramel, chocolate, dan nuts; mild hop bitterness | 4–6% ABV | Newcastle Brown Ale, Samuel Smith's Nut Brown Ale |
 
 ### 4. Porter
 Dark Ale dan robust dengan rich flavours: chocolate, caramel, dan roasted malt. Biasanya less bitter dibandingkan stouts, dengan balanced profile yang mudah diminum dan dry finish.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
-| Dark brown hingga black | Flavour roasted malt dengan sentuhan coffee, chocolate, dan caramel; medium-bodied dengan low bitterness hingga moderate | 4.5–6.5% ABV | Founders Porter, Fuller's London Porter |
+| Dark brown hingga black | Flavour roasted malt dengan hints coffee, chocolate, dan caramel; medium-bodied dengan low bitterness hingga moderate | 4.5–6.5% ABV | Founders Porter, Fuller's London Porter |
 
 ### 5. Stout
-Ale bold dan hearty yang dikenal karena dark colour dan  rich roasted flavours. Umumnya menampilkan nuansa coffee, chocolate, dan dark malts; stout bisa berkisar dari dry hingga Sweet, dengan mouthfeel creamy.
+Ale bold dan hearty yang dikenal karena dark colour dan  rich roasted flavours. Umumnya menampilkan notes coffee, chocolate, dan dark malts; stout bisa berkisar dari dry hingga Sweet, dengan mouthfeel creamy.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
-| Jet black | Strong roasted malt flavours dengan nuansa coffee, chocolate, dan dark fruits; rich, full-bodied dengan moderate to low sweetness | 4–8% ABV | Guinness Draught, Left Hand Milk Stout |
+| Jet black | Strong roasted malt flavours dengan notes coffee, chocolate, dan dark fruits; rich, full-bodied dengan moderate to low sweetness | 4–8% ABV | Guinness Draught, Left Hand Milk Stout |
 
 ### 6. Belgian Dubbel
-Strong Ale dan malty dengan warna deep amber hingga cokelat. Menampilkan rich profile dan complex dengan sentuhan dark fruits seperti kismis dan ara, bersama caramel dan rempah (spices).
+Strong Ale dan malty dengan warna deep amber hingga cokelat. Menampilkan rich profile dan complex dengan hints dark fruits seperti kismis dan ara, bersama caramel dan rempah (spices).
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
-| Dark amber hingga brown | Sweet malt flavours dengan nuansa dark fruits, caramel, dan spice; smooth dengan low hop bitterness | 6–8% ABV | Chimay Red, Westmalle Dubbel |
+| Dark amber hingga brown | Sweet malt flavours dengan notes dark fruits, caramel, dan spice; smooth dengan low hop bitterness | 6–8% ABV | Chimay Red, Westmalle Dubbel |
 
 ### 7. Belgian Tripel
-Ale pale dan golden yang dikenal karena high alcohol content dan flavour fruity yang complex. Menggabungkan nuansa malt Sweet dengan karakter ragi yang spicy dan peppery serta sentuhan citrus atau pisang; light-bodied dan effervescent dengan dry finish.
+Ale pale dan golden yang dikenal karena high alcohol content dan flavour fruity yang complex. Menggabungkan notes malt Sweet dengan karakter ragi yang spicy dan peppery serta hints citrus atau pisang; light-bodied dan effervescent dengan dry finish.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
 | Pale gold hingga deep yellow | Fruity dan spicy dengan profil malt yang sedikit Sweet; dry finish dan moderate bitterness | 7.5–10% ABV | Chimay Tripel, Westmalle Tripel |
 
 ### 8. Hefeweizen
-Wheat beer tradisional Jerman yang dikenal dengan cloudy appearance dan light, refreshing taste. Fruity dan spicy, sering kali dengan nuansa pisang dan cengkeh (clove) yang berasal dari ragi; low bitterness dengan mouthfeel soft dan smooth.
+Wheat beer tradisional Jerman yang dikenal dengan cloudy appearance dan light. Fruity dan spicy, sering kali dengan notes pisang dan cengkeh (clove) yang berasal dari ragi; low bitterness dengan mouthfeel soft dan smooth.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
-| Pale straw hingga golden, sering kali cloudy | Fruity dan spicy dengan nuansa pisang, clove, dan wheat; refreshing dan lightly sweet | 4–5.5% ABV | Weihenstephaner Hefeweissbier, Paulaner Hefe-Weißbier |
+| Pale straw hingga golden, sering kali cloudy | Fruity dan spicy dengan notes pisang, clove, dan wheat; refreshing dan lightly sweet | 4–5.5% ABV | Weihenstephaner Hefeweissbier, Paulaner Hefe-Weißbier |
 
 ### 9. Saison
-Farmhouse ale yang berasal dari Belgia. Light-bodied, effervescent, dan sering kali menampilkan flavour fruity, spicy, dan earthy; biasanya dry dengan tart finish dari strain ragi liar.
+Farmhouse ale yang berasal dari Belgia. Light-bodied, effervescent, dan sering kali menampilkan flavour fruity, spicy, dan earthy; biasanya dry dengan tart finish dariwild yeast strains.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
 | Pale gold hingga orange | Dry, fruity, dan spicy dengan sedikit tartness; effervescent dan refreshing, dengan kualitas sedikit earthy | 5–8% ABV | Saison Dupont, Ommegang Hennepin |
 
 ### 10. Barleywine
-Strong Ale dan intens dengan high alcohol content serta flavour malty yang bold. Sering menampilkan nuansa kaya caramel, toffee, dan dark fruits, dengan full-bodied sweetness yang diimbangi bitterness hop signifikan. Bisa berupa American (lebih hoppy) atau English (lebih malt-forward).
+Strong Ale dan intens dengan high alcohol content serta flavour malty yang bold. Sering menampilkan notes kaya caramel, toffee, dan dark fruits, dengan full-bodied sweetness yang diimbangi bitterness hop signifikan. Bisa berupa American (lebih hoppy) atau English (lebih malt-forward).
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
 | Amber hingga dark brown | malt sweetness intens dengan rich flavours caramel, toffee, dan dark fruits; high alcohol content dan moderate hop bitterness | 8–12% ABV | Sierra Nevada Bigfoot Barleywine, Fuller's Vintage Ale |
 
 ## Sour Beer Styles
 
-Sour beers adalah kategori beragam yang dikenal dengan flavour tangy dan tart, hasil dari fermentasi wild yeast (ragi liar) dan bacteria fermentation. Mereka bisa berkisar dari mildly acidic hingga intensely tart, sering kali menampilkan nuansa fruity, spicy, dan funky.
+Sour beers adalah kategori beragam yang dikenal dengan flavour tangy dan tart, hasil dari fermentasi wild yeast (ragi liar) dan bacteria fermentation. Mereka bisa berkisar dari mildly acidic hingga intensely tart, sering kali menampilkan notes fruity, spicy, dan funky.
 
-> [!TIP] An Acquired Taste
+> [!TIP] An Acquired rasa
 > Sour beers bisa intensely tart, jadi mulailah dengan gentler styles seperti **Berliner Weisse** (low alcohol, mildly acidic) sebelum melangkah ke wild ales.
 
 ### 1. Berliner Weisse
-Style ringan dan tart dari Berlin, Jerman. Dikenal karena alcohol content rendah dan rasa asam yang crisp, dengan keasaman lemon yang refreshing. Secara tradisional disajikan dengan sirup berflavour (raspberry atau woodruff) untuk menyeimbangkan rasa asamnya.
+Light Style dan tart dari Berlin, Jerman. Dikenal karena low alcohol content, crisp dan rasa asam. Secara tradisional disajikan dengan sirup berflavour (raspberry atau woodruff) untuk balancing rasa asamnya/tartness.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
-| Pale straw, sering kali keruh | Ringan, tart, dan refreshing dengan flavour wheat ringan; sering disajikan dengan sirup berflavour untuk rasa Sweet | 3–4.5% ABV | Berliner Kindl Weisse, 1809 Berliner Weisse |
+| Pale straw, sering kali cloudy | Light, tart, dan refreshing dengan mild wheat flavour; sering disajikan dengan sirup berflavour untuk sweetness | 3–4.5% ABV | Berliner Kindl Weisse, 1809 Berliner Weisse |
 
 ### 2. Gose
-Style asam dan asin yang berasal dari Jerman. Menggabungkan tartness dari fermentasi lactic dengan sedikit rasa asin dan sentuhan spice coriander; light-bodied dan refreshing.
+Sour style dan salty yang berasal dari Jerman. Menggabungkan tartness dari  lactic fermentation dengan sedikit rasa salty dan hints spice coriander; light-bodied dan refreshing.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
-| Pale straw hingga light gold | Tart, sedikit asin dengan nuansa coriander dan citrus; effervescent dan refreshing | 4–5% ABV | Westbrook Gose, Anderson Valley Gose |
+| Pale straw hingga light gold | tart, sedikit salty dengan notes coriander dan citrus; effervescent dan refreshing | 4–5% ABV | Westbrook Gose, Anderson Valley Gose |
 
 ### 3. Lambic
-Style liar yang difermentasi secara spontan dari Belgia, dibuat menggunakan wild yeast (ragi liar) dan bakteri asli kawasan tersebut. Memiliki flavour asam dan funky, sering kali disertai nuansa buah dan oak. Bisa dinikmati langsung atau dicampur menjadi Gueuze atau style infused buah.
+Wild Style yang difermentasi secara spontan dari Belgia, dibuat menggunakan wild yeast (ragi liar) dan bakteri asli kawasan tersebut. Memiliki sour flavour dan funky, sering kali disertai notes buah dan oak. Bisa dinikmati langsung atau dicampur menjadi Gueuze atau  fruit-infused styles.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
-| Pale gold hingga amber | complex dan liar, sering kali asam akibat fermentasi spontan; bisa diperam dengan buah untuk flavour tambahan | 4–8% ABV | Cantillon Kriek, Boon Oude Geuze |
+| Pale gold hingga amber | complex dan wild, sering kali asam akibat fermentasi spontan; bisa di aged dengan buah untuk flavour tambahan | 4–8% ABV | Cantillon Kriek, Boon Oude Geuze |
 
 ### 4. Flanders Red Ale
-Style asam yang diperam dalam kayu oak dari Belgia dengan warna merah-cokelat tua dan tartness complex. Flavour fruity dari ceri, plum, dan kadang cuka balsamic, diimbangi keasaman vinous dari barrel aging.
+Sour style yang di aged dalam kayu oak dari Belgia dengan warna merah-cokelat tua dan complex tartness. Flavour fruity dari ceri, plum, dan kadang balsamic vinegar, diimbangi  vinous acidity dari barrel aging.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
-| Dark amber hingga reddish-brown | Tart dan fruity dengan nuansa mirip cuka, sering diperam dalam oak barrels; profil complex dengan malt sweetness dan sentuhan dark fruits | 4.5–6.5% ABV | Duchesse De Bourgogne, Rodenbach Grand Cru |
+| Dark amber hingga reddish-brown | tart dan fruity dengan notes mirip cuka, sering di aged dalam oak barrels; profil complex dengan malt sweetness dan hints dark fruits | 4.5–6.5% ABV | Duchesse De Bourgogne, Rodenbach Grand Cru |
 
 ### 5. American Wild Ale
-Style luas yang menggunakan strain ragi liar, sering kali menghasilkan flavour funky, sour, atau earthy. Dikenal karena ketidakpastian dan complexitasnya, mulai dari sedikit tart hingga sangat asam.
+ broad style yang menggunakan wild yeast strains, sering kali menghasilkan flavour funky, asam, atau earthy. Dikenal karena unpredictability dan complexitasnya, mulai dari mildly tart hingga sangat asam/intensely sour.
 
-| Colour | Taste | Alcohol | Examples |
+| Colour | rasa | Alcohol | Examples |
 | --- | --- | --- | --- |
-| Bervariasi luas | Funky dan tart dengan complex flavours dari strain ragi liar; bisa mencakup tambahan buah dan barrel ageing | 4–8% ABV | Russian River Supplication, The Bruery's Tart of Darkness |
+| Bervariasi luas | Funky dan tart dengan complex flavours dari wild yeast strains; bisa mencakup tambahan buah dan barrel ageing | 4–8% ABV | Russian River Supplication, The Bruery's tart of Darkness |
 
 ## Hybrid dan Specialty Beers
 
@@ -232,22 +232,23 @@ tab: Specialty Beers
 Dibuat dengan bahan, teknik, atau flavouring unik, seperti biji-bijian tidak biasa, buah, rempah, atau barrel aging dengan jenis kayu tertentu. Mereka sering menonjolkan bahan atau tema musiman dan bisa berupa rilis sekali waktu atau lineup edisi terbatas.
 
 tab: Hybrid Beers
-Menggabungkan elemen dari style beer yang berbeda, memadukan ales dan lagers atau mencampur rasa sour dan Sweet. Mereka dapat menggunakan berbagai teknik fermentasi, seperti memadukan metode pembuatan tradisional dengan strain ragi liar. Contohnya termasuk **Sour IPAs** (bitterness hoppy + tartness) dan lagers yang difermentasi pada suhu lebih tinggi.
+Menggabungkan elemen dari style beer yang berbeda, memadukan ales dan lagers atau mencampur rasa asam dan Sweet. Mereka dapat menggunakan berbagai teknik fermentasi, seperti memadukan metode pembuatan tradisional dengan wild yeast strains. Contohnya termasuk **Sour IPAs** (bitterness hoppy + tartness) dan lagers yang difermentasi pada suhu lebih tinggi.
 
 ```
 
 ### Specialty Beer Styles
 
 - **Imperial Stouts**   
-Beer gelap dan kaya dengan high alcohol content, sering kali menampilkan chocolate, coffee, dan dark fruits. *(Contoh: Founders KBS, Goose Island Bourbon County Stout)*
+dark beers dan rich dengan high alcohol content, sering kali menampilkan chocolate, coffee, dan dark fruits.   
+> *(Contoh: Founders KBS, Goose Island Bourbon County Stout)*
 - **Fruit Beers**   
-Dibuat dengan buah asli atau flavour buah, memperkuat aroma dan rasa dengan keSweetan atau tartness.    
+Dibuat dengan buah asli atau fruit flavour, memperkuat aroma dan rasa dengan sweetness atau tartness.    
 > *(Contoh: Lindemans Framboise, Dogfish Head Aprihop)*
 - **Barrel-Aged Beers**   
-Diperam dalam tong kayu (sering kali bourbon atau wine barrels), memberikan flavour unik dari kayu dan isi sebelumnya.   
+di aged dalam barrel kayu (sering kali bourbon atau wine barrels), memberikan flavour unik dari kayu dan isi sebelumnya.   
 > *(Contoh: Firestone Walker Parabola, The Bruery's Black Tuesday)*
 - **Spiced and Herb Beers**   
-Dibuat dengan rempah, herba, atau bahan botanikal yang menambah complexitas dan flavour profile unik.    
+Dibuat dengan rempah, herbal, atau bahan botanikal yang menambah complexitas dan flavour profile unik.    
 > *(Contoh: Allagash White, Dogfish Head's Raison D'Extra)*
 - **Saison/Farmhouse Ales**   
 Beer rustic yang sering kali fruity dan spicy, secara tradisional dibuat di lingkungan farmhouse, biasanya dengan dry finish.   
@@ -256,37 +257,37 @@ Beer rustic yang sering kali fruity dan spicy, secara tradisional dibuat di ling
 ### Hybrid Beer Styles
 
 - **Sour IPA**   
-Kombinasi IPA hoppy dan sour ale asam: bitterness hop di samping rasa sour yang refreshing.   
+Kombinasi IPA hoppy dan tart sour ale: bitterness hop di samping refreshing sourness.   
 > *(Contoh: Dogfish Head's SeaQuench Ale, The Bruery's Frucht series)*
 - **Gose**   
-Wheat beer asam tradisional Jerman, sedikit asin, sering dibuat dengan coriander dan garam, terkadang dengan buah.
+ Sour wheat beer tradisional Jerman, sedikit salty, sering dibuat dengan coriander dan garam, terkadang dengan buah.
 > *(Contoh: Westbrook Gose, Anderson Valley Gose)*
 - **Lambic**   
-Beer gaya Belgia yang difermentasi spontan, sering dicampur dengan buah. 
+Belgian-style beer yang difermentasi spontan, sering dicampur dengan buah. 
 > (Contoh: Cantillon Kriek, Boon Oude Geuze)*
 - **Berliner Weisse**   
-Wheat beer asam beralcohol content rendah dan keruh dari Jerman, sering disajikan dengan sirup berflavour.
+ Sour wheat beer low alcohol content dan cloudy dari Jerman, sering disajikan dengan sirup berflavour.
 > *(Contoh: Berliner Kindl Weisse, 1809 Berliner Weisse)*
 - **American Wild Ale**   
 Memasukkan strain wild yeast (ragi liar) (seperti *Brettanomyces*), sering kali tart atau funky, dengan berbagai adjuncts. 
-> *(Contoh: Russian River Consecration, The Bruery's Tart of Darkness)*
+> *(Contoh: Russian River Consecration, The Bruery's tart of Darkness)*
 
-## Bagaimana Beer Dibuat
+## How Beer is Made
 
 Proses pembuatan beer melibatkan pengubahan biji-bijian menjadi gula, yang kemudian difermentasi oleh ragi untuk menghasilkan alkohol. 
 
 ![How Beer is Made step by step process](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/How-Beer-is-Made-step-by-step-process.webp)
 
-## Bahan-bahan Beer
+## Bahan Beer
 
 Beer dibuat hanya dengan empat bahan utama, tetapi kombinasinya menghasilkan kemungkinan flavour yang tak terbatas.
 
 - **Water**   
 Menyusun sekitar 90% dari beer; kandungan mineralnya memengaruhi flavour dan karakteristik pembuatan.
 - **Malt**    
-Barley termalt adalah biji-bijian paling umum yang digunakan dalam brewing, menyediakan gula yang dibutuhkan untuk fermentasi.
+Malted barley adalah biji-bijian paling umum yang digunakan dalam brewing, menyediakan gula yang dibutuhkan untuk fermentasi.
 - **Hops**    
-Bunga yang memberikan bitterness pada beer, menyeimbangkan keSweetan malt; hops juga menambah aroma dan flavour.
+Bunga yang memberikan bitterness pada beer, balancing sweetness malt; hops juga menambah aroma dan flavour.
 - **Yeast**    
 Mikroorganisme yang memfermentasi gula dalam malt menjadi alkohol dan karbon dioksida.
 
@@ -298,7 +299,7 @@ Brewing beer adalah proses yang dirancang dengan hati-hati, mengubah bahan seder
 
 ![Infographic stages of beer making process](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/infographic-stages-of-beer-making-process.webp)
 
-### Langkah 1: Malting
+### Step 1: Malting
 
 ![Step 1 Malting](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Malting-2.webp)
 
@@ -308,18 +309,19 @@ Tahapan penting:
 - **Steeping**   
 Barley direndam dalam air selama 2–3 hari, meningkatkan kadar air hingga sekitar 45%.
 - **Germination**   
-Biji-bijian disebar di lantai malting selama 4–6 hari, membiarkan enzim mengubah pati menjadi gula.
+Biji-bijian disebar di malting floor selama 4–6 hari, membiarkan enzim mengubah pati menjadi gula.
 - **Kilning/Roasting**   
 Biji-bijian dikeringkan dalam kiln untuk menghentikan germination dan mengembangkan flavour; durasi pemanggangan memengaruhi flavour dan warna akhir malt.
 
-> [!TIP] Educational Insight: Malting
-> Jenis malt yang digunakan dapat memengaruhi warna dan flavour beer secara dramatis. Pale malts digunakan untuk beer yang lebih terang, sementara roasted malts memberikan tone kaya pada beer gelap.
+> [!TIP] Malting
+> Jenis malt yang digunakan dapat memengaruhi warna dan flavour beer secara dramatis.    
+> Pale malts digunakan untuk beer yang lebih terang, sementara roasted malts memberikan tone kaya pada dark beers.
 
-### Langkah 2: Milling
+### Step 2: Milling
 
 ![Step 2 Milling](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Milling.webp)
 
-Setelah malting selesai, biji malt digiling (milled) atau dihancurkan untuk membuka sekam biji. Ini memperbesar luas permukaan malt, memungkinkan ekstraksi gula yang lebih efisien selama fase mashing. Biji-bijian giling yang dihasilkan disebut "grist". Tingkat penggilingan sangat penting: penggilingan yang terlalu kasar bisa mengakibatkan ekstraksi gula buruk, sementara penggilingan yang terlalu halus bisa menghasilkan mash kental yang sulit diproses.
+Setelah malting selesai, biji malt digiling (milled) atau dihancurkan untuk membuka sekam biji/grain husk. Ini memperbesar luas permukaan malt, memungkinkan ekstraksi gula yang lebih efisien selama fase mashing. Biji-bijian giling yang dihasilkan disebut "grist". Tingkat penggilingan sangat penting: penggilingan yang terlalu kasar bisa mengakibatkan ekstraksi gula buruk, sementara penggilingan yang terlalu halus bisa menghasilkan mash kental yang sulit diproses.
 
 Tahapan penting:
 - **Setting the Mill**   
@@ -329,10 +331,10 @@ Biji-bijian melewati mill untuk memecah sekam, menyingkap pati.
 - **Grist Collection**    
 Grist yang dihasilkan dikumpulkan dalam hopper dan dipindahkan ke mash tun.
 
-> [!TIP] Educational Insight: Milling
+> [!TIP] Milling
 > Milling membuka malt, memperbesar luas permukaan agar enzim dapat bekerja. Ini penting untuk ekstraksi gula selama mashing, yang secara langsung memengaruhi body dan alcohol content beer.
 
-### Langkah 3: Mashing
+### Step 3: Mashing
 
 ![Step 3 Mashing](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Mashing.webp)
 
@@ -346,24 +348,27 @@ Enzim memecah pati menjadi gula sederhana, membentuk wort.
 - **Resting**   
 Mash ditahan pada suhu konstan untuk memungkinkan ekstraksi gula menyeluruh.
 
-> [!TIP] Educational Insight: Mashing
+> [!TIP] Mashing
 > Suhu selama mashing sangat penting. Suhu lebih rendah menghasilkan beer lebih kering (mis., pilsners), sementara suhu lebih tinggi menghasilkan beer lebih Sweet dan fuller-bodied (mis., stouts dan porters).
 
-### Langkah 4: Lautering
+### Step 4: Lautering
 
 ![Step 4 Lautering](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Lautering.webp)
 
 Lautering memisahkan wort (cairan yang diekstraksi selama mashing) dari partikel biji padat. Proses ini terjadi dalam lauter tun, tempat mash disaring melalui hamparan spent grains. Air panas, yang disebut "sparge water", sering disiramkan di atas hamparan biji untuk membilas sisa gula. Langkah ini penting untuk memaksimalkan ekstraksi gula, yang menentukan alcohol content beer. Setelah selesai, wort bening dan Sweet dipindahkan ke tahap berikutnya untuk direbus.
 
 Tahapan penting:
-- **First Wort Runoff** Wort pertama dikumpulkan setelah tersaring melalui hamparan biji.
-- **Sparging** Air panas disiramkan di atas hamparan biji untuk mengekstraksi sisa gula.
-- **Collection of Wort** Wort dikumpulkan dalam kettle untuk fase perebusan.
+- **First Wort Runoff**   
+Wort pertama dikumpulkan setelah tersaring melalui hamparan biji.
+- **Sparging**   
+Air panas disiramkan di atas hamparan biji untuk mengekstraksi sisa gula.
+- **Collection of Wort**   
+Wort dikumpulkan dalam kettle untuk fase perebusan.
 
-> [!TIP] Educational Insight: Lautering
+> [!TIP] Lautering
 > Lautering adalah tahap pemisahan wort dari biji padat. Air panas sering dituangkan ke atas biji untuk membilas sisa gula, memastikan ekstraksi gula maksimal dan meningkatkan potensi alcohol content beer.
 
-### Langkah 5: Boiling dan Hopping
+### Step 5: Boiling dan Hopping
 
 ![Step 5 Boiling and Hopping](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/How-Beer-is-Made-Step-5-Boiling-and-Hopping.webp)
 
@@ -377,10 +382,10 @@ Hops ditambahkan di berbagai titik untuk mengendalikan bitterness, flavour, dan 
 - **Boil End**  
 Perebusan dihentikan setelah tingkat bitterness dan flavour yang diinginkan tercapai.
 
-> [!TIP] Educational Insight: Boiling and Hopping
+> [!TIP] Boiling and Hopping
 > Varietas hop yang berbeda memberikan flavour unik. American hops cenderung citrusy atau piney, sementara European hops lebih earthy dan herbal.
 
-### Langkah 6: Fermentasi
+### Step 6: Fermentasi
 
 ![Step 6 Fermentation](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Fermentation.webp)
 
@@ -394,14 +399,14 @@ Ragi ditambahkan ke wort dingin, memulai fermentasi.
 - **Primary Fermentation**   
 Ragi mengubah gula menjadi alkohol dan CO2 selama beberapa hari.
 
-> [!TIP] Educational Insight: Fermentation
+> [!TIP] Fermentation
 > Jenis ragi yang digunakan berdampak signifikan pada flavour. Ale yeasts berfermentasi pada suhu lebih hangat (15–24°C / 59–75°F), menghasilkan flavour fruity, sementara lager yeasts berfermentasi pada suhu lebih dingin (7–13°C / 45–55°F) untuk rasa yang lebih clean dan crisp.
 
-### Langkah 7: Maturing
+### Step 7: Maturing
 
 ![Step 7 Maturing](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Maturing.webp)
 
-Setelah fermentasi, beer mengalami fase maturation atau conditioning, tempat ia diperam untuk mengembangkan flavour profile dan kejernihannya. Beberapa beer, seperti lagers, memerlukan conditioning lebih lama pada suhu dingin, sementara ales mungkin matang lebih cepat pada suhu lebih hangat. Tahap ini juga memungkinkan sisa ragi dan endapan mengendap, menghasilkan beer yang lebih jernih. Dry-hopping (menambahkan hops selama maturation) dapat meningkatkan aroma beer tanpa menambah bitterness.
+Setelah fermentasi, beer mengalami fase maturation atau conditioning, tempat ia di aged untuk mengembangkan flavour profile dan kejernihannya. Beberapa beer, seperti lagers, memerlukan conditioning lebih lama pada suhu dingin, sementara ales mungkin matang lebih cepat pada suhu lebih hangat. Tahap ini juga memungkinkan sisa ragi dan endapan mengendap, menghasilkan beer yang lebih jernih. Dry-hopping (menambahkan hops selama maturation) dapat meningkatkan aroma beer tanpa menambah bitterness.
 
 Tahapan penting:
 - **Cold Storage**   
@@ -411,10 +416,10 @@ Hops dapat ditambahkan untuk meningkatkan aroma.
 - **Clarification**    
 Endapan mengendap, menyisakan beer yang lebih jernih untuk dikemas.
 
-> [!TIP] Educational Insight: Maturing
+> [!TIP] Maturing
 > Beberapa beer, seperti IPA, di-"dry-hop" selama maturing untuk menambah hops segar demi meningkatkan aroma tanpa bitterness tambahan.
 
-### Langkah 8: Packaging
+### Step 8: Packaging
 
 ![Step 8 Packaging](https://foodandbeverageknowledge.com/wp-content/uploads/2024/10/Packaging.webp)
 
@@ -428,7 +433,7 @@ CO2 ditambahkan, atau carbonation alami terjadi di dalam kemasan.
 - **Sealing and Labeling**   
 Beer disegel dalam botol, kaleng, atau keg, siap didistribusikan.
 
-> [!TIP] Educational Insight: Packaging
+> [!TIP] Packaging
 > Kaleng semakin populer untuk craft beer karena kemampuannya yang unggul dalam memblokir cahaya, yang bisa menurunkan rasa beer.
 
 ## Teknik Brewing
@@ -453,17 +458,11 @@ Homebrewing adalah proses yang disederhanakan dengan bahan inti yang sama, sedan
 - **Precision**    
 Homebrewing mengandalkan kontrol manual di setiap tahap, sementara commercial brewing menggunakan kontrol otomatis yang presisi atas parameter brewing.
 
-## Gelas Beer
+## Beer Glass
 
-Tujuan menyajikan beer dalam gelas yang tepat adalah untuk memaksimalkan flavour, aroma, dan daya tarik visualnya. Berbagai jenis gelas beer dirancang untuk menonjolkan karakteristik tertentu dari berbagai style beer, mulai dari carbonation pilsner crisp hingga nuansa malty kaya dari stout.
+Tujuan serving beer dalam gelas yang tepat adalah untuk memaksimalkan flavour, aroma, dan daya tarik visualnya. Berbagai jenis gelas beer dirancang untuk menonjolkan karakteristik tertentu dari berbagai style beer, mulai dari carbonation pilsner crisp hingga notes malty kaya dari stout.
 
-Gelas yang tepat dapat meningkatkan aroma beer, mempertahankan head berbusa, dan menjaga suhu ideal, memastikan pengalaman minum yang lebih menyenangkan dan imersif.
-
-Dengan mencocokkan gelas dengan beer, para penikmat dapat sepenuhnya menghargai keahlian dan complexitas setiap brew. Di bawah ini adalah 15 jenis gelas beer, lengkap dengan pasangan style beer yang ideal, ukuran, dan tujuan masing-masing.
-
-![Types of beer glasses](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/type-of-beer-glasses.jpg)
-
-![Different types of beer glasses: size, styles, and pairing](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Ideal-Beer-Styles-The-Pilsner-glass-is-perfect-for-light-golden-beers-1.webp)
+Gelas yang tepat dapat meningkatkan aroma beer, mempertahankan head berbusa, dan menjaga suhu ideal, memastikan experience minum yang lebih menyenangkan dan imersif.
 
 ### 1. Pilsner Glass
 
@@ -474,11 +473,11 @@ Pilsner glass berakar dari Republik Ceko, tempat Pilsners berasal. Beer crisp da
 Gelas ini dirancang justru untuk itu. Tubuhnya yang tinggi dan ramping menawarkan pemandangan sempurna atas kejernihan beer, sementara alasnya yang sempit menjaga gelembung beer, menghadirkan tegukan segar dan berbuih setiap kali.
 
 - **Ideal Beer Styles**    
-Beer ringan dan golden: Pilsners, pale ales, dan light lagers.
+Light Beer dan golden: Pilsners, pale ales, dan light lagers.
 - **Size**   
 350–500 ml (12–17 oz)
 - **Key Features**
-  - Tubuh tinggi dan ramping untuk meningkatkan carbonation.
+  - Tall dan ramping untuk meningkatkan carbonation.
   - Mulut lebar agar head berbusa dapat terbentuk.
   - Gelas bening untuk menampilkan warna cerah dan kejernihan beer.
 
@@ -488,16 +487,16 @@ Beer ringan dan golden: Pilsners, pale ales, dan light lagers.
 
 Di Jerman, wheat beers seperti Hefeweizens dan Dunkelweizens telah lama populer. Untuk menghormati keistimewaan beer-beer ini, Weizen glass diciptakan.
 
-Bentuk gelas ini yang melengkung membantu menangkap busa kaya yang menjadi ciri khas wheat beers, sekaligus meningkatkan aroma fruity dan yeasty yang menjadi karakter style-style ini.
+Bentuk gelas ini yang melengkung membantu menangkap rich frothy foam yang menjadi ciri khas wheat beers, sekaligus meningkatkan aroma fruity dan yeasty yang menjadi karakter style-style ini.
 
 - **Ideal Beer Styles**     
 Wheat beers: Hefeweizens dan Dunkelweizens.
 - **Size**   
 500–700 ml (17–23 oz)
 - **Key Features**
-  - Bentuk tinggi dan melengkung untuk menopang head busa besar.
+  - Tall dan melengkung untuk menopang large foam head.
   - Mangkuk lebar untuk menangkap dan meningkatkan aroma fruity dan yeasty.
-  - Kapasitas lebih besar untuk mengakomodasi head busa dan porsi besar wheat beer.
+  - Kapasitas lebih besar untuk mengakomodasi foam head dan porsi besar wheat beer.
 
 ### 3. Nonic Pint Glass
 
@@ -514,7 +513,7 @@ Ales, stouts, dan lagers.
 - **Key Features**
   - Tonjolan di dekat bagian atas untuk mencegah chipping.
   - Mudah ditumpuk dan dipegang, menjadikannya sempurna untuk pub.
-  - Menjaga head busa yang baik sekaligus sangat tahan lama.
+  - Menjaga foam head yang baik sekaligus sangat tahan lama.
 
 ### 4. Tulip Glass
 
@@ -522,7 +521,7 @@ Ales, stouts, dan lagers.
 
 Belgia adalah rumah bagi sebagian ale paling berflavour di dunia, dan tulip glass dirancang khusus untuk meningkatkan brew-bold ini.
 
-Mangkuk gelas berbentuk tulip membantu menangkap dan memekatkan aroma, sementara tepi yang melebar mempertahankan head yang kaya dan berbuih.
+Mangkuk gelas berbentuk tulip membantu menangkap dan memekatkan aroma, sementara tepi yang melebar mempertahankan rich foamy head.
 
 - **Ideal Beer Styles**    
 Belgian ales, IPA, dan sours.
@@ -573,7 +572,7 @@ Lagers, bocks, dan ales.
 
 Seiring popularitas beer hop-forward seperti IPA yang terus tumbuh, begitu pula kebutuhan akan gelas yang mampu meningkatkan aroma hop.
 
-IPA glass memiliki lekukan (ridges) di bagian dasar yang meningkatkan carbonation, sementara bagian atas yang sempit membantu memekatkan aroma hoppy beer, menghadirkan pengalaman sensorik yang lebih intens.
+IPA glass memiliki lekukan (ridges) di bagian dasar yang meningkatkan carbonation, sementara bagian atas yang sempit membantu memekatkan aroma hoppy beer, menghadirkan experience sensorik yang lebih intens.
 
 - **Ideal Beer Styles**    
 IPA, double IPA, dan pale ales.
@@ -588,7 +587,7 @@ IPA, double IPA, dan pale ales.
 
 ![Snifter](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Snifter-1024x683.webp)
 
-Awalnya diciptakan untuk brandy, snifter glass menemukan tempatnya di dunia beer, terutama untuk style kaya dan aromatik seperti barleywines dan imperial stouts. Mangkuk dalamnya menjebak uap, memungkinkan penikmat merasakan sepenuhnya aroma complex beer.
+Awalnya diciptakan untuk brandy, snifter glass menemukan tempatnya di dunia beer, terutama untuk rich aromatic style seperti barleywines dan imperial stouts. Mangkuk dalamnya menjebak uap, memungkinkan penikmat merasakan sepenuhnya aroma complex beer.
 
 - **Ideal Beer Styles**    
 Barleywines, imperial stouts, dan beer ber-ABV tinggi serta aromatik lainnya.
@@ -597,22 +596,22 @@ Barleywines, imperial stouts, dan beer ber-ABV tinggi serta aromatik lainnya.
 - **Key Features**
   - Mangkuk dalam untuk menangkap dan memekatkan aroma.
   - Tangkai pendek agar mudah swirling.
-  - Terbaik untuk beer kuat dan aromatik.
+  - Terbaik untuk strong beer dan aromatik.
 
 ### 9. Stange
 
 ![Stange](https://foodandbeverageknowledge.com/wp-content/uploads/2024/09/Stange-1024x683.webp)
 
-Stange glass adalah gelas silindris ramping yang secara tradisional digunakan di Jerman untuk beer halus seperti Kölsch, Gose, dan Altbier. Profilnya yang sempit membantu menjaga carbonation dan memekatkan flavour halus dari beer ringan dan refreshing ini.
+Stange glass adalah gelas silindris ramping yang secara tradisional digunakan di Jerman untuk delicate beers seperti Kölsch, Gose, dan Altbier. Profilnya yang sempit membantu menjaga carbonation dan memekatkan flavour halus dari Light Beer dan refreshing ini.
 
 - **Ideal Beer Styles**    
-Beer ringan dan effervescent: Kölsch, Gose, dan Altbier.
+Light Beer dan effervescent: Kölsch, Gose, dan Altbier.
 - **Size**    
 200–300 ml (7–10 oz)
 - **Key Features**
   - Bentuk silindris ramping.
   - Menjaga carbonation dan memekatkan flavour.
-  - Sempurna untuk beer Jerman yang ringan dan halus.
+  - Sempurna untuk beer Jerman yang light dan delicate.
 
 ### 10. Teku Glass
 
@@ -620,7 +619,7 @@ Beer ringan dan effervescent: Kölsch, Gose, dan Altbier.
 
 Dirancang di Italia untuk para penggemar beer, Teku glass adalah gelas sudut (angular) yang serbaguna, meningkatkan aroma dan flavour hampir semua style beer.
 
-Bentuk khasnya memungkinkan swirling, yang melepaskan aroma complex, sementara bagian atas yang sempit memekatkan aroma tersebut untuk pengalaman yang lebih intens.
+Bentuk khasnya memungkinkan swirling, yang melepaskan aroma complex, sementara bagian atas yang sempit memekatkan aroma tersebut untuk experience yang lebih intens.
 
 - **Ideal Beer Styles**    
 Beragam, dari IPA hingga stouts hingga sours.
@@ -654,7 +653,7 @@ Style Lighter dan kurang aromatik: pale ales, lagers, dan pilsners.
 
 Thistle glass mengambil nama dan bentuknya dari bunga nasional Skotlandia, thistle, dan secara tradisional digunakan untuk Scotch ales.
 
-Ale-ale ini kaya, malty, dan sering kali tinggi alkohol, dan desain Thistle glass dimaksudkan untuk memekatkan aroma malty beer serta meningkatkan pengalaman minum.
+Ale ini rich, malty, dan sering kali tinggi alkohol, dan desain Thistle glass dimaksudkan untuk memekatkan aroma malty beer serta meningkatkan experience minum.
 
 - **Ideal Beer Styles**    
 Scotch ales, wee heavies, dan beer malt-forward lainnya.
@@ -662,7 +661,7 @@ Scotch ales, wee heavies, dan beer malt-forward lainnya.
 350–500 ml (12–17 oz)
 - **Key Features**
   - Dasar bulat (bulbous) dengan bagian atas sempit untuk memekatkan aroma malty.
-  - Tepi melebar untuk menjaga head busa.
+  - Tepi melebar untuk menjaga foam head.
   - Dirancang khusus untuk Scotch ales dan beer bermalt heavy lainnya.
 
 ### 13. Stout Glass
@@ -678,7 +677,7 @@ Stouts dan porters, terutama yang memiliki rich flavours dan robust.
 - **Key Features**
   - Bukaan lebar untuk menopang head creamy.
   - Bentuk mangkuk meningkatkan  rich roasted flavours.
-  - Ideal untuk stouts, porters, dan beer gelap dan robust lainnya.
+  - Ideal untuk stouts, porters, dan dark beers dan robust lainnya.
 
 ### 14. Beer Boot (Das Boot)
 
@@ -713,7 +712,7 @@ Style beer apa pun; gelas ini dirancang untuk mencicipi, bukan berfokus pada sat
 ### FAQ: 15 Jenis Gelas Beer
 
 - **Bagaimana ukuran gelas memengaruhi rasa beer?**    
-Ukuran memengaruhi ruang headspace untuk aroma, yang turut memengaruhi pengalaman minum.
+Ukuran memengaruhi ruang headspace untuk aroma, yang turut memengaruhi experience minum.
 - **Gelas beer mana yang terbaik untuk IPA?**    
 Tulip dan IPA glasses ideal untuk menangkap aroma hop.
 - **Mengapa ada begitu banyak jenis gelas beer?**    

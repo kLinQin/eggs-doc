@@ -10,5 +10,17 @@
     "icon": "pizza",
     "inner": "<path d='M3 20L12 3l9 17z'/><circle cx='12' cy='14' r='1'/><circle cx='9' cy='17' r='1'/><circle cx='15' cy='17' r='1'/>",
     "color": null
+  },
+  "fb": {
+    "kind": "folder",
+    "icon": "wine",
+    "inner": "<path d=\"M8 3h8l-1 7a3 3 0 0 1-6 0z\"/><path d=\"M12 10v9M8 21h8\"/>",
+    "color": "#d97757"
+  },
+  "fb/beverage/wine-backup.md": {
+    "kind": "file",
+    "icon": "wine",
+    "inner": "<path d=\"M8 3h8l-1 7a3 3 0 0 1-6 0z\"/><path d=\"M12 10v9M8 21h8\"/>",
+    "color": null
   }
 }

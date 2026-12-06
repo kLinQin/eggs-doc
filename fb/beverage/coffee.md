@@ -1,144 +1,152 @@
 # Coffee
 
-> [!info] About this guide
-> This guide covers the history of coffee, the main coffee bean varieties, and ten classic coffee drinks. All ingredient measurements use grams (g) for coffee and milliliters (ml) for liquids. The steps follow a numbered visual format.
+## Sejarah Singkat
 
-## A Brief History of Coffee
-
-- Coffee originated in the highlands of Ethiopia (the Kaffa region). The popular story of the goat herder Kaldi, who noticed his goats becoming lively after eating red coffee cherries, dates to around the 9th century, but it is a legend with no contemporary written record.
-- The first credible evidence of people drinking coffee comes from 15th-century Yemen, where Sufi monks brewed the beans to stay awake during night prayers. The Yemeni port of Mocha became one of the earliest coffee-trade hubs.
-- In the mid-16th century, coffeehouses appeared in Constantinople (Istanbul) and quickly became centers of conversation and culture.
-- Coffee reached Europe in the 17th century through Venice, and London's first coffeehouses opened in the 1650s. Some clergy reportedly called coffee "the Devil's brew" until Pope Clement VIII allegedly tasted and approved it (this story is also a legend).
-- The Dutch East India Company (VOC) brought coffee seedlings to Java, Indonesia, in the late 17th century (around 1696–1699). This made Indonesia one of the first places outside Arabia to grow coffee commercially, which is why "Java" became an old nickname for coffee.
-- In 1723, French naval officer Gabriel de Clieu carried a coffee seedling to Martinique in the Caribbean, and most Latin American coffee plants descend from it.
-- During the 19th century, Brazil became the world's largest coffee producer, and coffee fueled plantation economies (in many regions using enslaved labor).
-- The 20th century brought instant coffee (Nescafé launched in 1938), modern espresso machines, and later the specialty-coffee movement (the "third wave") from the late 1990s onward.
+- Coffee berasal dari dataran tinggi Ethiopia (kawasan Kaffa).    
+Kisah populer penggembala kambing Kaldi, yang memperhatikan kambing-kambingnya menjadi hidup setelah memakan coffee cherries merah, berasal sekitar abad ke-9, tetapi itu adalah legenda tanpa catatan tertulis kontemporer.
+- Bukti kredibel pertama tentang orang-orang meminum coffee berasal dari Yaman abad ke-15, tempat para biksu Sufi menyeduh biji-bijinya agar tetap terjaga selama doa malam.    
+Pelabuhan Mocha di Yaman menjadi salah satu pusat perdagangan coffee paling awal.
+- Pada pertengahan abad ke-16, coffeehouses muncul di Konstantinopel (Istanbul) dan dengan cepat menjadi pusat percakapan dan budaya.
+- Coffee mencapai Eropa pada abad ke-17 melalui Venesia, dan coffeehouses pertama di London dibuka pada tahun 1650-an.    
+Beberapa pendeta dilaporkan menyebut coffee "the Devil's brew" sampai Paus Clement VIII dikabarkan mencicipinya dan menyetujuinya (kisah ini juga legenda).
+- Dutch East India Company (VOC) membawa bibit coffee ke Jawa, Indonesia, pada akhir abad ke-17 (sekitar 1696–1699).    
+Ini menjadikan Indonesia salah satu tempat pertama di luar Arabia yang menanam coffee secara komersial, itulah sebabnya "Java" menjadi julukan lama untuk coffee.
+- Pada 1723, perwira angkatan laut Prancis Gabriel de Clieu membawa bibit coffee ke Martinique di Karibia, dan sebagian besar tanaman coffee Amerika Latin berasal darinya.
+- Selama abad ke-19, Brasil menjadi produsen coffee terbesar di dunia, dan coffee menggerakkan ekonomi perkebunan (di banyak kawasan menggunakan tenaga kerja budak).
+- Abad ke-20 menghadirkan instant coffee (Nescafé diluncurkan pada 1938), mesin espresso modern, dan kemudian gerakan specialty-coffee ("third wave") sejak akhir 1990-an.
 
 > [!note]- Are the early stories reliable?
 > 
-> The Kaldi legend and the Pope Clement VIII story are widely repeated, but historians have no contemporary records for either. They are best treated as folklore rather than documented history. What is well documented is the 15th-century Yemeni use of coffee and its later spread through trade routes.
+> Legenda Kaldi dan kisah Paus Clement VIII banyak diulang, tetapi para sejarawan tidak memiliki catatan kontemporer untuk keduanya.    
+> Keduanya paling baik diperlakukan sebagai folklore daripada sejarah terdokumentasi. Yang terdokumentasi dengan baik adalah penggunaan coffee oleh orang Yaman pada abad ke-15 dan penyebarannya kemudian melalui jalur perdagangan.
 
-## Types of Coffee Beans
+## Jenis Biji
 
 ### 1. Arabica (Coffea arabica)
 
-- Arabica accounts for about 60–70% of world coffee production. It originated in the Ethiopian highlands.
-- It grows best at 600–2,000 m above sea level with a mild climate.
-- Flavor: sweet, fruity, floral, with wine-like acidity and a smooth finish.
-- Caffeine content is relatively low (about 1.2–1.5%).
-- Famous Indonesian Arabicas: Gayo (Aceh), Mandheling (North Sumatra), Toraja (South Sulawesi), and Kintamani (Bali).
+- Arabica mencakup sekitar 60–70% dari produksi coffee dunia. berasal dari dataran tinggi Ethiopia.
+- tumbuh paling baik pada ketinggian 600–2,000 m di atas permukaan laut dengan  mild climate.
+- Flavor: sweet, fruity, floral, dengan acidity seperti wine dan smooth finish.
+- Caffeine content relatif rendah (sekitar 1.2–1.5%).
+- Arabica Indonesia yang terkenal: 
+   - Gayo (Aceh)   
+   - Mandheling (Sumatera Utara)   
+   - Toraja (Sulawesi Selatan)   
+   - Kintamani (Bali).
 
 > [!tip] Why Arabica costs more
-> Arabica is more delicate and harder to grow than Robusta, which is why it is usually more expensive. Its smoother, sweeter profile makes it the default choice for specialty coffee.
+> Arabica lebih delicate dan lebih sulit ditanam daripada Robusta, itulah sebabnya biasanya lebih mahal. Profilnya yang smoother dan sweeter menjadikannya pilihan default untuk specialty coffee.
 
 ### 2. Robusta (Coffea canephora)
 
-- Robusta makes up roughly 30–40% of world production. It is native to sub-Saharan Africa and is now grown widely in Vietnam, Indonesia, India, Uganda, and Brazil.
-- It thrives at low altitudes (0–800 m) and is more disease-resistant and easier to grow than Arabica.
-- Caffeine content is higher (about 2.2–2.7%), giving it a bitterer, earthier, nuttier taste with a full body.
-- It is commonly used in espresso blends, traditional Italian espresso, and instant coffee because it produces a thick crema and adds strength.
-- In Indonesia, the main Robusta-producing regions include Lampung (South Sumatra), Java, and Bali.
+- Robusta mencakup sekitar 30–40% dari produksi dunia.    
+berasal dari Afrika sub-Sahara dan kini ditanam secara luas di Vietnam, Indonesia, India, Uganda, dan Brasil.
+- tumbuh subur di dataran rendah (0–800 m) dan lebih tahan penyakit serta lebih mudah ditanam daripada Arabica.
+- Caffeine content lebih tinggi (sekitar 2.2–2.7%), memberikannya rasa bitterer, earthier, nuttier dengan full body.
+- umum digunakan dalam espresso blends, espresso Italia tradisional, dan instant coffee karena menghasilkan crema tebal.
+- Di Indonesia, kawasan penghasil Robusta utama meliputi Lampung (Sumatera Selatan), Jawa, dan Bali.
 
 > [!note]- Robusta in espresso
 > 
-> Many traditional Italian espresso blends include 10–30% Robusta. The higher caffeine and thicker body help produce a dense crema and a stronger, more bitter kick that balances milk drinks well.
+> Banyak espresso blends Italia tradisional mengandung 10–30% Robusta.    
+> Caffeine yang lebih tinggi dan body yang lebih tebal membantu menghasilkan crema padat serta kick yang lebih kuat dan lebih bitter, yang menyeimbangkan  milk drinks dengan baik.
 
 ### 3. Liberica (Coffea liberica)
 
-- Liberica is native to West and Central Africa, but it is most famously cultivated in Southeast Asia, especially the Philippines, Malaysia, and Indonesia.
-- It has large, irregularly shaped beans and grows on tall trees (up to about 9–20 m).
-- Its flavor is distinctly smoky and woody, with fruity or slightly floral notes and a pungent aroma.
-- It is rare globally (under about 2% of production) and is valued mainly by coffee enthusiasts.
+- Liberica berasal dari Afrika Barat dan Tengah, tetapi paling terkenal dibudidayakan di Asia Tenggara, terutama Filipina, Malaysia, dan Indonesia.
+- memiliki biji besar berbentuk tidak beraturan dan tumbuh di pohon tinggi (hingga sekitar 9–20 m).
+- Flavor-nya khas smoky dan woody, dengan notes fruity atau sedikit floral serta aroma pungent.
+- langka secara global (di bawah sekitar 2% produksi) dan terutama dihargai oleh para penggemar coffee.
 
 > [!warning] A polarizing bean
-> Liberica's smoky, woody character is loved by some drinkers and disliked by others. If you are new to it, try it in a blend first before committing to a pure Liberica brew.
+> Karakter Liberica yang smoky dan woody disukai sebagian penikmat dan tidak disukai yang lain. Jika kamu baru mengenalnya, cobalah dalam bentuk blend dulu sebelum berkomitmen pada pure Liberica brew.
 
 ### 4. Excelsa (Coffea excelsa)
 
-- Excelsa is now botanically treated as a variety of Liberica. It is grown mainly in Southeast Asia.
-- It offers a tangy, tart, fruity character with woody undertones, so it is usually blended in small amounts to add complexity.
+- Excelsa kini secara botani diperlakukan sebagai varietas Liberica. ditanam terutama di Asia Tenggara.
+- menawarkan karakter tangy, tart, fruity dengan undertones woody, sehingga biasanya dicampur dalam jumlah kecil untuk menambah complexity.
 
 > [!info] Excelsa vs. Liberica
-> Because Excelsa is now classified as a variety of Liberica, the two are closely related. Excelsa is often described as brighter and more tart, while Liberica leans smokier and heavier.
+> Karena Excelsa kini diklasifikasikan sebagai varietas Liberica, keduanya sangat berkaitan. Excelsa sering digambarkan lebih bright dan lebih tart, sementara Liberica condong smokier dan lebih heavy.
 
-### Bonus: Kopi Luwak (Civet Coffee)
+### Kopi Luwak (Civet Coffee)
 
-- Kopi Luwak is a famous Indonesian specialty: coffee cherries are eaten and partially fermented by the Asian palm civet, then collected from the animal's droppings, cleaned, and roasted.
-- Traditional wild-collected Kopi Luwak is rare and expensive. On commercial farms, the practice raises animal-welfare concerns, so many consumers prefer certified ethical alternatives.
+- Kopi Luwak adalah specialty Indonesia yang terkenal: coffee cherries dimakan dan sebagian difermentasi oleh Asian palm civet, lalu dikumpulkan dari kotoran hewan tersebut, dibersihkan, dan dipanggang.
+- Kopi Luwak tradisional yang dikumpulkan dari alam langka dan mahal. Di peternakan komersial, praktik ini menimbulkan kekhawatiran animal-welfare, sehingga banyak konsumen lebih memilih alternatif etis bersertifikat.
 
 > [!danger] Animal-welfare concern
-> Commercial Kopi Luwak farms often keep civets in cages and force-feed them coffee cherries. Many organizations and consumers avoid it for this reason. If you want to try it, look for certified wild-collected sources or skip it entirely.
+> Peternakan Kopi Luwak komersial sering memelihara civets di kandang dan memberi mereka makan paksa coffee cherries. Banyak organisasi dan konsumen menghindarinya karena alasan ini. Jika ingin mencobanya, carilah sumber bersertifikat yang dikumpulkan dari alam atau lewati sama sekali.
 
 ## Coffee Drinks
 
 ### 1. Espresso
 
-Espresso is a concentrated coffee made by forcing hot water under high pressure through finely ground coffee. It is usually served in a small cup and forms the base for many milk-based coffee drinks.
+Espresso adalah concentrated coffee yang dibuat dengan memaksa hot water bertekanan tinggi melalui finely ground coffee. biasanya disajikan dalam cangkir kecil dan menjadi dasar bagi banyak minuman coffee milk-based.
 
-**Ingredients**
+**Bahan**
 
 - 18–20 g finely ground coffee
-- 30 ml hot water (a standard single shot yields about 25–35 ml)
+- 30 ml hot water (single shot standar menghasilkan sekitar 25–35 ml)
 
 <ol class="steps">
   <li>
-    <strong>Grind & dose</strong><br>
-    Grind coffee finely and dose it into a portafilter.
+    <strong>Giling & takar</strong><br>
+    Giling coffee secara halus dan takar ke dalam portafilter.
   </li>
   <li>
-    <strong>Tamp evenly</strong><br>
-    Tamp the coffee evenly to create a flat, level bed.
+    <strong>Tamp merata</strong><br>
+    Tamp coffee secara merata untuk menciptakan bed yang datar dan rata.
   </li>
   <li>
-    <strong>Extract</strong><br>
-    Extract the espresso using an espresso machine, targeting about 25–30 seconds for a single shot.
+    <strong>Ekstraksi</strong><br>
+    Ekstraksi espresso menggunakan mesin espresso, dengan target sekitar 25–30 detik untuk single shot.
   </li>
   <li>
-    <strong>Serve immediately</strong><br>
-    Serve immediately as a single or double shot, ideally with crema on top.
+    <strong>Sajikan segera</strong><br>
+    Sajikan segera sebagai single atau double shot, idealnya dengan crema di atas.
   </li>
 </ol>
 
 > [!tip] Watch the crema
-> A good espresso has a golden-brown crema. Pale or missing crema usually means the grind is too coarse, the coffee is stale, or the dose is too low.
+> Espresso yang baik memiliki crema cokelat keemasan. Crema pucat atau tidak ada biasanya berarti grind terlalu kasar, coffee basi, atau takaran/dose terlalu rendah.
 
 ### 2. Black Coffee
 
-Black coffee is brewed coffee served without milk, cream, or other additives. It may be made using drip, pour-over, French press, moka pot, or other brewing methods.
+Black coffee adalah coffee yang disajikan tanpa milk, cream, atau tambahan lain. dapat dibuat menggunakan drip, pour-over, French press, moka pot, atau metode brewing lainnya.
 
-**Ingredients**
+**Bahan**
 
 - 15 g ground coffee
 - 250 ml hot water (90–96°C)
 
 <ol class="steps">
   <li>
-    <strong>Add coffee</strong><br>
-    Add ground coffee to a filter, French press, or brewing device.
+    <strong>Tambahkan coffee</strong><br>
+    Tambahkan ground coffee ke filter, French press, atau perangkat brewing.
   </li>
   <li>
-    <strong>Pour water</strong><br>
-    Pour hot water over the coffee, covering all the grounds evenly.
+    <strong>Tuang air</strong><br>
+    Tuang hot water ke atas coffee, menutupi semua bubuk secara merata.
   </li>
   <li>
     <strong>Brew</strong><br>
-    Allow the coffee to brew. Standard drip or pour-over takes about 2–4 minutes; French press takes 4 minutes.
+    Biarkan coffee terseduh. Drip standar atau pour-over memakan waktu sekitar 2–4 menit; French press memakan waktu 4 menit.
   </li>
   <li>
-    <strong>Serve black</strong><br>
-    Serve without milk or sugar, unless desired.
+    <strong>Sajikan</strong><br>
+    Sajikan tanpa hot water atau gula, kecuali diinginkan.
   </li>
 </ol>
 
 > [!note]- Water temperature matters
 > 
-> If the water is too hot (above 96°C), the coffee can taste burnt. If it is too cool, extraction becomes weak and sour. The 90–96°C range is the sweet spot for most brewing methods.
+> Jika air terlalu panas (di atas 96°C), coffee bisa terasa burnt. Jika terlalu dingin, ekstraksi menjadi lemah dan sour. Rentang 90–96°C adalah sweet spot untuk sebagian besar metode brewing.
 
 ### 3. Americano
 
-An Americano is espresso diluted with hot water. It has a coffee-forward flavor but is less intense than a straight espresso shot.
+Americano adalah espresso yang diencerkan dengan hot water. memiliki flavor coffee-forward tetapi kurang intens daripada espresso shot langsung.
 
-**Ingredients**
+**Bahan**
 
 - 30–60 ml espresso (1–2 shots)
 - 120–180 ml hot water
@@ -146,26 +154,26 @@ An Americano is espresso diluted with hot water. It has a coffee-forward flavor 
 <ol class="steps">
   <li>
     <strong>Brew espresso</strong><br>
-    Brew 1 or 2 shots of espresso.
+    Seduh 1 atau 2 shots espresso.
   </li>
   <li>
-    <strong>Add water</strong><br>
-    Add hot water to the espresso (some prefer water first, then espresso on top).
+    <strong>Tambahkan air</strong><br>
+    Tambahkan hot water ke espresso (beberapa lebih suka air dulu, lalu espresso di atas).
   </li>
   <li>
-    <strong>Serve</strong><br>
-    Serve black or add milk if desired.
+    <strong>Sajikan</strong><br>
+    Sajikan hitam atau tambahkan hot water jika diinginkan.
   </li>
 </ol>
 
 > [!tip] Espresso first or water first?
-> Adding espresso to hot water preserves more crema. Adding water to espresso blends it more thoroughly. Both are acceptable; pick the one you prefer.
+> Menambahkan espresso ke hot water mempertahankan lebih banyak crema. Menambahkan air ke espresso mencampurnya lebih menyeluruh. Keduanya dapat diterima; pilih yang kamu sukai.
 
 ### 4. Cappuccino
 
-A cappuccino is traditionally made with equal parts espresso, steamed milk, and milk foam. It has a balanced flavor and a light, airy foam layer.
+Cappuccino secara tradisional dibuat dengan bagian sama rata espresso, steamed milk, dan milk foam. memiliki flavor balanced dan lapisan foam yang ringan dan airy.
 
-**Ingredients**
+**Bahan**
 
 - 30 ml espresso (1 shot)
 - 60 ml steamed milk
@@ -174,214 +182,214 @@ A cappuccino is traditionally made with equal parts espresso, steamed milk, and 
 <ol class="steps">
   <li>
     <strong>Brew espresso</strong><br>
-    Brew a shot of espresso.
+    Seduh satu shot espresso.
   </li>
   <li>
     <strong>Steam milk</strong><br>
-    Steam milk to create hot milk and foam, aiming for a silky microfoam.
+    Steam milk untuk menghasilkan milk panas dan foam, dengan target microfoam silky.
   </li>
   <li>
-    <strong>Layer the parts</strong><br>
-    Pour equal parts espresso, steamed milk, and milk foam.
+    <strong>Susun bagian-bagian</strong><br>
+    Tuang bagian sama rata: espresso, steamed milk, dan milk foam.
   </li>
   <li>
-    <strong>Finish</strong><br>
-    Optionally dust with cocoa powder or cinnamon.
+    <strong>Sentuhan akhir</strong><br>
+    Opsional taburi dengan bubuk kakao atau kayu manis.
   </li>
 </ol>
 
 > [!tip] Foam control
-> For a classic cappuccino, the foam should be thick enough to hold its shape when spooned. If it collapses quickly, the milk was over-steamed or too hot.
+> Untuk cappuccino klasik, foam harus cukup tebal untuk mempertahankan bentuknya saat disendok. Jika cepat kempes, milk terlalu lama di-steam atau terlalu panas.
 
 ### 5. Latte
 
-A latte is an espresso-based drink with more steamed milk than a cappuccino. It has a creamy texture and a thinner layer of milk foam.
+Latte adalah minuman berbasis espresso dengan lebih banyak steamed milk daripada cappuccino. memiliki tekstur creamy dan lapisan milk foam yang lebih tipis.
 
-**Ingredients**
+**Bahan**
 
 - 30 ml espresso (1 shot)
 - 180–240 ml steamed milk
-- A thin layer of milk foam
+- Lapisan tipis milk foam
 
 <ol class="steps">
   <li>
     <strong>Brew espresso</strong><br>
-    Brew a shot of espresso.
+    Seduh satu shot espresso.
   </li>
   <li>
     <strong>Steam milk</strong><br>
-    Steam milk until smooth and creamy, with little to no large bubbles.
+    Steam milk sampai smooth dan creamy, dengan sedikit atau tanpa gelembung besar.
   </li>
   <li>
-    <strong>Pour milk</strong><br>
-    Pour the steamed milk into the espresso, holding back the foam.
+    <strong>Tuang milk</strong><br>
+    Tuang steamed milk ke espresso, tahan foam-nya.
   </li>
   <li>
-    <strong>Add foam</strong><br>
-    Add a thin layer of milk foam on top.
+    <strong>Tambahkan foam</strong><br>
+    Tambahkan lapisan tipis milk foam di atas.
   </li>
 </ol>
 
 > [!note]- Latte vs. cappuccino
 > 
-> The main difference is ratio: a latte has much more milk and a thin foam layer, while a cappuccino uses equal parts espresso, milk, and foam. A latte is therefore creamier and less foamy.
+> Perbedaan utama adalah rasio: latte memiliki jauh lebih banyak milk dan lapisan foam tipis, sementara cappuccino menggunakan bagian sama rata espresso, milk, dan foam. Karena itu latte lebih creamy dan kurang foamy.
 
 ### 6. Flat White
 
-A flat white is an espresso-based drink with steamed milk and a very thin layer of microfoam. It has a stronger coffee flavor than a latte because it uses less milk.
+Flat white adalah minuman berbasis espresso dengan steamed milk dan lapisan microfoam yang sangat tipis. memiliki flavor coffee yang lebih kuat daripada latte karena menggunakan lebih sedikit milk.
 
-**Ingredients**
+**Bahan**
 
 - 30–60 ml espresso (1–2 shots)
-- 150 ml steamed milk with fine microfoam
-- A very thin layer of microfoam on top
+- 150 ml steamed milk dengan microfoam halus
+- Lapisan microfoam yang sangat tipis di atas
 
 <ol class="steps">
   <li>
     <strong>Brew espresso</strong><br>
-    Brew espresso (1–2 shots).
+    Seduh espresso (1–2 shots).
   </li>
   <li>
     <strong>Steam microfoam</strong><br>
-    Steam milk to create fine microfoam with tiny, velvet-like bubbles.
+    Steam milk untuk menciptakan microfoam halus dengan gelembung kecil seperti beludru.
   </li>
   <li>
-    <strong>Pour milk</strong><br>
-    Pour the milk over the espresso, integrating it smoothly.
+    <strong>Tuang milk</strong><br>
+    Tuang milk ke atas espresso, mengintegrasikannya dengan smooth.
   </li>
   <li>
-    <strong>Keep it thin</strong><br>
-    Keep the foam layer thin — a flat white should have a flat, smooth surface.
+    <strong>Jaga tetap tipis</strong><br>
+    Jaga lapisan foam tetap tipis: flat white harus memiliki permukaan datar dan smooth.
   </li>
 </ol>
 
 > [!tip] The signature flat surface
-> Unlike a cappuccino, a flat white should have very little visible foam dome. Practice pouring from a low height to keep the microfoam integrated.
+> Tidak seperti cappuccino, flat white harus memiliki sangat sedikit foam dome yang terlihat. Latih menuang dari ketinggian rendah untuk menjaga microfoam tetap terintegrasi.
 
 ### 7. Mocha
 
-A mocha combines espresso, chocolate, and milk. It is a sweet, chocolate-forward coffee drink.
+Mocha menggabungkan espresso, chocolate, dan milk. adalah minuman coffee yang sweet dan chocolate-forward.
 
-**Ingredients**
+**Bahan**
 
 - 30 ml espresso (1 shot)
-- 20–30 ml chocolate syrup (or 15 g cocoa powder)
+- 20–30 ml chocolate syrup (atau 15 g cocoa powder)
 - 150–180 ml steamed milk
-- Milk foam or whipped cream, optional
+- Milk foam atau whipped cream, opsional
 
 <ol class="steps">
   <li>
-    <strong>Add chocolate</strong><br>
-    Add chocolate syrup or cocoa powder to a cup.
+    <strong>Tambahkan chocolate</strong><br>
+    Tambahkan chocolate syrup atau cocoa powder ke cangkir.
   </li>
   <li>
-    <strong>Add espresso</strong><br>
-    Brew and add a shot of espresso.
+    <strong>Tambahkan espresso</strong><br>
+    Seduh dan tambahkan satu shot espresso.
   </li>
   <li>
-    <strong>Stir</strong><br>
-    Stir until the chocolate dissolves completely.
+    <strong>Aduk</strong><br>
+    Aduk sampai chocolate larut sepenuhnya.
   </li>
   <li>
-    <strong>Add milk</strong><br>
-    Add steamed milk.
+    <strong>Tambahkan milk</strong><br>
+    Tambahkan steamed milk.
   </li>
   <li>
-    <strong>Top</strong><br>
-    Top with milk foam or whipped cream if desired.
+    <strong>Lengkapi atas</strong><br>
+    Lengkapi atas dengan milk foam atau whipped cream jika diinginkan.
   </li>
 </ol>
 
 > [!warning] Sweetness check
-> Mocha is one of the sweetest coffee drinks. If you are using sweetened chocolate syrup, taste before adding any sugar or extra syrup.
+> Mocha adalah salah satu minuman coffee paling sweet. Jika kamu menggunakan chocolate syrup yang sudah dimaniskan, cicipi dulu sebelum menambahkan gula atau sirup tambahan.
 
 ### 8. Macchiato
 
-A macchiato is an espresso marked with a small amount of milk or milk foam. The word *macchiato* means "marked" in Italian.
+Macchiato adalah espresso yang ditandai dengan sedikit milk atau milk foam. Kata *macchiato* berarti "marked" dalam bahasa Italia.
 
-**Ingredients**
+**Bahan**
 
 - 30–60 ml espresso (1–2 shots)
-- 10–15 ml steamed milk or milk foam
+- 10–15 ml steamed milk atau milk foam
 
 <ol class="steps">
   <li>
     <strong>Brew espresso</strong><br>
-    Brew espresso.
+    Seduh espresso.
   </li>
   <li>
-    <strong>Mark it</strong><br>
-    Add a small amount of steamed milk or foam — just enough to "mark" the espresso.
+    <strong>Tandai</strong><br>
+    Tambahkan sedikit steamed milk atau foam, cukup untuk "menandai" espresso.
   </li>
   <li>
-    <strong>Serve</strong><br>
-    Serve in a small cup.
+    <strong>Sajikan</strong><br>
+    Sajikan dalam cangkir kecil.
   </li>
 </ol>
 
 > [!note]- Macchiato vs. latte macchiato
 > 
-> A traditional macchiato is mostly espresso with a small milk mark. A latte macchiato is the reverse: mostly steamed milk with a shot of espresso poured on top. Order carefully, as the two are very different drinks.
+> Macchiato tradisional sebagian besar espresso dengan milk mark kecil. Latte macchiato adalah kebalikannya: sebagian besar steamed milk dengan satu shot espresso dituang di atas.
 
 ### 9. Cold Brew
 
-Cold brew is coffee brewed with cold or room-temperature water over a long period, usually 12 to 24 hours. It tends to produce a smooth, less acidic drink.
+Cold brew adalah coffee yang diseduh dengan air dingin atau bersuhu ruangan dalam waktu lama, biasanya 12 hingga 24 jam. cenderung menghasilkan minuman yang smooth dan kurang acidic.
 
-**Ingredients**
+**Bahan**
 
 - 100 g coarsely ground coffee
-- 800 ml cold or room-temperature water (ratio about 1:8)
+- 800 ml air dingin atau bersuhu ruangan (rasio sekitar 1:8)
 
 <ol class="steps">
   <li>
-    <strong>Combine</strong><br>
-    Combine coarsely ground coffee with cold water in a large jar or pitcher.
+    <strong>Campurkan</strong><br>
+    Campurkan coarsely ground coffee dengan air dingin dalam toples atau teko besar.
   </li>
   <li>
-    <strong>Steep</strong><br>
-    Steep for 12 to 24 hours at room temperature or in the fridge.
+    <strong>Rendam</strong><br>
+    Rendam selama 12 hingga 24 jam pada suhu ruangan atau di kulkas.
   </li>
   <li>
-    <strong>Strain</strong><br>
-    Strain the coffee grounds through a fine mesh, filter, or cheesecloth.
+    <strong>Saring</strong><br>
+    Saring bubuk coffee melalui saringan halus, filter, atau kain katun tipis.
   </li>
   <li>
-    <strong>Serve</strong><br>
-    Serve over ice, with water or milk if desired.
+    <strong>Sajikan</strong><br>
+    Sajikan dengan es, bersama air atau milk jika diinginkan.
   </li>
 </ol>
 
 > [!tip] Strength and storage
-> Cold brew concentrate can be diluted with water or milk at a 1:1 or 2:1 ratio. Stored in a sealed bottle, it keeps in the fridge for up to a week.
+> Cold brew concentrate dapat diencerkan dengan air atau milk dengan rasio 1:1 atau 2:1. Jika disimpan dalam botol tertutup, bertahan di kulkas hingga satu minggu.
 
 ### 10. Iced Coffee
 
-Iced coffee is brewed coffee that is chilled and served over ice. It can be made from drip coffee, espresso, cold brew, or other brewing methods.
+Iced coffee adalah coffee seduh yang didinginkan dan disajikan dengan es. dapat dibuat dari drip coffee, espresso, cold brew, atau metode brewing lainnya.
 
-**Ingredients**
+**Bahan**
 
-- 200–250 ml brewed coffee (or 60 ml espresso)
-- Ice to fill a glass (about 150–200 ml)
-- Milk, cream, or syrup, optional
+- 200–250 ml brewed coffee (atau 60 ml espresso)
+- Es untuk mengisi gelas (sekitar 150–200 ml)
+- milk, cream, atau sirup, opsional
 
 <ol class="steps">
   <li>
     <strong>Brew</strong><br>
-    Brew coffee or espresso.
+    Seduh coffee atau espresso.
   </li>
   <li>
-    <strong>Fill glass with ice</strong><br>
-    Fill a glass with ice.
+    <strong>Isi gelas dengan es</strong><br>
+    Isi gelas dengan es.
   </li>
   <li>
-    <strong>Pour over ice</strong><br>
-    Pour the coffee over the ice.
+    <strong>Tuang di atas es</strong><br>
+    Tuang coffee di atas es.
   </li>
   <li>
-    <strong>Customize</strong><br>
-    Add milk, cream, or syrup if desired.
+    <strong>Sesuaikan</strong><br>
+    Tambahkan milk, cream, atau sirup jika diinginkan.
   </li>
 </ol>
 
 > [!warning] Avoid watery iced coffee
-> Hot coffee poured over ice melts the ice quickly and dilutes the drink. Brew the coffee double-strength or chill it first for a bolder iced coffee.
+> Coffee panas yang dituang di atas es mencairkan es dengan cepat dan mengencerkan minuman. Seduh coffee dengan kekuatan ganda atau dinginkan dulu untuk iced coffee yang lebih bold.

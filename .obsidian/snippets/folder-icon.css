@@ -1,7 +1,7 @@
 /* Folder icons from VitePress public/icons */
 
 .nav-folder-title[data-path="fb"] {
-  --folder-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M3 11h18M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M4 11l1 8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2l1-8'/></svg>");
+  --folder-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 3h8l-1 7a3 3 0 0 1-6 0z'/><path d='M12 10v9M8 21h8'/></svg>");
   color: #d97757;
 }
 
@@ -97,6 +97,11 @@
 }
 
 .nav-file-title[data-path="fb/beverage/wine.md"] {
+  --file-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 3h8l-1 7a3 3 0 0 1-6 0z'/><path d='M12 10v9M8 21h8'/></svg>");
+}
+
+
+.nav-file-title[data-path="fb/beverage/wine-backup.md"] {
   --file-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 3h8l-1 7a3 3 0 0 1-6 0z'/><path d='M12 10v9M8 21h8'/></svg>");
 }
 
