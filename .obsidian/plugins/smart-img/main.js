@@ -6,7 +6,20 @@ const MINIMIZE_SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height=
 module.exports = class SmartImgPlugin extends Plugin {
   async onload() {
     this.registerMarkdownPostProcessor((el) => {
-      el.querySelectorAll('img').forEach((img) => this.wrap(img));
+      const scan = () => {
+        el.querySelectorAll('img').forEach((img) => this.wrap(img));
+      };
+      scan();
+      const mo = new MutationObserver((mutations) => {
+        for (const m of mutations) {
+          for (const node of m.addedNodes) {
+            if (node.nodeType !== 1) continue;
+            if (node.tagName === 'IMG') this.wrap(node);
+            else if (node.querySelectorAll) node.querySelectorAll('img').forEach((img) => this.wrap(img));
+          }
+        }
+      });
+      mo.observe(el, { childList: true, subtree: true });
     });
   }
 
