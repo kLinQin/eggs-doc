@@ -9,8 +9,8 @@ Beer is typically divided into two main categories: **Ales** and **Lagers**. Thi
 
 ### Ale vs. Lager: The Two Main Categories
 
-#### Ales
-
+```tabs
+tab: Ales
 Top-Fermenting  
 **Fermentation Process**
 
@@ -20,8 +20,7 @@ Brewed using top-fermenting yeast (*Saccharomyces cerevisiae*) at warmer tempera
 
 Complex and bold often fruity, spicy, and malty, with a wide range from bitter to sweet. Common styles: Pale Ale, IPA, Stout, and Porter.
 
-#### Lagers
-
+tab: Lagers
 Bottom-Fermenting  
 **Fermentation Process**
 
@@ -31,91 +30,82 @@ Brewed with bottom-fermenting yeast (*Saccharomyces pastorianus*) at cooler temp
 
 Generally smooth, crisp, and refreshing, with subtle malt and hop balances for a cleaner taste. Popular styles: Pilsner, Helles, Bock, and Vienna Lager.
 
-#### Hybrid
-
+tab: Hybrid
 In addition to ales and lagers, there are hybrid styles like **Kölsch** and **Altbier**, which combine characteristics of both categories. Specialty beers such as Sour Beers and Wheat Beers also provide distinct flavours for more adventurous drinkers.
+
+```
 
 ## 10 Styles of Lager Beer
 
 ### 1. Pilsner
 A popular pale lager known for its crisp, refreshing taste, light golden colour, and balanced hop bitterness. Originating in the Czech Republic, it offers a clean, smooth finish and is often light-bodied with subtle floral or spicy hop notes. Variations include Czech and German Pilsner.
 
-- **Colour:** Pale straw to golden
-- **Taste:** Crisp, floral, and herbal hop bitterness balanced by mild malt sweetness
-- **Alcohol:** 4–5.5% ABV
-- **Examples:** Pilsner Urquell, Heineken, Stella Artois
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Pale straw to golden | Crisp, floral, and herbal hop bitterness balanced by mild malt sweetness | 4–5.5% ABV | Pilsner Urquell, Heineken, Stella Artois |
 
 ### 2. American Lager
 A light-bodied lager known for its clean, crisp taste and mild flavour. Typically pale and golden, it has a low to moderate hop bitterness and a smooth, refreshing finish. This style emphasises drinkability.
 
-- **Colour:** Pale straw to light gold
-- **Taste:** Light-bodied with mild malt sweetness, low bitterness, and high carbonation
-- **Alcohol:** 4–5% ABV
-- **Examples:** Budweiser, Coors Light, Miller Lite
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Pale straw to light gold | Light-bodied with mild malt sweetness, low bitterness, and high carbonation | 4–5% ABV | Budweiser, Coors Light, Miller Lite |
 
 ### 3. Vienna Lager
 A medium-bodied lager with a rich amber colour and smooth, malty flavour. Features a subtle sweetness balanced by mild hop bitterness, with a toasty malt character.
 
-- **Colour:** Amber to reddish-brown
-- **Taste:** Toasty, malty sweetness with caramel notes and mild hop bitterness
-- **Alcohol:** 4.5–5.5% ABV
-- **Examples:** Samuel Adams Boston Lager, Dos Equis Amber
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Amber to reddish-brown | Toasty, malty sweetness with caramel notes and mild hop bitterness | 4.5–5.5% ABV | Samuel Adams Boston Lager, Dos Equis Amber |
 
 ### 4. Dunkel
 A dark German lager with rich, malty flavours of caramel, chocolate, and toasted bread, and low bitterness.
 
-- **Colour:** Dark brown
-- **Taste:** Rich, malty flavours of caramel, chocolate, and toasted bread with low bitterness
-- **Alcohol:** 4.5–6% ABV
-- **Examples:** Ayinger Altbairisch Dunkel, Hofbräu Dunkel
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Dark brown | Rich, malty flavours of caramel, chocolate, and toasted bread with low bitterness | 4.5–6% ABV | Ayinger Altbairisch Dunkel, Hofbräu Dunkel |
 
 ### 5. Bock
 A strong, malty lager traditionally brewed in Germany. Dark amber to brown in colour, it offers a rich, full-bodied taste with flavours of caramel, toffee, and dark fruits, and a smooth mouthfeel.
 
-- **Colour:** Dark amber to brown
-- **Taste:** Sweet, malty with caramel, toffee, and toasted flavours; minimal bitterness
-- **Alcohol:** 6–7.5% ABV
-- **Examples:** Shiner Bock, Einbecker Ur-Bock
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Dark amber to brown | Sweet, malty with caramel, toffee, and toasted flavours; minimal bitterness | 6–7.5% ABV | Shiner Bock, Einbecker Ur-Bock |
 
 ### 6. Helles
 A pale, golden lager from Germany known for its soft malt sweetness and mild hop bitterness. Lighter and less hoppy than Pilsner, it is smooth with a subtle malt character and a crisp finish.
 
-- **Colour:** Pale gold
-- **Taste:** Malt-forward with a slightly sweet, bready flavour; low hop bitterness
-- **Alcohol:** 4.5–5.5% ABV
-- **Examples:** Weihenstephaner Helles, Spaten Premium Lager
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Pale gold | Malt-forward with a slightly sweet, bready flavour; low hop bitterness | 4.5–5.5% ABV | Weihenstephaner Helles, Spaten Premium Lager |
 
 ### 7. Märzen (Oktoberfest)
 A traditional German style often associated with Oktoberfest. Amber to copper in colour with a malty, slightly sweet flavour, featuring toasted bread and caramel notes balanced by gentle hop bitterness.
 
-- **Colour:** Amber to copper
-- **Taste:** Malty sweetness with a smooth, toasted bread flavour; mild bitterness and a clean finish
-- **Alcohol:** 5–6% ABV
-- **Examples:** Paulaner Oktoberfest, Ayinger Märzen
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Amber to copper | Malty sweetness with a smooth, toasted bread flavour; mild bitterness and a clean finish | 5–6% ABV | Paulaner Oktoberfest, Ayinger Märzen |
 
 ### 8. Schwarzbier
 A dark German lager with a deep black colour and a surprisingly light, smooth flavour. Despite its appearance, it is not heavy, offering subtle roasted malt flavours with hints of chocolate and coffee.
 
-- **Colour:** Dark brown to black
-- **Taste:** Smooth with roasted malt flavours, hints of chocolate, coffee, and caramel; light body and mild bitterness
-- **Alcohol:** 4–5% ABV
-- **Examples:** Köstritzer Schwarzbier, Einbecker Schwarzbier
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Dark brown to black | Smooth with roasted malt flavours, hints of chocolate, coffee, and caramel; light body and mild bitterness | 4–5% ABV | Köstritzer Schwarzbier, Einbecker Schwarzbier |
 
 ### 9. Baltic Porter
 A strong, dark lager that originated in the Baltic region. Features a rich malt profile with flavours of chocolate, caramel, and dark fruits, often with a slight smokiness and a warming finish.
 
-- **Colour:** Dark brown to black
-- **Taste:** Rich malt sweetness with flavours of chocolate, dark fruits, and caramel; smooth, with low hop bitterness
-- **Alcohol:** 6.5–9.5% ABV
-- **Examples:** Baltika #6 Porter, Zywiec Porter
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Dark brown to black | Rich malt sweetness with flavours of chocolate, dark fruits, and caramel; smooth, with low hop bitterness | 6.5–9.5% ABV | Baltika #6 Porter, Zywiec Porter |
 
 ### 10. Dortmunder Export
 A pale, golden lager originating from Dortmund, Germany. It balances malt sweetness and hop bitterness, offering a slightly stronger alcohol content than other pale lagers.
 
-- **Colour:** Pale gold
-- **Taste:** Balanced between malty sweetness and hop bitterness, with a slightly stronger flavour than Helles
-- **Alcohol:** 5–6% ABV
-- **Examples:** DAB Original, Great Lakes Dortmunder Gold
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Pale gold | Balanced between malty sweetness and hop bitterness, with a slightly stronger flavour than Helles | 5–6% ABV | DAB Original, Great Lakes Dortmunder Gold |
 
 ## 10 Styles of Ale Beer
 
@@ -124,82 +114,72 @@ Ales are top-fermented beers, typically brewed at warmer temperatures, which giv
 ### 1. Pale Ale
 A medium-bodied ale known for its balanced malt and hop profile. Typically amber in colour, with a toasty malt character complemented by moderate hop bitterness.
 
-- **Colour:** Golden to amber
-- **Taste:** Balanced malt sweetness with moderate hop bitterness; often floral and fruity
-- **Alcohol:** 4.5–6.5% ABV
-- **Examples:** Sierra Nevada Pale Ale, Bass Pale Ale
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Golden to amber | Balanced malt sweetness with moderate hop bitterness; often floral and fruity | 4.5–6.5% ABV | Sierra Nevada Pale Ale, Bass Pale Ale |
 
 ### 2. India Pale Ale (IPA)
 A hop-forward style that stands out for its bold bitterness and intense flavours. With vibrant citrus, pine, and floral aromas, IPAs can range from light to deep amber.
 
-- **Colour:** Pale gold to deep amber
-- **Taste:** Bold hop bitterness with flavours of citrus, pine, and tropical fruit; some malt sweetness
-- **Alcohol:** 5.5–7.5% ABV
-- **Examples:** Dogfish Head 60 Minute IPA, Stone IPA
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Pale gold to deep amber | Bold hop bitterness with flavours of citrus, pine, and tropical fruit; some malt sweetness | 5.5–7.5% ABV | Dogfish Head 60 Minute IPA, Stone IPA |
 
 ### 3. Brown Ale
 A malty ale with a deep amber to brown colour, known for its nutty, caramel, and toffee flavours, often with subtle chocolate or roasted malt undertones.
 
-- **Colour:** Amber to dark brown
-- **Taste:** Malty with flavours of caramel, chocolate, and nuts; mild hop bitterness
-- **Alcohol:** 4–6% ABV
-- **Examples:** Newcastle Brown Ale, Samuel Smith's Nut Brown Ale
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Amber to dark brown | Malty with flavours of caramel, chocolate, and nuts; mild hop bitterness | 4–6% ABV | Newcastle Brown Ale, Samuel Smith's Nut Brown Ale |
 
 ### 4. Porter
 A dark, robust ale with rich flavours of chocolate, caramel, and roasted malt. Typically less bitter than stouts, with a balanced, drinkable profile and a slightly dry finish.
 
-- **Colour:** Dark brown to black
-- **Taste:** Roasted malt flavours with hints of coffee, chocolate, and caramel; medium-bodied with low to moderate bitterness
-- **Alcohol:** 4.5–6.5% ABV
-- **Examples:** Founders Porter, Fuller's London Porter
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Dark brown to black | Roasted malt flavours with hints of coffee, chocolate, and caramel; medium-bodied with low to moderate bitterness | 4.5–6.5% ABV | Founders Porter, Fuller's London Porter |
 
 ### 5. Stout
 A bold and hearty ale recognised for its dark colour and rich, roasted flavours. Commonly featuring notes of coffee, chocolate, and dark malts, stouts can range from dry to sweet, with a creamy mouthfeel.
 
-- **Colour:** Jet black
-- **Taste:** Strong roasted malt flavours with notes of coffee, chocolate, and dark fruit; rich, full-bodied with moderate to low sweetness
-- **Alcohol:** 4–8% ABV
-- **Examples:** Guinness Draught, Left Hand Milk Stout
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Jet black | Strong roasted malt flavours with notes of coffee, chocolate, and dark fruit; rich, full-bodied with moderate to low sweetness | 4–8% ABV | Guinness Draught, Left Hand Milk Stout |
 
 ### 6. Belgian Dubbel
 A strong, malty ale with a deep amber to brown colour. Features a rich, complex profile with hints of dark fruits like raisins and figs, along with caramel and spices.
 
-- **Colour:** Dark amber to brown
-- **Taste:** Sweet malt flavours with notes of dark fruit, caramel, and spice; smooth with low hop bitterness
-- **Alcohol:** 6–8% ABV
-- **Examples:** Chimay Red, Westmalle Dubbel
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Dark amber to brown | Sweet malt flavours with notes of dark fruit, caramel, and spice; smooth with low hop bitterness | 6–8% ABV | Chimay Red, Westmalle Dubbel |
 
 ### 7. Belgian Tripel
 A pale, golden ale known for its high alcohol content and complex, fruity flavours. Combines sweet malt notes with spicy, peppery yeast character and subtle hints of citrus or banana; light-bodied and effervescent with a dry finish.
 
-- **Colour:** Pale gold to deep yellow
-- **Taste:** Fruity and spicy with a slightly sweet malt profile; dry finish and moderate bitterness
-- **Alcohol:** 7.5–10% ABV
-- **Examples:** Chimay Tripel, Westmalle Tripel
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Pale gold to deep yellow | Fruity and spicy with a slightly sweet malt profile; dry finish and moderate bitterness | 7.5–10% ABV | Chimay Tripel, Westmalle Tripel |
 
 ### 8. Hefeweizen
 A traditional German wheat beer distinguished by its cloudy appearance and light, refreshing taste. Fruity and spicy, often with banana and clove notes derived from the yeast; low in bitterness with a soft, smooth mouthfeel.
 
-- **Colour:** Pale straw to golden, often cloudy
-- **Taste:** Fruity and spicy with notes of banana, clove, and wheat; refreshing and lightly sweet
-- **Alcohol:** 4–5.5% ABV
-- **Examples:** Weihenstephaner Hefeweissbier, Paulaner Hefe-Weißbier
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Pale straw to golden, often cloudy | Fruity and spicy with notes of banana, clove, and wheat; refreshing and lightly sweet | 4–5.5% ABV | Weihenstephaner Hefeweissbier, Paulaner Hefe-Weißbier |
 
 ### 9. Saison
 A farmhouse ale that originated in Belgium. Light-bodied, effervescent, and often featuring fruity, spicy, and earthy flavours; typically dry with a slightly tart finish from wild yeast strains.
 
-- **Colour:** Pale gold to orange
-- **Taste:** Dry, fruity, and spicy with a light tartness; effervescent and refreshing, with a slightly earthy quality
-- **Alcohol:** 5–8% ABV
-- **Examples:** Saison Dupont, Ommegang Hennepin
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Pale gold to orange | Dry, fruity, and spicy with a light tartness; effervescent and refreshing, with a slightly earthy quality | 5–8% ABV | Saison Dupont, Ommegang Hennepin |
 
 ### 10. Barleywine
 A strong, intense ale with a high alcohol content and bold, malty flavour. Often features rich caramel, toffee, and dark fruit notes, with a full-bodied sweetness balanced by significant hop bitterness. Can be American (hoppier) or English (more malt-forward).
 
-- **Colour:** Amber to dark brown
-- **Taste:** Intense malt sweetness with rich flavours of caramel, toffee, and dark fruit; high alcohol content and moderate hop bitterness
-- **Alcohol:** 8–12% ABV
-- **Examples:** Sierra Nevada Bigfoot Barleywine, Fuller's Vintage Ale
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Amber to dark brown | Intense malt sweetness with rich flavours of caramel, toffee, and dark fruit; high alcohol content and moderate hop bitterness | 8–12% ABV | Sierra Nevada Bigfoot Barleywine, Fuller's Vintage Ale |
 
 ## Sour Beer Styles
 
@@ -211,42 +191,37 @@ Sour beers are a diverse category known for their tangy, tart flavours, which re
 ### 1. Berliner Weisse
 A light, tart style from Berlin, Germany. Known for its low alcohol content and crisp, sour taste, with a refreshing, lemony acidity. Traditionally served with flavoured syrups (raspberry or woodruff) to balance the tartness.
 
-- **Colour:** Pale straw, often cloudy
-- **Taste:** Light, tart, and refreshing with a mild wheat flavour; often served with flavoured syrups for sweetness
-- **Alcohol:** 3–4.5% ABV
-- **Examples:** Berliner Kindl Weisse, 1809 Berliner Weisse
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Pale straw, often cloudy | Light, tart, and refreshing with a mild wheat flavour; often served with flavoured syrups for sweetness | 3–4.5% ABV | Berliner Kindl Weisse, 1809 Berliner Weisse |
 
 ### 2. Gose
 A sour and salty style originating in Germany. Combines tartness from lactic fermentation with a slight saltiness and a hint of coriander spice; light-bodied and refreshing.
 
-- **Colour:** Pale straw to light gold
-- **Taste:** Tart, slightly salty with coriander and citrus notes; effervescent and refreshing
-- **Alcohol:** 4–5% ABV
-- **Examples:** Westbrook Gose, Anderson Valley Gose
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Pale straw to light gold | Tart, slightly salty with coriander and citrus notes; effervescent and refreshing | 4–5% ABV | Westbrook Gose, Anderson Valley Gose |
 
 ### 3. Lambic
 A wild, spontaneously fermented style from Belgium, brewed using wild yeasts and bacteria native to the region. Has a sour, funky flavour, often accompanied by notes of fruit and oak. Can be enjoyed straight or blended into Gueuze or fruit-infused styles.
 
-- **Colour:** Pale gold to amber
-- **Taste:** Complex and wild, often sour from spontaneous fermentation; can be aged with fruits for additional flavour
-- **Alcohol:** 4–8% ABV
-- **Examples:** Cantillon Kriek, Boon Oude Geuze
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Pale gold to amber | Complex and wild, often sour from spontaneous fermentation; can be aged with fruits for additional flavour | 4–8% ABV | Cantillon Kriek, Boon Oude Geuze |
 
 ### 4. Flanders Red Ale
 A sour, oak-aged style from Belgium with a deep red-brown colour and complex tartness. Fruity flavours of cherries, plums, and sometimes balsamic vinegar, balanced by a vinous acidity from barrel aging.
 
-- **Colour:** Dark amber to reddish-brown
-- **Taste:** Tart and fruity with vinegar-like notes, often aged in oak barrels; complex profile with malt sweetness and hints of dark fruit
-- **Alcohol:** 4.5–6.5% ABV
-- **Examples:** Duchesse De Bourgogne, Rodenbach Grand Cru
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Dark amber to reddish-brown | Tart and fruity with vinegar-like notes, often aged in oak barrels; complex profile with malt sweetness and hints of dark fruit | 4.5–6.5% ABV | Duchesse De Bourgogne, Rodenbach Grand Cru |
 
 ### 5. American Wild Ale
 A broad style that utilises wild yeast strains, often resulting in funky, sour, or earthy flavours. Known for unpredictability and complexity, ranging from mildly tart to intensely sour.
 
-- **Colour:** Varies widely
-- **Taste:** Funky and tart with complex flavours from wild yeast strains; can include fruit additions and barrel ageing
-- **Alcohol:** 4–8% ABV
-- **Examples:** Russian River Supplication, The Bruery's Tart of Darkness
+| Colour | Taste | Alcohol | Examples |
+| --- | --- | --- | --- |
+| Varies widely | Funky and tart with complex flavours from wild yeast strains; can include fruit additions and barrel ageing | 4–8% ABV | Russian River Supplication, The Bruery's Tart of Darkness |
 
 ## Hybrid and Specialty Beers
 
