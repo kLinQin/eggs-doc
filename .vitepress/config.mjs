@@ -140,7 +140,7 @@ function loadIconMap() {
   try { return JSON.parse(fs.readFileSync(ICON_MAP_FILE, 'utf-8')) } catch { return {} }
 }
 const ICON_MAP = loadIconMap()
-function iconFor(name, key) {
+function iconFor(name, key, kind) {
   const keys = Array.isArray(key) ? key : (key ? [key] : [])
   let entry = null
   for (const k of keys) { if (ICON_MAP[k]) { entry = ICON_MAP[k]; break } }
@@ -153,15 +153,22 @@ function iconFor(name, key) {
     return '<img class="sidebar-icon" src="data:image/svg+xml,' + encodeURIComponent(svg) + '" alt="" />'
   }
   const svg = path.join(ICONS_DIR, name + '.svg')
-  if (!fs.existsSync(svg)) return ''
-  return '<img class="sidebar-icon" src="/icons/' + name + '.svg" alt="" />'
+  if (fs.existsSync(svg)) return '<img class="sidebar-icon" src="/icons/' + name + '.svg" alt="" />'
+  const fallback = kind === 'folder' ? 'folder' : 'file'
+  const fbSvg = path.join(ICONS_DIR, fallback + '.svg')
+  if (fs.existsSync(fbSvg)) return '<img class="sidebar-icon" src="/icons/' + fallback + '.svg" alt="" />'
+  const inner = kind === 'folder'
+    ? '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>'
+    : '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/>'
+  const svg2 = "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'>" + inner + '</svg>'
+  return '<img class="sidebar-icon" src="data:image/svg+xml,' + encodeURIComponent(svg2) + '" alt="" />'
 }
 function pageItem(abs, rel) {
   const title = readTitle(abs) || humanize(path.basename(abs, '.md'))
   const base = path.basename(abs, '.md')
   const relFull = rel.replace(/\\/g, '/')
   const relKey = relFull.replace(/\.md$/, '')
-  return { text: iconFor(base, [relFull, relKey]) + title, link: '/' + relKey }
+  return { text: iconFor(base, [relFull, relKey], 'file') + title, link: '/' + relKey }
 }
 const SKIP_DIRS = new Set(['node_modules', 'public', '.git', '.vitepress', 'Templates', 'images', 'Scripts'])
 const LABELS = { fb: 'Food and Beverages' }
@@ -180,7 +187,7 @@ function buildItems(absDir, relDir) {
   const items = []
   for (const d of dirs) {
     const children = buildItems(path.join(absDir, d), path.join(relDir, d))
-    items.push({ text: iconFor(d, path.join(relDir, d).replace(/\\/g, '/')) + humanize(d), collapsed: false, items: children })
+    items.push({ text: iconFor(d, path.join(relDir, d).replace(/\\/g, '/'), 'folder') + humanize(d), collapsed: false, items: children })
   }
   for (const f of files) {
     items.push(pageItem(path.join(absDir, f), path.join(relDir, f)))
@@ -268,7 +275,7 @@ function obsidianBlockquoteCalloutPlugin(md) {
       const full = tokens[firstInline].content;
       const nl = full.indexOf('\n');
       const firstLine = nl === -1 ? full : full.slice(0, nl);
-      const m = firstLine.match(/^\s*\[!([A-Za-z]+)([+-]?)\]\s*(.*)$/);
+      const m = firstLine.match(/^\s*$$!([A-Za-z]+)([+-]?)$$\s*(.*)$/);
       if (!m) continue;
       const type = m[1].toLowerCase();
       if (!LABELS[type]) continue;
@@ -616,7 +623,7 @@ md.use(obsidianTabsFencePlugin)
 md.use(smartImgPlugin)
     }
   },
-  
+
   title: "Hotel Knowledge",
   description: "Hotel Knowledge Base",
   transformPageData(pageData) {
