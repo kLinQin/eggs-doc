@@ -11,6 +11,9 @@ module.exports = async (tp, type) => {
     let rows = SCATTER ? [{ x: '', y: '' }] : (SINGLE ? [] : [{ title: 'Series 1', data: ['', ''], color: '' }]);
     let scatterTitle = '';
     let scatterColor = '';
+    let innerTab = 'data';
+    let sourceText = '';
+    let pendingFocus = 'data';
 
     const NL = String.fromCharCode(10);
     const BS = String.fromCharCode(92);
@@ -28,23 +31,40 @@ module.exports = async (tp, type) => {
     if (!styleEl) {
       styleEl = document.createElement('style');
       styleEl.id = 'templater-chart-style';
-      styleEl.textContent = '.templater-chart table { border-collapse: collapse; width: 100%; min-width: 460px; } '
-        + '.templater-chart th, .templater-chart td { border: 1px solid var(--background-modifier-border); padding: 3px; text-align: left; } '
-        + '.templater-chart th { background: var(--background-secondary); } '
-        + '.templater-chart .tch-input { width: 100%; box-sizing: border-box; padding: 6px 8px; background: var(--background-secondary); border: 1px solid transparent; color: var(--text-normal); border-radius: 4px; font-size: 13px; outline: none; } '
-        + '.templater-chart .tch-input:hover { border-color: var(--background-modifier-border); } '
-        + '.templater-chart .tch-input:focus { border-color: var(--interactive-accent); } '
-        + '.templater-chart .tch-del { width: 20px; height: 20px; line-height: 1; padding: 0; border: none; border-radius: 4px; background: transparent; color: var(--text-muted); cursor: pointer; font-size: 13px; } '
-        + '.templater-chart .tch-del:hover { color: var(--text-error); background: var(--background-modifier-hover); } '
-        + '.templater-chart .tch-plus { font-size: 18px; color: var(--text-accent); } '
-        + '.templater-chart .tch-corner { width: 70px; font-size: 12px; color: var(--text-muted); background: var(--background-secondary); } '
-        + '.templater-chart .tch-addcol { width: 28px; text-align: center; } '
-        + '.templater-chart .tch-seriescell { min-width: 120px; } '
-        + '.templater-chart .tch-colorcell { width: 120px; } '
-        + '.templater-chart .tch-color { width: 100%; box-sizing: border-box; padding: 5px; background: var(--background-secondary); border: 1px solid var(--background-modifier-border); color: var(--text-normal); border-radius: 4px; font-size: 13px; } '
-        + '.templater-chart .tch-rowadd td { text-align: left; padding: 6px; } '
-        + '.templater-chart .tch-scattercfg { display: flex; gap: 8px; align-items: center; } '
-        + '.templater-chart .tch-scattertitle { flex: 1; }';
+      styleEl.textContent = '.templater-chart { font-family: inherit; display: flex; flex-direction: column; min-height: 0; flex: 1; } '
+        + '.tst-field { margin-bottom: 12px; } '
+        + '.tst-label { display: block; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 5px; } '
+        + '.tst-input { width: 100%; box-sizing: border-box; padding: 8px 10px; background: var(--background-secondary); border: 1px solid transparent; color: var(--text-normal); border-radius: 0; font-size: 13px; outline: none; transition: border-color .15s; } '
+        + '.tst-input:hover { border-color: var(--background-modifier-border); } '
+        + '.tst-input:focus { border-color: var(--interactive-accent); } '
+        + '.tst-textarea { resize: none; overflow: hidden; font-family: inherit; line-height: 1.5; } '
+        + '.tst-inner-tabs { display: flex; border-bottom: 1px solid var(--background-modifier-border); margin-bottom: 12px; } '
+        + '.tst-inner-tab { border: none; background: transparent; color: var(--text-muted); font-size: 12px; font-weight: 600; padding: 6px 12px; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; transition: color .15s, border-color .15s; } '
+        + '.tst-inner-tab:hover { color: var(--text-normal); } '
+        + '.tst-inner-tab.active { color: var(--interactive-accent); border-bottom-color: var(--interactive-accent); } '
+        + '.tst-body { flex: 1; overflow-y: auto; min-height: 0; scrollbar-width: none; } '
+        + '.tst-body::-webkit-scrollbar { display: none; } '
+        + '.tst-chart-table { border-collapse: collapse; width: 100%; min-width: 460px; } '
+        + '.tst-chart-table th, .tst-chart-table td { border: 1px solid var(--background-modifier-border); padding: 3px; text-align: left; } '
+        + '.tst-chart-table th { background: var(--background-secondary); } '
+        + '.tst-chart-table .tch-input { width: 100%; box-sizing: border-box; padding: 6px 8px; background: var(--background-secondary); border: 1px solid transparent; color: var(--text-normal); border-radius: 0; font-size: 13px; outline: none; } '
+        + '.tst-chart-table .tch-input:hover { border-color: var(--background-modifier-border); } '
+        + '.tst-chart-table .tch-input:focus { border-color: var(--interactive-accent); } '
+        + '.tst-chart-table .tch-del { width: 20px; height: 20px; line-height: 1; padding: 0; border: none; border-radius: 0; background: transparent; color: var(--text-muted); cursor: pointer; font-size: 13px; } '
+        + '.tst-chart-table .tch-del:hover { color: var(--text-error); background: var(--background-modifier-hover); } '
+        + '.tst-chart-table .tch-plus { font-size: 18px; color: var(--text-accent); } '
+        + '.tst-chart-table .tch-corner { width: 70px; font-size: 12px; color: var(--text-muted); background: var(--background-secondary); } '
+        + '.tst-chart-table .tch-addcol { width: 28px; text-align: center; } '
+        + '.tst-chart-table .tch-seriescell { min-width: 120px; } '
+        + '.tst-chart-table .tch-colorcell { width: 120px; } '
+        + '.tst-chart-table .tch-color { width: 100%; box-sizing: border-box; padding: 5px; background: var(--background-secondary); border: 1px solid var(--background-modifier-border); color: var(--text-normal); border-radius: 0; font-size: 13px; } '
+        + '.tst-chart-table .tch-rowadd td { text-align: left; padding: 6px; } '
+        + '.tst-chart-table .tch-scattercfg { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; } '
+        + '.tst-chart-table .tch-scattertitle { flex: 1; } '
+        + '.tst-foot { display: flex; gap: 12px; justify-content: flex-end; margin-top: 16px; } '
+        + '.tst-btn { padding: 7px 14px; border-radius: 0; cursor: pointer; font-size: 13px; border: 1px solid var(--background-modifier-border); background: var(--background-secondary); color: var(--text-normal); transition: filter .15s; } '
+        + '.tst-btn:hover { filter: brightness(1.08); } '
+        + '.tst-btn-primary { background: var(--interactive-accent); border-color: var(--interactive-accent); color: var(--text-on-accent); }';
       document.head.appendChild(styleEl);
     }
 
@@ -62,33 +82,94 @@ module.exports = async (tp, type) => {
     const box = document.createElement('div');
     Object.assign(box.style, {
       background: 'var(--background-primary)', color: 'var(--text-normal)',
-      borderRadius: '8px', padding: '16px',
-      width: '760px', maxWidth: '92vw', maxHeight: '80vh',
-      display: 'flex', flexDirection: 'column',
+      borderRadius: '0', padding: '16px 18px',
+      width: '760px', maxWidth: '92vw', maxHeight: '84vh',
+      display: 'flex', flexDirection: 'column'
     });
     box.addEventListener('mousedown', e => e.stopPropagation());
 
     const title = document.createElement('div');
     title.textContent = 'Buat Chart ' + chartType;
-    Object.assign(title.style, { fontSize: '15px', fontWeight: '600', marginBottom: '12px' });
+    Object.assign(title.style, { fontSize: '14px', fontWeight: '600', marginBottom: '4px' });
     box.appendChild(title);
+
+    const sub = document.createElement('div');
+    sub.textContent = 'Tab Data untuk isi angka, Tab Sumber untuk tempel teks/CSV';
+    Object.assign(sub.style, { fontSize: '12px', color: 'var(--text-muted)', marginBottom: '14px' });
+    box.appendChild(sub);
 
     const wrap = document.createElement('div');
     wrap.className = 'templater-chart';
-    Object.assign(wrap.style, {
-      overflow: 'auto', maxHeight: '52vh',
-      border: '1px solid var(--background-modifier-border)', borderRadius: '6px'
+
+    const innerTabs = document.createElement('div');
+    innerTabs.className = 'tst-inner-tabs';
+    [['data', 'Data'], ['sumber', 'Sumber']].forEach(([k, label]) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'tst-inner-tab' + (innerTab === k ? ' active' : '');
+      b.dataset.inner = k;
+      b.textContent = label;
+      innerTabs.appendChild(b);
     });
+
+    const body = document.createElement('div');
+    body.className = 'tst-body';
     const table = document.createElement('table');
-    wrap.appendChild(table);
+    table.className = 'tst-chart-table';
+    body.appendChild(table);
+    const srcArea = document.createElement('textarea');
+    srcArea.className = 'tst-input tst-textarea';
+    srcArea.placeholder = 'Tempel teks/CSV sumber di sini…';
+
+    let scatterCfg = null;
+    let scatterTitleInput = null;
+    let scatterColorSel = null;
+    if (SCATTER) {
+      scatterCfg = document.createElement('div');
+      scatterCfg.className = 'tch-scattercfg';
+      scatterTitleInput = document.createElement('input');
+      scatterTitleInput.className = 'tch-input tch-scattertitle';
+      scatterTitleInput.placeholder = 'Judul series (mis. Order per Jam)';
+      scatterTitleInput.dataset.scatterTitle = '';
+      scatterColorSel = document.createElement('select');
+      scatterColorSel.className = 'tch-color';
+      scatterColorSel.dataset.scatterColor = '';
+      const opt0 = document.createElement('option');
+      opt0.value = '';
+      opt0.textContent = '(Default)';
+      scatterColorSel.appendChild(opt0);
+      PALETTE.forEach(([name, hex]) => {
+        const opt = document.createElement('option');
+        opt.value = hex;
+        opt.textContent = name;
+        scatterColorSel.appendChild(opt);
+      });
+      scatterCfg.append(scatterTitleInput, scatterColorSel);
+      body.insertBefore(scatterCfg, table);
+    }
+
+    wrap.append(innerTabs, body, srcArea);
     box.appendChild(wrap);
+
+    const foot = document.createElement('div');
+    foot.className = 'tst-foot';
+    const cancelBtn = document.createElement('button');
+    cancelBtn.className = 'tst-btn';
+    cancelBtn.type = 'button';
+    cancelBtn.textContent = 'Batal';
+    const okBtn = document.createElement('button');
+    okBtn.className = 'tst-btn tst-btn-primary';
+    okBtn.type = 'button';
+    okBtn.textContent = 'Buat Chart';
+    foot.append(cancelBtn, okBtn);
+    box.appendChild(foot);
 
     function makeBtn(label, kind) {
       const b = document.createElement('button');
       b.type = 'button';
       b.textContent = label;
       Object.assign(b.style, {
-        padding: '6px 12px', borderRadius: '6px', cursor: 'pointer',
+        padding: '7px 14px', borderRadius: '0', cursor: 'pointer',
         fontSize: '13px',
         border: '1px solid var(--background-modifier-border)',
         background: kind === 'primary' ? 'var(--interactive-accent)' : 'var(--background-secondary)',
@@ -106,47 +187,10 @@ module.exports = async (tp, type) => {
       return b;
     }
 
-    const foot = document.createElement('div');
-    Object.assign(foot.style, {
-      display: 'flex', gap: '8px', marginTop: '12px'
-    });
-
-    const footLeft = document.createElement('div');
-    footLeft.className = 'tch-scattercfg';
-    Object.assign(footLeft.style, { flex: '1' });
-    const footRight = document.createElement('div');
-    Object.assign(footRight.style, { display: 'flex', gap: '8px' });
-
-    const cancelBtn = makeBtn('Batal');
-    const okBtn = makeBtn('Buat Chart', 'primary');
-    footRight.append(cancelBtn, okBtn);
-
-    let scatterTitleInput = null;
-    let scatterColorSel = null;
-    if (SCATTER) {
-      scatterTitleInput = document.createElement('input');
-      scatterTitleInput.className = 'tch-input tch-scattertitle';
-      scatterTitleInput.placeholder = 'Judul series (mis. Order per Jam)';
-      scatterTitleInput.dataset.scatterTitle = '';
-      const sel = document.createElement('select');
-      sel.className = 'tch-color';
-      sel.dataset.scatterColor = '';
-      const opt0 = document.createElement('option');
-      opt0.value = '';
-      opt0.textContent = '(Default)';
-      sel.appendChild(opt0);
-      PALETTE.forEach(([name, hex]) => {
-        const opt = document.createElement('option');
-        opt.value = hex;
-        opt.textContent = name;
-        sel.appendChild(opt);
-      });
-      scatterColorSel = sel;
-      footLeft.append(scatterTitleInput, sel);
+    function autoGrow(el) {
+      el.style.height = 'auto';
+      el.style.height = el.scrollHeight + 'px';
     }
-
-    foot.append(footLeft, footRight);
-    box.appendChild(foot);
 
     function render() {
       table.innerHTML = '';
@@ -160,7 +204,7 @@ module.exports = async (tp, type) => {
       headRow.appendChild(corner);
 
       if (SCATTER) {
-        headers.forEach((h, j) => {
+        headers.forEach((h) => {
           const th = document.createElement('th');
           th.textContent = h;
           Object.assign(th.style, { minWidth: '120px', fontWeight: '600' });
@@ -347,6 +391,26 @@ module.exports = async (tp, type) => {
       table.appendChild(tbody);
     }
 
+    function renderPanel() {
+      innerTabs.querySelectorAll('.tst-inner-tab').forEach(b => {
+        b.classList.toggle('active', b.dataset.inner === innerTab);
+      });
+      const dataMode = innerTab === 'data';
+      body.style.display = dataMode ? 'block' : 'none';
+      srcArea.style.display = dataMode ? 'none' : 'block';
+      if (!dataMode) {
+        srcArea.value = sourceText;
+        autoGrow(srcArea);
+        srcArea.focus();
+      } else if (pendingFocus === 'data') {
+        render();
+        if (SCATTER) focusPoint(0, 'x');
+        else if (SINGLE) focusValue(0);
+        else focusCell(0, 0);
+      }
+      pendingFocus = null;
+    }
+
     function focusLabel(j) {
       const el = table.querySelector('input[data-label="' + j + '"]');
       if (el) { el.focus(); el.select(); }
@@ -517,8 +581,21 @@ module.exports = async (tp, type) => {
       if (e.key === 'Escape') close(null);
     }
 
+    innerTabs.addEventListener('click', e => {
+      const b = e.target.closest('.tst-inner-tab');
+      if (!b) return;
+      innerTab = b.dataset.inner;
+      pendingFocus = innerTab;
+      renderPanel();
+    });
+
     box.addEventListener('input', e => {
       const el = e.target;
+      if (el === srcArea) {
+        sourceText = el.value;
+        autoGrow(el);
+        return;
+      }
       if (el.matches('input[data-label]')) {
         headers[+el.dataset.label] = el.value;
       } else if (el.matches('input[data-series]')) {
@@ -572,9 +649,6 @@ module.exports = async (tp, type) => {
 
     overlay.appendChild(box);
     document.body.appendChild(overlay);
-    render();
-    if (SCATTER) focusPoint(0, 'x');
-    else if (SINGLE) focusValue(0);
-    else focusCell(0, 0);
+    renderPanel();
   });
 };

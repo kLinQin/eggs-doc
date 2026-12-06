@@ -14,17 +14,34 @@ module.exports = async (tp) => {
     const GT = String.fromCharCode(62);
 
     let state = { tipe: 'note', judul: '', isi: '' };
+    let innerTab = 'konten';
+    let sourceText = '';
+    let pendingFocus = 'judul';
 
     let styleEl = document.getElementById('templater-callout-style');
     if (!styleEl) {
       styleEl = document.createElement('style');
       styleEl.id = 'templater-callout-style';
-      styleEl.textContent = '.templater-callout { display: flex; flex-direction: column; gap: 10px; } '
-        + '.templater-callout .tco-label { font-size: 12px; color: var(--text-muted); margin-bottom: 4px; } '
-        + '.templater-callout .tco-input { width: 100%; box-sizing: border-box; padding: 8px 10px; background: var(--background-secondary); border: 1px solid var(--background-modifier-border); color: var(--text-normal); border-radius: 6px; font-size: 13px; outline: none; } '
-        + '.templater-callout .tco-input:focus { border-color: var(--interactive-accent); } '
-        + '.templater-callout .tco-area { min-height: 90px; resize: vertical; font-family: var(--font-monospace); line-height: 1.5; } '
-        + '.templater-callout .tco-select-wrap { position: relative; } .templater-callout select.tco-input { appearance: none; -webkit-appearance: none; width: 100%; min-height: 44px; padding: 10px 40px 10px 12px; background: var(--background-secondary); border: 1px solid var(--background-modifier-border); color: var(--text-normal); border-radius: 6px; font-size: 13px; line-height: normal; outline: none; cursor: pointer; } .templater-callout select.tco-input:hover { border-color: var(--background-modifier-border-hover); } .templater-callout select.tco-input:focus { border-color: var(--interactive-accent); } .tco-arrow { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); pointer-events: none; width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid var(--text-muted); }';
+      styleEl.textContent = '.templater-callout { font-family: inherit; display: flex; flex-direction: column; min-height: 0; flex: 1; } '
+        + '.tst-field { margin-bottom: 12px; } '
+        + '.tst-label { display: block; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 5px; } '
+        + '.tst-input { width: 100%; box-sizing: border-box; padding: 8px 10px; background: var(--background-secondary); border: 1px solid transparent; color: var(--text-normal); border-radius: 0; font-size: 13px; outline: none; transition: border-color .15s; } '
+        + '.tst-input:hover { border-color: var(--background-modifier-border); } '
+        + '.tst-input:focus { border-color: var(--interactive-accent); } '
+        + '.tst-textarea { resize: none; overflow: hidden; font-family: inherit; line-height: 1.5; } '
+        + '.tst-select-wrap { position: relative; } '
+        + 'select.tst-input { appearance: none; -webkit-appearance: none; cursor: pointer; padding-right: 28px; } '
+        + '.tst-arrow { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); pointer-events: none; width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid var(--text-muted); } '
+        + '.tst-inner-tabs { display: flex; border-bottom: 1px solid var(--background-modifier-border); margin-bottom: 12px; } '
+        + '.tst-inner-tab { border: none; background: transparent; color: var(--text-muted); font-size: 12px; font-weight: 600; padding: 6px 12px; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; transition: color .15s, border-color .15s; } '
+        + '.tst-inner-tab:hover { color: var(--text-normal); } '
+        + '.tst-inner-tab.active { color: var(--interactive-accent); border-bottom-color: var(--interactive-accent); } '
+        + '.tst-body { flex: 1; overflow-y: auto; min-height: 0; scrollbar-width: none; } '
+        + '.tst-body::-webkit-scrollbar { display: none; } '
+        + '.tst-foot { display: flex; gap: 12px; justify-content: flex-end; margin-top: 16px; } '
+        + '.tst-btn { padding: 7px 14px; border-radius: 0; cursor: pointer; font-size: 13px; border: 1px solid var(--background-modifier-border); background: var(--background-secondary); color: var(--text-normal); transition: filter .15s; } '
+        + '.tst-btn:hover { filter: brightness(1.08); } '
+        + '.tst-btn-primary { background: var(--interactive-accent); border-color: var(--interactive-accent); color: var(--text-on-accent); }';
       document.head.appendChild(styleEl);
     }
 
@@ -42,29 +59,39 @@ module.exports = async (tp) => {
     const box = document.createElement('div');
     Object.assign(box.style, {
       background: 'var(--background-primary)', color: 'var(--text-normal)',
-      borderRadius: '8px', padding: '16px',
-      width: '520px', maxWidth: '92vw', maxHeight: '80vh',
-      display: 'flex', flexDirection: 'column',
+      borderRadius: '0', padding: '16px 18px',
+      width: '680px', maxWidth: '92vw', maxHeight: '84vh',
+      display: 'flex', flexDirection: 'column'
     });
     box.addEventListener('mousedown', e => e.stopPropagation());
 
     const title = document.createElement('div');
     title.textContent = 'Buat Callout';
-    Object.assign(title.style, { fontSize: '15px', fontWeight: '600', marginBottom: '12px' });
+    Object.assign(title.style, { fontSize: '14px', fontWeight: '600', marginBottom: '4px' });
     box.appendChild(title);
 
+    const sub = document.createElement('div');
+    sub.textContent = 'Satu callout · Konten & Sumber bebas markdown';
+    Object.assign(sub.style, { fontSize: '12px', color: 'var(--text-muted)', marginBottom: '14px' });
+    box.appendChild(sub);
+
+    const wrap = document.createElement('div');
+    wrap.className = 'templater-callout';
+
     const form = document.createElement('div');
-    form.className = 'templater-callout';
-    box.appendChild(form);
+    Object.assign(form.style, {
+      display: 'flex', flexDirection: 'column', minHeight: '0', flex: '1'
+    });
 
     const fieldTipe = document.createElement('div');
-    const labelTipe = document.createElement('div');
-    labelTipe.className = 'tco-label';
+    fieldTipe.className = 'tst-field';
+    const labelTipe = document.createElement('label');
+    labelTipe.className = 'tst-label';
     labelTipe.textContent = 'Tipe';
     const selWrap = document.createElement('div');
-    selWrap.className = 'tco-select-wrap';
+    selWrap.className = 'tst-select-wrap';
     const sel = document.createElement('select');
-    sel.className = 'tco-input';
+    sel.className = 'tst-input';
     TIPE.forEach(([name, val]) => {
       const opt = document.createElement('option');
       opt.value = val;
@@ -72,58 +99,92 @@ module.exports = async (tp) => {
       sel.appendChild(opt);
     });
     sel.value = state.tipe;
-    sel.addEventListener('change', () => { state.tipe = sel.value; });
     const arrow = document.createElement('span');
-    arrow.className = 'tco-arrow';
+    arrow.className = 'tst-arrow';
     selWrap.append(sel, arrow);
     fieldTipe.append(labelTipe, selWrap);
 
     const fieldJudul = document.createElement('div');
-    const labelJudul = document.createElement('div');
-    labelJudul.className = 'tco-label';
+    fieldJudul.className = 'tst-field';
+    const labelJudul = document.createElement('label');
+    labelJudul.className = 'tst-label';
     labelJudul.textContent = 'Judul (opsional)';
     const inpJudul = document.createElement('input');
-    inpJudul.className = 'tco-input';
+    inpJudul.className = 'tst-input';
+    inpJudul.type = 'text';
     inpJudul.placeholder = 'Contoh: Catatan Penting';
     inpJudul.value = state.judul;
-    inpJudul.addEventListener('input', () => { state.judul = inpJudul.value; });
+    inpJudul.dataset.judul = '1';
     fieldJudul.append(labelJudul, inpJudul);
 
-    const fieldIsi = document.createElement('div');
-    const labelIsi = document.createElement('div');
-    labelIsi.className = 'tco-label';
-    labelIsi.textContent = 'Isi';
-    const areaIsi = document.createElement('textarea');
-    areaIsi.className = 'tco-input tco-area';
-    areaIsi.placeholder = 'Tulis isi callout di sini...';
-    areaIsi.value = state.isi;
-    areaIsi.addEventListener('input', () => { state.isi = areaIsi.value; });
-    fieldIsi.append(labelIsi, areaIsi);
+    const innerTabs = document.createElement('div');
+    innerTabs.className = 'tst-inner-tabs';
+    [['konten', 'Konten'], ['sumber', 'Sumber']].forEach(([k, label]) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'tst-inner-tab' + (innerTab === k ? ' active' : '');
+      b.dataset.inner = k;
+      b.textContent = label;
+      innerTabs.appendChild(b);
+    });
 
-    form.append(fieldTipe, fieldJudul, fieldIsi);
+    const fBody = document.createElement('div');
+    fBody.className = 'tst-body';
+    const ta = document.createElement('textarea');
+    ta.className = 'tst-input tst-textarea';
+    if (innerTab === 'konten') {
+      ta.value = state.isi;
+      ta.dataset.isi = '1';
+      ta.placeholder = 'Tulis isi callout di sini…';
+    } else {
+      ta.value = sourceText;
+      ta.dataset.sumber = '1';
+      ta.placeholder = 'Tempel teks sumber di sini…';
+    }
+    fBody.appendChild(ta);
+
+    form.append(fieldTipe, fieldJudul, innerTabs, fBody);
+    wrap.appendChild(form);
+    box.appendChild(wrap);
 
     const foot = document.createElement('div');
-    Object.assign(foot.style, {
-      display: 'flex', gap: '8px', marginTop: '16px', justifyContent: 'flex-end'
-    });
+    foot.className = 'tst-foot';
     const cancelBtn = document.createElement('button');
+    cancelBtn.className = 'tst-btn';
     cancelBtn.type = 'button';
     cancelBtn.textContent = 'Batal';
-    Object.assign(cancelBtn.style, {
-      padding: '6px 12px', borderRadius: '6px', cursor: 'pointer', fontSize: '13px',
-      border: '1px solid var(--background-modifier-border)',
-      background: 'var(--background-secondary)', color: 'var(--text-normal)'
-    });
     const okBtn = document.createElement('button');
+    okBtn.className = 'tst-btn tst-btn-primary';
     okBtn.type = 'button';
     okBtn.textContent = 'Buat Callout';
-    Object.assign(okBtn.style, {
-      padding: '6px 12px', borderRadius: '6px', cursor: 'pointer', fontSize: '13px',
-      border: '1px solid var(--background-modifier-border)',
-      background: 'var(--interactive-accent)', color: 'var(--text-on-accent)'
-    });
     foot.append(cancelBtn, okBtn);
     box.appendChild(foot);
+
+    function autoGrow(el) {
+      el.style.height = 'auto';
+      el.style.height = el.scrollHeight + 'px';
+    }
+
+    function renderBody() {
+      const cur = innerTab === 'konten' ? state.isi : sourceText;
+      ta.value = cur;
+      if (innerTab === 'konten') {
+        ta.dataset.isi = '1';
+        delete ta.dataset.sumber;
+        ta.placeholder = 'Tulis isi callout di sini…';
+      } else {
+        ta.dataset.sumber = '1';
+        delete ta.dataset.isi;
+        ta.placeholder = 'Tempel teks sumber di sini…';
+      }
+      innerTabs.querySelectorAll('.tst-inner-tab').forEach(b => {
+        b.classList.toggle('active', b.dataset.inner === innerTab);
+      });
+      autoGrow(ta);
+      if (pendingFocus === 'judul') inpJudul.focus();
+      else ta.focus();
+      pendingFocus = null;
+    }
 
     function submit() {
       let md = '> [' + BANG + state.tipe + ']';
@@ -145,6 +206,31 @@ module.exports = async (tp) => {
       if (e.key === 'Escape') close(null);
     }
 
+    innerTabs.addEventListener('click', e => {
+      const b = e.target.closest('.tst-inner-tab');
+      if (!b) return;
+      innerTab = b.dataset.inner;
+      pendingFocus = innerTab;
+      renderBody();
+    });
+
+    box.addEventListener('input', e => {
+      const el = e.target;
+      if (el.matches('[data-sumber]')) {
+        sourceText = el.value;
+        autoGrow(el);
+      } else if (el.matches('[data-judul]')) {
+        state.judul = el.value;
+      } else if (el.matches('[data-isi]')) {
+        state.isi = el.value;
+        autoGrow(el);
+      }
+    });
+
+    box.addEventListener('change', e => {
+      if (e.target === sel) state.tipe = sel.value;
+    });
+
     cancelBtn.addEventListener('click', () => close(null));
     okBtn.addEventListener('click', submit);
     overlay.addEventListener('mousedown', () => close(null));
@@ -152,6 +238,6 @@ module.exports = async (tp) => {
 
     overlay.appendChild(box);
     document.body.appendChild(overlay);
-    inpJudul.focus();
+    renderBody();
   });
 };

@@ -2,9 +2,24 @@ module.exports = async (tp) => {
   return new Promise((resolve) => {
     const ASTERISK = String.fromCharCode(42);
 
-    let state = {
-      text: ''
-    };
+    let state = { text: '' };
+
+    let styleEl = document.getElementById('templater-bold-style');
+    if (!styleEl) {
+      styleEl = document.createElement('style');
+      styleEl.id = 'templater-bold-style';
+      styleEl.textContent = '.templater-bold { font-family: inherit; display: flex; flex-direction: column; } '
+        + '.tst-field { margin-bottom: 12px; } '
+        + '.tst-label { display: block; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 5px; } '
+        + '.tst-input { width: 100%; box-sizing: border-box; padding: 8px 10px; background: var(--background-secondary); border: 1px solid transparent; color: var(--text-normal); border-radius: 0; font-size: 13px; outline: none; transition: border-color .15s; } '
+        + '.tst-input:hover { border-color: var(--background-modifier-border); } '
+        + '.tst-input:focus { border-color: var(--interactive-accent); } '
+        + '.tst-foot { display: flex; gap: 12px; justify-content: flex-end; margin-top: 16px; } '
+        + '.tst-btn { padding: 7px 14px; border-radius: 0; cursor: pointer; font-size: 13px; border: 1px solid var(--background-modifier-border); background: var(--background-secondary); color: var(--text-normal); transition: filter .15s; } '
+        + '.tst-btn:hover { filter: brightness(1.08); } '
+        + '.tst-btn-primary { background: var(--interactive-accent); border-color: var(--interactive-accent); color: var(--text-on-accent); }';
+      document.head.appendChild(styleEl);
+    }
 
     const lama = document.getElementById('templater-bold-modal');
     if (lama) lama.remove();
@@ -20,78 +35,60 @@ module.exports = async (tp) => {
     const box = document.createElement('div');
     Object.assign(box.style, {
       background: 'var(--background-primary)', color: 'var(--text-normal)',
-      borderRadius: '8px', padding: '16px',
+      borderRadius: '0', padding: '16px 18px',
       width: '520px', maxWidth: '92vw',
-      display: 'flex', flexDirection: 'column',
+      display: 'flex', flexDirection: 'column'
     });
-
-    box.addEventListener('mousedown', function (event) {
-      event.stopPropagation();
-    });
+    box.addEventListener('mousedown', e => e.stopPropagation());
 
     const title = document.createElement('div');
     title.textContent = 'Buat Bold Text';
-    Object.assign(title.style, {
-      fontSize: '15px', fontWeight: '600', marginBottom: '12px'
-    });
+    Object.assign(title.style, { fontSize: '14px', fontWeight: '600', marginBottom: '4px' });
     box.appendChild(title);
 
+    const sub = document.createElement('div');
+    sub.textContent = 'Teks sederhana yang akan dibold';
+    Object.assign(sub.style, { fontSize: '12px', color: 'var(--text-muted)', marginBottom: '14px' });
+    box.appendChild(sub);
+
     const form = document.createElement('div');
-    Object.assign(form.style, {
-      display: 'flex', flexDirection: 'column', gap: '10px'
-    });
+    form.className = 'templater-bold';
     box.appendChild(form);
 
-    const label = document.createElement('div');
+    const field = document.createElement('div');
+    field.className = 'tst-field';
+    const label = document.createElement('label');
+    label.className = 'tst-label';
     label.textContent = 'Teks';
-    Object.assign(label.style, {
-      fontSize: '12px', color: 'var(--text-muted)', marginBottom: '4px'
-    });
-
     const input = document.createElement('input');
+    input.className = 'tst-input';
+    input.type = 'text';
     input.placeholder = 'Tulis teks yang ingin dibold';
-    Object.assign(input.style, {
-      width: '100%', boxSizing: 'border-box',
-      padding: '8px 10px',
-      background: 'var(--background-secondary)',
-      border: '1px solid var(--background-modifier-border)',
-      color: 'var(--text-normal)',
-      borderRadius: '6px', fontSize: '13px', outline: 'none'
-    });
-
-    input.addEventListener('input', function () {
-      state.text = input.value;
-    });
+    input.value = state.text;
+    input.dataset.teks = '1';
+    field.append(label, input);
+    form.appendChild(field);
 
     const foot = document.createElement('div');
-    Object.assign(foot.style, {
-      display: 'flex', gap: '8px', marginTop: '16px', justifyContent: 'flex-end'
-    });
-
+    foot.className = 'tst-foot';
     const cancelBtn = document.createElement('button');
+    cancelBtn.className = 'tst-btn';
     cancelBtn.type = 'button';
     cancelBtn.textContent = 'Batal';
-    Object.assign(cancelBtn.style, {
-      padding: '6px 12px', borderRadius: '6px', cursor: 'pointer',
-      fontSize: '13px',
-      border: '1px solid var(--background-modifier-border)',
-      background: 'var(--background-secondary)',
-      color: 'var(--text-normal)'
-    });
-
     const createBtn = document.createElement('button');
+    createBtn.className = 'tst-btn tst-btn-primary';
     createBtn.type = 'button';
     createBtn.textContent = 'Buat Bold';
-    Object.assign(createBtn.style, {
-      padding: '6px 12px', borderRadius: '6px', cursor: 'pointer',
-      fontSize: '13px',
-      border: '1px solid var(--background-modifier-border)',
-      background: 'var(--interactive-accent)',
-      color: 'var(--text-on-accent)'
-    });
-
     foot.append(cancelBtn, createBtn);
     box.appendChild(foot);
+
+    function submit() {
+      if (!state.text.trim()) {
+        input.focus();
+        return;
+      }
+      close(ASTERISK + ASTERISK + state.text.trim() + ASTERISK + ASTERISK);
+    }
 
     function close(result) {
       document.removeEventListener('keydown', onKey);
@@ -99,30 +96,26 @@ module.exports = async (tp) => {
       resolve(result);
     }
 
-    function onKey(event) {
-      if (event.key === 'Escape') close(null);
+    function onKey(e) {
+      if (e.key === 'Escape') close(null);
     }
 
-    cancelBtn.addEventListener('click', function () {
-      close(null);
+    box.addEventListener('input', e => {
+      if (e.target.matches('[data-teks]')) state.text = e.target.value;
     });
 
-    overlay.addEventListener('mousedown', function () {
-      close(null);
+    box.addEventListener('keydown', e => {
+      if (e.key === 'Enter' && e.target.matches('input[data-teks]')) {
+        e.preventDefault();
+        submit();
+      }
     });
 
+    cancelBtn.addEventListener('click', () => close(null));
+    createBtn.addEventListener('click', submit);
+    overlay.addEventListener('mousedown', () => close(null));
     document.addEventListener('keydown', onKey);
 
-    createBtn.addEventListener('click', function () {
-      if (!state.text.trim()) {
-        input.focus();
-        return;
-      }
-
-      close(ASTERISK + ASTERISK + state.text.trim() + ASTERISK + ASTERISK);
-    });
-
-    form.append(label, input);
     overlay.appendChild(box);
     document.body.appendChild(overlay);
     input.focus();

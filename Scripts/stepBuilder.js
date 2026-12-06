@@ -1,25 +1,44 @@
 module.exports = async (tp) => {
   return new Promise((resolve) => {
-    let headers = ['Judul', 'Isi', 'Poin 1'];
-    let rows = [['', '', '']];
-
     const NL = String.fromCharCode(10);
+    let steps = [{ judul: '', konten: '' }];
+    let active = 0;
+    let innerTab = 'konten';
+    let sourceText = '';
+    let pendingFocus = 'judul';
 
     let styleEl = document.getElementById('templater-step-style');
     if (!styleEl) {
       styleEl = document.createElement('style');
       styleEl.id = 'templater-step-style';
-      styleEl.textContent = '.templater-step table { border-collapse: collapse; width: 100%; min-width: 460px; } '
-        + '.templater-step th, .templater-step td { border: 1px solid var(--background-modifier-border); padding: 3px; text-align: left; } '
-        + '.templater-step th { background: var(--background-secondary); } '
-        + '.templater-step .tst-input { width: 100%; box-sizing: border-box; padding: 6px 8px; background: var(--background-secondary); border: 1px solid transparent; color: var(--text-normal); border-radius: 4px; font-size: 13px; outline: none; } '
-        + '.templater-step .tst-input:hover { border-color: var(--background-modifier-border); } '
-        + '.templater-step .tst-input:focus { border-color: var(--interactive-accent); } '
-        + '.templater-step .tst-del { width: 20px; height: 20px; line-height: 1; padding: 0; border: none; border-radius: 4px; background: transparent; color: var(--text-muted); cursor: pointer; font-size: 13px; } '
-        + '.templater-step .tst-del:hover { color: var(--text-error); background: var(--background-modifier-hover); } '
-        + '.templater-step .tst-plus { font-size: 18px; color: var(--text-accent); } '
-        + '.templater-step .tst-addcol { width: 28px; text-align: center; } '
-        + '.templater-step .tst-rowadd td { text-align: left; padding: 6px; }';
+      styleEl.textContent = '.templater-step { font-family: inherit; display: flex; flex-direction: column; min-height: 0; flex: 1; } '
+        + '.tst-tabs { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; } '
+        + '.tst-tab { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--background-modifier-border); background: var(--background-secondary); color: var(--text-normal); border-radius: 0; padding: 5px 10px 5px 6px; font-size: 12.5px; cursor: pointer; transition: background .15s, border-color .15s, color .15s; } '
+        + '.tst-tab:hover { border-color: var(--interactive-accent); } '
+        + '.tst-tab.active { background: var(--interactive-accent); border-color: var(--interactive-accent); color: var(--text-on-accent); } '
+        + '.tst-tab-num { width: 18px; height: 18px; border-radius: 0; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; background: rgba(128,128,128,.25); } '
+        + '.tst-tab.active .tst-tab-num { background: rgba(255,255,255,.25); } '
+        + '.tst-tab-title { max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } '
+        + '.tst-tab-x { border: none; background: transparent; color: inherit; opacity: .55; cursor: pointer; font-size: 13px; line-height: 1; padding: 0; border-radius: 0; width: 16px; height: 16px; display: flex; align-items: center; justify-content: center; } '
+        + '.tst-tab-x:hover { opacity: 1; background: rgba(0,0,0,.12); } '
+        + '.tst-plus { width: 26px; height: 26px; border-radius: 0; border: 1px dashed var(--background-modifier-border); background: transparent; color: var(--text-muted); cursor: pointer; font-size: 16px; display: flex; align-items: center; justify-content: center; transition: color .15s, border-color .15s; } '
+        + '.tst-plus:hover { color: var(--interactive-accent); border-color: var(--interactive-accent); } '
+        + '.tst-field { margin-bottom: 12px; } '
+        + '.tst-label { display: block; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 5px; } '
+        + '.tst-input { width: 100%; box-sizing: border-box; padding: 8px 10px; background: var(--background-secondary); border: 1px solid transparent; color: var(--text-normal); border-radius: 0; font-size: 13px; outline: none; transition: border-color .15s; } '
+        + '.tst-input:hover { border-color: var(--background-modifier-border); } '
+        + '.tst-input:focus { border-color: var(--interactive-accent); } '
+        + '.tst-textarea { resize: none; overflow: hidden; font-family: inherit; line-height: 1.5; } '
+        + '.tst-inner-tabs { display: flex; border-bottom: 1px solid var(--background-modifier-border); margin-bottom: 12px; } '
+        + '.tst-inner-tab { border: none; background: transparent; color: var(--text-muted); font-size: 12px; font-weight: 600; padding: 6px 12px; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; transition: color .15s, border-color .15s; } '
+        + '.tst-inner-tab:hover { color: var(--text-normal); } '
+        + '.tst-inner-tab.active { color: var(--interactive-accent); border-bottom-color: var(--interactive-accent); } '
+        + '.tst-body { flex: 1; overflow-y: auto; min-height: 0; scrollbar-width: none; } '
+        + '.tst-body::-webkit-scrollbar { display: none; } '
+        + '.tst-foot { display: flex; gap: 12px; justify-content: flex-end; margin-top: 16px; } '
+        + '.tst-btn { padding: 7px 14px; border-radius: 0; cursor: pointer; font-size: 13px; border: 1px solid var(--background-modifier-border); background: var(--background-secondary); color: var(--text-normal); transition: filter .15s; } '
+        + '.tst-btn:hover { filter: brightness(1.08); } '
+        + '.tst-btn-primary { background: var(--interactive-accent); border-color: var(--interactive-accent); color: var(--text-on-accent); }';
       document.head.appendChild(styleEl);
     }
 
@@ -37,205 +56,189 @@ module.exports = async (tp) => {
     const box = document.createElement('div');
     Object.assign(box.style, {
       background: 'var(--background-primary)', color: 'var(--text-normal)',
-      borderRadius: '8px', padding: '16px',
-      width: '720px', maxWidth: '92vw', maxHeight: '80vh',
-      display: 'flex', flexDirection: 'column',
+      borderRadius: '0', padding: '16px 18px',
+      width: '680px', maxWidth: '92vw', maxHeight: '84vh',
+      display: 'flex', flexDirection: 'column'
     });
     box.addEventListener('mousedown', e => e.stopPropagation());
 
     const title = document.createElement('div');
     title.textContent = 'Buat Step';
-    Object.assign(title.style, { fontSize: '15px', fontWeight: '600', marginBottom: '12px' });
+    Object.assign(title.style, { fontSize: '14px', fontWeight: '600', marginBottom: '4px' });
     box.appendChild(title);
 
-    const hint = document.createElement('div');
-    hint.textContent = 'Kolom 1 = Judul, kolom 2 = Isi, kolom 3+ = Poin. + kolom untuk tambah poin, + baris untuk tambah step.';
-    Object.assign(hint.style, { fontSize: '12px', color: 'var(--text-muted)', marginBottom: '10px' });
-    box.appendChild(hint);
+    const sub = document.createElement('div');
+    sub.textContent = 'Satu tab per step · Konten & Sumber bebas markdown';
+    Object.assign(sub.style, { fontSize: '12px', color: 'var(--text-muted)', marginBottom: '14px' });
+    box.appendChild(sub);
 
     const wrap = document.createElement('div');
     wrap.className = 'templater-step';
-    Object.assign(wrap.style, {
-      overflow: 'auto', maxHeight: '52vh',
-      border: '1px solid var(--background-modifier-border)', borderRadius: '6px'
+
+    const tabsEl = document.createElement('div');
+    tabsEl.className = 'tst-tabs';
+    const editorEl = document.createElement('div');
+    Object.assign(editorEl.style, {
+      display: 'flex', flexDirection: 'column', minHeight: '0', flex: '1'
     });
-    const table = document.createElement('table');
-    wrap.appendChild(table);
+
+    wrap.append(tabsEl, editorEl);
     box.appendChild(wrap);
 
-    function makeBtn(label, kind) {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.textContent = label;
-      Object.assign(b.style, {
-        padding: '6px 12px', borderRadius: '6px', cursor: 'pointer',
-        fontSize: '13px',
-        border: '1px solid var(--background-modifier-border)',
-        background: kind === 'primary' ? 'var(--interactive-accent)' : 'var(--background-secondary)',
-        color: kind === 'primary' ? 'var(--text-on-accent)' : 'var(--text-normal)'
-      });
-      return b;
-    }
-
-    function makeIconBtn(label, titleText, extra) {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.textContent = label;
-      b.title = titleText;
-      b.className = 'tst-del' + (extra ? ' ' + extra : '');
-      return b;
-    }
-
     const foot = document.createElement('div');
-    Object.assign(foot.style, {
-      display: 'flex', gap: '8px', marginTop: '12px', justifyContent: 'flex-end'
-    });
-    const cancelBtn = makeBtn('Batal');
-    const okBtn = makeBtn('Buat Step', 'primary');
+    foot.className = 'tst-foot';
+    const cancelBtn = document.createElement('button');
+    cancelBtn.className = 'tst-btn';
+    cancelBtn.type = 'button';
+    cancelBtn.textContent = 'Batal';
+    const okBtn = document.createElement('button');
+    okBtn.className = 'tst-btn tst-btn-primary';
+    okBtn.type = 'button';
+    okBtn.textContent = 'Buat Step';
     foot.append(cancelBtn, okBtn);
     box.appendChild(foot);
 
+    function autoGrow(el) {
+      el.style.height = 'auto';
+      el.style.height = el.scrollHeight + 'px';
+    }
+
+    function tabTitle(i) {
+      const t = (steps[i].judul || '').trim();
+      return t ? t.slice(0, 28) : 'Step ' + (i + 1);
+    }
+
+    function renderTabs() {
+      tabsEl.innerHTML = '';
+      steps.forEach((s, i) => {
+        const tb = document.createElement('button');
+        tb.type = 'button';
+        tb.className = 'tst-tab' + (i === active ? ' active' : '');
+        tb.dataset.index = String(i);
+
+        const num = document.createElement('span');
+        num.className = 'tst-tab-num';
+        num.textContent = String(i + 1);
+
+        const ttl = document.createElement('span');
+        ttl.className = 'tst-tab-title';
+        ttl.textContent = tabTitle(i);
+
+        tb.append(num, ttl);
+
+        if (steps.length > 1) {
+          const x = document.createElement('span');
+          x.className = 'tst-tab-x';
+          x.textContent = '×';
+          x.title = 'Hapus step ' + (i + 1);
+          tb.appendChild(x);
+        }
+
+        tabsEl.appendChild(tb);
+      });
+
+      const plus = document.createElement('button');
+      plus.type = 'button';
+      plus.className = 'tst-plus';
+      plus.textContent = '+';
+      plus.title = 'Tambah step';
+      tabsEl.appendChild(plus);
+    }
+
+    function renderEditor() {
+      editorEl.innerHTML = '';
+
+      const fJudul = document.createElement('div');
+      fJudul.className = 'tst-field';
+      const lJudul = document.createElement('label');
+      lJudul.className = 'tst-label';
+      lJudul.textContent = 'Judul';
+      const iJudul = document.createElement('input');
+      iJudul.className = 'tst-input';
+      iJudul.type = 'text';
+      iJudul.value = steps[active].judul;
+      iJudul.dataset.judul = '1';
+      iJudul.placeholder = 'Judul step…';
+      fJudul.append(lJudul, iJudul);
+
+      const innerTabs = document.createElement('div');
+      innerTabs.className = 'tst-inner-tabs';
+      [['konten', 'Konten'], ['sumber', 'Sumber']].forEach(([k, label]) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'tst-inner-tab' + (innerTab === k ? ' active' : '');
+        b.dataset.inner = k;
+        b.textContent = label;
+        innerTabs.appendChild(b);
+      });
+
+      const fBody = document.createElement('div');
+      fBody.className = 'tst-body';
+      const ta = document.createElement('textarea');
+      ta.className = 'tst-input tst-textarea';
+      if (innerTab === 'konten') {
+        ta.value = steps[active].konten;
+        ta.dataset.konten = '1';
+        ta.placeholder = 'Markdown bebas: callout, tabel, dll…';
+      } else {
+        ta.value = sourceText;
+        ta.dataset.sumber = '1';
+        ta.placeholder = 'Tempel teks sumber di sini…';
+      }
+      fBody.appendChild(ta);
+
+      editorEl.append(fJudul, innerTabs, fBody);
+
+      autoGrow(ta);
+      if (pendingFocus === 'judul') iJudul.focus();
+      else ta.focus();
+      pendingFocus = null;
+    }
+
     function render() {
-      table.innerHTML = '';
-      const colCount = headers.length;
-
-      const thead = document.createElement('thead');
-      const headRow = document.createElement('tr');
-
-      headers.forEach((h, j) => {
-        const th = document.createElement('th');
-        Object.assign(th.style, { position: 'relative', minWidth: '100px' });
-        const input = document.createElement('input');
-        input.className = 'tst-input';
-        input.value = h;
-        input.placeholder = 'Kolom ' + (j + 1);
-        input.dataset.header = String(j);
-        Object.assign(input.style, { paddingRight: '24px' });
-        const del = makeIconBtn('×', 'Hapus kolom ' + (j + 1));
-        Object.assign(del.style, { position: 'absolute', top: '4px', right: '4px' });
-        del.addEventListener('click', () => removeColumn(j));
-        th.appendChild(input);
-        th.appendChild(del);
-        headRow.appendChild(th);
-      });
-
-      const plusTh = document.createElement('th');
-      plusTh.className = 'tst-addcol';
-      const plusCol = makeIconBtn('+', 'Tambah kolom (poin) di kanan', 'tst-plus');
-      plusCol.addEventListener('click', addColumn);
-      plusTh.appendChild(plusCol);
-      headRow.appendChild(plusTh);
-      thead.appendChild(headRow);
-      table.appendChild(thead);
-
-      const tbody = document.createElement('tbody');
-      rows.forEach((row, i) => {
-        const tr = document.createElement('tr');
-
-        row.forEach((val, j) => {
-          const td = document.createElement('td');
-          const input = document.createElement('input');
-          input.className = 'tst-input';
-          input.value = val;
-          input.placeholder = '...';
-          input.dataset.row = String(i);
-          input.dataset.col = String(j);
-          td.appendChild(input);
-          tr.appendChild(td);
-        });
-
-        const tdDel = document.createElement('td');
-        tdDel.className = 'tst-addcol';
-        const delRow = makeIconBtn('×', 'Hapus baris ' + (i + 1));
-        delRow.addEventListener('click', () => removeRow(i));
-        tdDel.appendChild(delRow);
-        tr.appendChild(tdDel);
-
-        tbody.appendChild(tr);
-      });
-
-      const trAdd = document.createElement('tr');
-      trAdd.className = 'tst-rowadd';
-      const tdAdd = document.createElement('td');
-      tdAdd.colSpan = colCount + 2;
-      const addRowBtn = makeBtn('+ Tambah baris (step)');
-      addRowBtn.addEventListener('click', addRow);
-      tdAdd.appendChild(addRowBtn);
-      trAdd.appendChild(tdAdd);
-      tbody.appendChild(trAdd);
-
-      table.appendChild(tbody);
+      renderTabs();
+      renderEditor();
     }
 
-    function focusCell(i, j) {
-      const el = table.querySelector('tbody tr:nth-child(' + (i + 1) + ') input[data-col="' + j + '"]');
-      if (el) { el.focus(); el.select(); }
-    }
-
-    function focusHeader(j) {
-      const el = table.querySelector('input[data-header="' + j + '"]');
-      if (el) { el.focus(); el.select(); }
-    }
-
-    function addColumn() {
-      headers.push('');
-      rows.forEach(r => r.push(''));
-      render();
-      focusHeader(headers.length - 1);
-    }
-
-    function removeColumn(j) {
-      if (headers.length <= 2) return;
-      headers.splice(j, 1);
-      rows.forEach(r => r.splice(j, 1));
+    function addStep() {
+      steps.push({ judul: '', konten: '' });
+      active = steps.length - 1;
+      pendingFocus = 'judul';
       render();
     }
 
-    function addRow() {
-      rows.push(headers.map(() => ''));
-      render();
-      focusCell(rows.length - 1, 0);
-    }
-
-    function removeRow(i) {
-      if (rows.length <= 1) return;
-      rows.splice(i, 1);
+    function removeStep(i) {
+      if (steps.length <= 1) return;
+      steps.splice(i, 1);
+      if (active >= steps.length) active = steps.length - 1;
+      else if (active > i) active--;
+      pendingFocus = 'judul';
       render();
     }
 
     function submit() {
-      const hs = [];
-      table.querySelectorAll('input[data-header]').forEach(el => hs.push(el.value.trim()));
-
-      const steps = [];
-      table.querySelectorAll('tbody tr:not(.tst-rowadd)').forEach(tr => {
-        const cells = [];
-        tr.querySelectorAll('input[data-row]').forEach(el => cells.push(el.value.trim()));
-        const judul = cells[0] || '';
-        const isi = (cells[1] || '').trim();
-        const poin = cells.slice(2).map(v => v.trim()).filter(Boolean);
-        if (!judul && !isi && !poin.length) return;
-        steps.push({ judul, isi, poin });
+      const out = [];
+      steps.forEach(s => {
+        const judul = (s.judul || '').trim();
+        const konten = s.konten.replace(/^\n+|\n+$/g, '');
+        if (!judul && !konten) return;
+        out.push({ judul, konten });
       });
 
-      if (!steps.length) {
+      if (!out.length) {
         okBtn.textContent = 'Minimal 1 step';
         setTimeout(() => { okBtn.textContent = 'Buat Step'; }, 1500);
         return;
       }
 
-      let hasil = '<ol class="steps">';
-      for (const s of steps) {
-        hasil += NL + '  <li>' + NL + '    <strong>' + s.judul + '</strong>';
-        if (s.isi) hasil += '<br>' + NL + '    ' + s.isi;
-        if (s.poin.length) {
-          hasil += NL + '    <ul>';
-          for (const pt of s.poin) hasil += NL + '      <li>' + pt + '</li>';
-          hasil += NL + '    </ul>';
-        }
-        hasil += NL + '  </li>';
+      let hasil = '```steps';
+      for (const s of out) {
+        hasil += NL + '+ ' + s.judul;
+        const lines = s.konten ? s.konten.split('\n') : [''];
+        hasil += NL + '+ ' + lines[0];
+        for (let k = 1; k < lines.length; k++) hasil += NL + lines[k];
       }
-      hasil += NL + '</ol>';
+      hasil += NL + '```';
       close(hasil);
     }
 
@@ -249,25 +252,51 @@ module.exports = async (tp) => {
       if (e.key === 'Escape') close(null);
     }
 
+    tabsEl.addEventListener('click', e => {
+      if (e.target.closest('.tst-plus')) {
+        addStep();
+        return;
+      }
+      const x = e.target.closest('.tst-tab-x');
+      const tb = e.target.closest('.tst-tab');
+      if (!tb) return;
+      const i = +tb.dataset.index;
+      if (x) {
+        removeStep(i);
+      } else if (i !== active) {
+        active = i;
+        pendingFocus = 'judul';
+        render();
+      }
+    });
+
+    editorEl.addEventListener('click', e => {
+      const b = e.target.closest('.tst-inner-tab');
+      if (!b) return;
+      innerTab = b.dataset.inner;
+      pendingFocus = innerTab;
+      renderEditor();
+    });
+
     box.addEventListener('input', e => {
       const el = e.target;
-      if (el.matches('input[data-header]')) {
-        headers[+el.dataset.header] = el.value;
-      } else if (el.matches('input[data-row]')) {
-        rows[+el.dataset.row][+el.dataset.col] = el.value;
+      if (el.matches('[data-sumber]')) {
+        sourceText = el.value;
+        autoGrow(el);
+      } else if (el.matches('[data-judul]')) {
+        steps[active].judul = el.value;
+        const tb = tabsEl.querySelector('.tst-tab.active .tst-tab-title');
+        if (tb) tb.textContent = tabTitle(active);
+      } else if (el.matches('[data-konten]')) {
+        steps[active].konten = el.value;
+        autoGrow(el);
       }
     });
 
     box.addEventListener('keydown', e => {
-      if (e.key === 'Enter' && !e.shiftKey && e.target.matches('input[data-row]')) {
+      if (e.key === 'Enter' && e.target.matches('input[data-judul]')) {
         e.preventDefault();
-        const i = +e.target.dataset.row;
-        const j = +e.target.dataset.col;
-        if (i === rows.length - 1) {
-          addRow();
-        } else {
-          focusCell(i + 1, j);
-        }
+        addStep();
       }
     });
 
@@ -279,6 +308,5 @@ module.exports = async (tp) => {
     overlay.appendChild(box);
     document.body.appendChild(overlay);
     render();
-    focusCell(0, 0);
   });
 };

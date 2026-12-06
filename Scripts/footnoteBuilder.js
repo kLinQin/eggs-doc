@@ -1,7 +1,10 @@
 module.exports = async (tp) => {
   return new Promise((resolve) => {
-    let headers = ['Nomor', 'Isi'];
-    let rows = [['1', '']];
+    let fns = [{ nomor: '', konten: '' }];
+    let active = 0;
+    let innerTab = 'konten';
+    let sourceText = '';
+    let pendingFocus = 'nomor';
 
     const NL = String.fromCharCode(10);
 
@@ -9,17 +12,34 @@ module.exports = async (tp) => {
     if (!styleEl) {
       styleEl = document.createElement('style');
       styleEl.id = 'templater-fn-style';
-      styleEl.textContent = '.templater-fn table { border-collapse: collapse; width: 100%; min-width: 420px; } '
-        + '.templater-fn th, .templater-fn td { border: 1px solid var(--background-modifier-border); padding: 3px; text-align: left; } '
-        + '.templater-fn th { background: var(--background-secondary); } '
-        + '.templater-fn .tfn-input { width: 100%; box-sizing: border-box; padding: 6px 8px; background: var(--background-secondary); border: 1px solid transparent; color: var(--text-normal); border-radius: 4px; font-size: 13px; outline: none; } '
-        + '.templater-fn .tfn-input:hover { border-color: var(--background-modifier-border); } '
-        + '.templater-fn .tfn-input:focus { border-color: var(--interactive-accent); } '
-        + '.templater-fn .tfn-del { width: 20px; height: 20px; line-height: 1; padding: 0; border: none; border-radius: 4px; background: transparent; color: var(--text-muted); cursor: pointer; font-size: 13px; } '
-        + '.templater-fn .tfn-del:hover { color: var(--text-error); background: var(--background-modifier-hover); } '
-        + '.templater-fn .tfn-num { width: 80px; } '
-        + '.templater-fn .tfn-delcell { width: 32px; text-align: center; } '
-        + '.templater-fn .tfn-rowadd td { text-align: left; padding: 6px; }';
+      styleEl.textContent = '.templater-fn { font-family: inherit; display: flex; flex-direction: column; min-height: 0; flex: 1; } '
+        + '.tst-tabs { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; } '
+        + '.tst-tab { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--background-modifier-border); background: var(--background-secondary); color: var(--text-normal); border-radius: 0; padding: 5px 10px 5px 6px; font-size: 12.5px; cursor: pointer; transition: background .15s, border-color .15s, color .15s; } '
+        + '.tst-tab:hover { border-color: var(--interactive-accent); } '
+        + '.tst-tab.active { background: var(--interactive-accent); border-color: var(--interactive-accent); color: var(--text-on-accent); } '
+        + '.tst-tab-num { width: 18px; height: 18px; border-radius: 0; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; background: rgba(128,128,128,.25); } '
+        + '.tst-tab.active .tst-tab-num { background: rgba(255,255,255,.25); } '
+        + '.tst-tab-title { max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } '
+        + '.tst-tab-x { border: none; background: transparent; color: inherit; opacity: .55; cursor: pointer; font-size: 13px; line-height: 1; padding: 0; border-radius: 0; width: 16px; height: 16px; display: flex; align-items: center; justify-content: center; } '
+        + '.tst-tab-x:hover { opacity: 1; background: rgba(0,0,0,.12); } '
+        + '.tst-plus { width: 26px; height: 26px; border-radius: 0; border: 1px dashed var(--background-modifier-border); background: transparent; color: var(--text-muted); cursor: pointer; font-size: 16px; display: flex; align-items: center; justify-content: center; transition: color .15s, border-color .15s; } '
+        + '.tst-plus:hover { color: var(--interactive-accent); border-color: var(--interactive-accent); } '
+        + '.tst-field { margin-bottom: 12px; } '
+        + '.tst-label { display: block; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 5px; } '
+        + '.tst-input { width: 100%; box-sizing: border-box; padding: 8px 10px; background: var(--background-secondary); border: 1px solid transparent; color: var(--text-normal); border-radius: 0; font-size: 13px; outline: none; transition: border-color .15s; } '
+        + '.tst-input:hover { border-color: var(--background-modifier-border); } '
+        + '.tst-input:focus { border-color: var(--interactive-accent); } '
+        + '.tst-textarea { resize: none; overflow: hidden; font-family: inherit; line-height: 1.5; } '
+        + '.tst-inner-tabs { display: flex; border-bottom: 1px solid var(--background-modifier-border); margin-bottom: 12px; } '
+        + '.tst-inner-tab { border: none; background: transparent; color: var(--text-muted); font-size: 12px; font-weight: 600; padding: 6px 12px; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; transition: color .15s, border-color .15s; } '
+        + '.tst-inner-tab:hover { color: var(--text-normal); } '
+        + '.tst-inner-tab.active { color: var(--interactive-accent); border-bottom-color: var(--interactive-accent); } '
+        + '.tst-body { flex: 1; overflow-y: auto; min-height: 0; scrollbar-width: none; } '
+        + '.tst-body::-webkit-scrollbar { display: none; } '
+        + '.tst-foot { display: flex; gap: 12px; justify-content: flex-end; margin-top: 16px; } '
+        + '.tst-btn { padding: 7px 14px; border-radius: 0; cursor: pointer; font-size: 13px; border: 1px solid var(--background-modifier-border); background: var(--background-secondary); color: var(--text-normal); transition: filter .15s; } '
+        + '.tst-btn:hover { filter: brightness(1.08); } '
+        + '.tst-btn-primary { background: var(--interactive-accent); border-color: var(--interactive-accent); color: var(--text-on-accent); }';
       document.head.appendChild(styleEl);
     }
 
@@ -37,171 +57,192 @@ module.exports = async (tp) => {
     const box = document.createElement('div');
     Object.assign(box.style, {
       background: 'var(--background-primary)', color: 'var(--text-normal)',
-      borderRadius: '8px', padding: '16px',
-      width: '640px', maxWidth: '92vw', maxHeight: '80vh',
-      display: 'flex', flexDirection: 'column',
+      borderRadius: '0', padding: '16px 18px',
+      width: '680px', maxWidth: '92vw', maxHeight: '84vh',
+      display: 'flex', flexDirection: 'column'
     });
     box.addEventListener('mousedown', e => e.stopPropagation());
 
     const title = document.createElement('div');
     title.textContent = 'Buat Footnote';
-    Object.assign(title.style, { fontSize: '15px', fontWeight: '600', marginBottom: '12px' });
+    Object.assign(title.style, { fontSize: '14px', fontWeight: '600', marginBottom: '4px' });
     box.appendChild(title);
+
+    const sub = document.createElement('div');
+    sub.textContent = 'Satu tab per footnote · Konten & Sumber bebas markdown';
+    Object.assign(sub.style, { fontSize: '12px', color: 'var(--text-muted)', marginBottom: '14px' });
+    box.appendChild(sub);
 
     const wrap = document.createElement('div');
     wrap.className = 'templater-fn';
-    Object.assign(wrap.style, {
-      overflow: 'auto', maxHeight: '52vh',
-      border: '1px solid var(--background-modifier-border)', borderRadius: '6px'
+
+    const tabsEl = document.createElement('div');
+    tabsEl.className = 'tst-tabs';
+    const editorEl = document.createElement('div');
+    Object.assign(editorEl.style, {
+      display: 'flex', flexDirection: 'column', minHeight: '0', flex: '1'
     });
-    const table = document.createElement('table');
-    wrap.appendChild(table);
+
+    wrap.append(tabsEl, editorEl);
     box.appendChild(wrap);
 
-    function makeBtn(label, kind) {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.textContent = label;
-      Object.assign(b.style, {
-        padding: '6px 12px', borderRadius: '6px', cursor: 'pointer',
-        fontSize: '13px',
-        border: '1px solid var(--background-modifier-border)',
-        background: kind === 'primary' ? 'var(--interactive-accent)' : 'var(--background-secondary)',
-        color: kind === 'primary' ? 'var(--text-on-accent)' : 'var(--text-normal)'
-      });
-      return b;
-    }
-
-    function makeIconBtn(label, titleText) {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.textContent = label;
-      b.title = titleText;
-      b.className = 'tfn-del';
-      return b;
-    }
-
     const foot = document.createElement('div');
-    Object.assign(foot.style, {
-      display: 'flex', gap: '8px', marginTop: '12px', justifyContent: 'flex-end'
-    });
-    const cancelBtn = makeBtn('Batal');
-    const okBtn = makeBtn('Buat Footnote', 'primary');
+    foot.className = 'tst-foot';
+    const cancelBtn = document.createElement('button');
+    cancelBtn.className = 'tst-btn';
+    cancelBtn.type = 'button';
+    cancelBtn.textContent = 'Batal';
+    const okBtn = document.createElement('button');
+    okBtn.className = 'tst-btn tst-btn-primary';
+    okBtn.type = 'button';
+    okBtn.textContent = 'Buat Footnote';
     foot.append(cancelBtn, okBtn);
     box.appendChild(foot);
 
+    function autoGrow(el) {
+      el.style.height = 'auto';
+      el.style.height = el.scrollHeight + 'px';
+    }
+
     function nextNumber() {
       let max = 0;
-      for (const r of rows) {
-        const n = parseInt(r[0], 10);
+      for (const f of fns) {
+        const n = parseInt(f.nomor, 10);
         if (!Number.isNaN(n) && n > max) max = n;
       }
       return max + 1;
     }
 
+    function tabTitle(i) {
+      const n = (fns[i].nomor || '').trim();
+      return n ? 'FN ' + n : 'FN ' + (i + 1);
+    }
+
+    function renderTabs() {
+      tabsEl.innerHTML = '';
+      fns.forEach((s, i) => {
+        const tb = document.createElement('button');
+        tb.type = 'button';
+        tb.className = 'tst-tab' + (i === active ? ' active' : '');
+        tb.dataset.index = String(i);
+
+        const num = document.createElement('span');
+        num.className = 'tst-tab-num';
+        num.textContent = 'N';
+
+        const ttl = document.createElement('span');
+        ttl.className = 'tst-tab-title';
+        ttl.textContent = tabTitle(i);
+
+        tb.append(num, ttl);
+
+        if (fns.length > 1) {
+          const x = document.createElement('span');
+          x.className = 'tst-tab-x';
+          x.textContent = '×';
+          x.title = 'Hapus footnote ' + (i + 1);
+          tb.appendChild(x);
+        }
+
+        tabsEl.appendChild(tb);
+      });
+
+      const plus = document.createElement('button');
+      plus.type = 'button';
+      plus.className = 'tst-plus';
+      plus.textContent = '+';
+      plus.title = 'Tambah footnote';
+      tabsEl.appendChild(plus);
+    }
+
+    function renderEditor() {
+      editorEl.innerHTML = '';
+
+      const fNomor = document.createElement('div');
+      fNomor.className = 'tst-field';
+      const lNomor = document.createElement('label');
+      lNomor.className = 'tst-label';
+      lNomor.textContent = 'Nomor (opsional)';
+      const iNomor = document.createElement('input');
+      iNomor.className = 'tst-input';
+      iNomor.type = 'text';
+      iNomor.value = fns[active].nomor;
+      iNomor.dataset.nomor = '1';
+      iNomor.placeholder = 'cth: 1 (kosong = otomatis)';
+      fNomor.append(lNomor, iNomor);
+
+      const innerTabs = document.createElement('div');
+      innerTabs.className = 'tst-inner-tabs';
+      [['konten', 'Konten'], ['sumber', 'Sumber']].forEach(([k, label]) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'tst-inner-tab' + (innerTab === k ? ' active' : '');
+        b.dataset.inner = k;
+        b.textContent = label;
+        innerTabs.appendChild(b);
+      });
+
+      const fBody = document.createElement('div');
+      fBody.className = 'tst-body';
+      const ta = document.createElement('textarea');
+      ta.className = 'tst-input tst-textarea';
+      if (innerTab === 'konten') {
+        ta.value = fns[active].konten;
+        ta.dataset.konten = '1';
+        ta.placeholder = 'Isi footnote…';
+      } else {
+        ta.value = sourceText;
+        ta.dataset.sumber = '1';
+        ta.placeholder = 'Tempel teks sumber di sini…';
+      }
+      fBody.appendChild(ta);
+
+      editorEl.append(fNomor, innerTabs, fBody);
+
+      autoGrow(ta);
+      if (pendingFocus === 'nomor') iNomor.focus();
+      else ta.focus();
+      pendingFocus = null;
+    }
+
     function render() {
-      table.innerHTML = '';
-
-      const thead = document.createElement('thead');
-      const headRow = document.createElement('tr');
-
-      headers.forEach((h, j) => {
-        const th = document.createElement('th');
-        if (j === 0) th.className = 'tfn-num';
-        const input = document.createElement('input');
-        input.className = 'tfn-input';
-        input.value = h;
-        input.placeholder = 'Kolom ' + (j + 1);
-        input.dataset.header = String(j);
-        th.appendChild(input);
-        headRow.appendChild(th);
-      });
-
-      const thDel = document.createElement('th');
-      thDel.className = 'tfn-delcell';
-      headRow.appendChild(thDel);
-      thead.appendChild(headRow);
-      table.appendChild(thead);
-
-      const tbody = document.createElement('tbody');
-      rows.forEach((row, i) => {
-        const tr = document.createElement('tr');
-
-        row.forEach((val, j) => {
-          const td = document.createElement('td');
-          const input = document.createElement('input');
-          input.className = 'tfn-input';
-          input.value = val;
-          input.placeholder = j === 0 ? '1' : 'Isi footnote...';
-          input.dataset.row = String(i);
-          input.dataset.col = String(j);
-          td.appendChild(input);
-          tr.appendChild(td);
-        });
-
-        const tdDel = document.createElement('td');
-        tdDel.className = 'tfn-delcell';
-        const delRow = makeIconBtn('×', 'Hapus footnote ' + (i + 1));
-        delRow.addEventListener('click', () => removeRow(i));
-        tdDel.appendChild(delRow);
-        tr.appendChild(tdDel);
-
-        tbody.appendChild(tr);
-      });
-
-      const trAdd = document.createElement('tr');
-      trAdd.className = 'tfn-rowadd';
-      const tdAdd = document.createElement('td');
-      tdAdd.colSpan = headers.length + 1;
-      const addRowBtn = makeBtn('+ Tambah footnote');
-      addRowBtn.addEventListener('click', addRow);
-      tdAdd.appendChild(addRowBtn);
-      trAdd.appendChild(tdAdd);
-      tbody.appendChild(trAdd);
-
-      table.appendChild(tbody);
+      renderTabs();
+      renderEditor();
     }
 
-    function focusCell(i, j) {
-      const el = table.querySelector('tbody tr:nth-child(' + (i + 1) + ') input[data-col="' + j + '"]');
-      if (el) { el.focus(); el.select(); }
-    }
-
-    function addRow() {
-      rows.push([String(nextNumber()), '']);
+    function addFn() {
+      fns.push({ nomor: String(nextNumber()), konten: '' });
+      active = fns.length - 1;
+      pendingFocus = 'nomor';
       render();
-      focusCell(rows.length - 1, 1);
     }
 
-    function removeRow(i) {
-      if (rows.length <= 1) return;
-      rows.splice(i, 1);
+    function removeFn(i) {
+      if (fns.length <= 1) return;
+      fns.splice(i, 1);
+      if (active >= fns.length) active = fns.length - 1;
+      else if (active > i) active--;
+      pendingFocus = 'nomor';
       render();
     }
 
     function submit() {
-      const fns = [];
-      table.querySelectorAll('tbody tr:not(.tfn-rowadd)').forEach(tr => {
-        const cells = [];
-        tr.querySelectorAll('input[data-row]').forEach(el => cells.push(el.value.trim()));
-        const nomor = cells[0] || '';
-        const isi = (cells[1] || '').trim();
-        if (!isi) return;
-        fns.push({ nomor, isi });
+      const out = [];
+      fns.forEach((f, idx) => {
+        const konten = f.konten.replace(/^\n+|\n+$/g, '');
+        if (!konten) return;
+        let n = parseInt(f.nomor, 10);
+        if (Number.isNaN(n) || n < 1) n = idx + 1;
+        out.push('[^' + n + ']: ' + konten);
       });
 
-      if (!fns.length) {
+      if (!out.length) {
         okBtn.textContent = 'Isi minimal 1 footnote';
         setTimeout(() => { okBtn.textContent = 'Buat Footnote'; }, 1500);
         return;
       }
 
-      const lines = fns.map(f => {
-        let n = parseInt(f.nomor, 10);
-        if (Number.isNaN(n) || n < 1) n = 1;
-        return '[^' + n + ']: ' + f.isi;
-      });
-      close(lines.join(NL));
+      close(out.join(NL));
     }
 
     function close(result) {
@@ -214,25 +255,51 @@ module.exports = async (tp) => {
       if (e.key === 'Escape') close(null);
     }
 
+    tabsEl.addEventListener('click', e => {
+      if (e.target.closest('.tst-plus')) {
+        addFn();
+        return;
+      }
+      const x = e.target.closest('.tst-tab-x');
+      const tb = e.target.closest('.tst-tab');
+      if (!tb) return;
+      const i = +tb.dataset.index;
+      if (x) {
+        removeFn(i);
+      } else if (i !== active) {
+        active = i;
+        pendingFocus = 'nomor';
+        render();
+      }
+    });
+
+    editorEl.addEventListener('click', e => {
+      const b = e.target.closest('.tst-inner-tab');
+      if (!b) return;
+      innerTab = b.dataset.inner;
+      pendingFocus = innerTab;
+      renderEditor();
+    });
+
     box.addEventListener('input', e => {
       const el = e.target;
-      if (el.matches('input[data-header]')) {
-        headers[+el.dataset.header] = el.value;
-      } else if (el.matches('input[data-row]')) {
-        rows[+el.dataset.row][+el.dataset.col] = el.value;
+      if (el.matches('[data-sumber]')) {
+        sourceText = el.value;
+        autoGrow(el);
+      } else if (el.matches('[data-nomor]')) {
+        fns[active].nomor = el.value;
+        const tb = tabsEl.querySelector('.tst-tab.active .tst-tab-title');
+        if (tb) tb.textContent = tabTitle(active);
+      } else if (el.matches('[data-konten]')) {
+        fns[active].konten = el.value;
+        autoGrow(el);
       }
     });
 
     box.addEventListener('keydown', e => {
-      if (e.key === 'Enter' && !e.shiftKey && e.target.matches('input[data-row]')) {
+      if (e.key === 'Enter' && e.target.matches('input[data-nomor]')) {
         e.preventDefault();
-        const i = +e.target.dataset.row;
-        const j = +e.target.dataset.col;
-        if (i === rows.length - 1) {
-          addRow();
-        } else {
-          focusCell(i + 1, j);
-        }
+        addFn();
       }
     });
 
@@ -244,6 +311,5 @@ module.exports = async (tp) => {
     overlay.appendChild(box);
     document.body.appendChild(overlay);
     render();
-    focusCell(0, 1);
   });
 };

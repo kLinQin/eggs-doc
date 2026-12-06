@@ -7,17 +7,30 @@ module.exports = async (tp) => {
     if (!styleEl) {
       styleEl = document.createElement('style');
       styleEl.id = 'templater-task-style';
-      styleEl.textContent = '.templater-task table { border-collapse: collapse; width: 100%; min-width: 420px; } '
-        + '.templater-task th, .templater-task td { border: 1px solid var(--background-modifier-border); padding: 3px; text-align: left; } '
-        + '.templater-task th { background: var(--background-secondary); } '
-        + '.templater-task .ttsk-check { width: 44px; text-align: center; } '
-        + '.templater-task .ttsk-input { width: 100%; box-sizing: border-box; padding: 6px 8px; background: var(--background-secondary); border: 1px solid transparent; color: var(--text-normal); border-radius: 4px; font-size: 13px; outline: none; } '
-        + '.templater-task .ttsk-input:hover { border-color: var(--background-modifier-border); } '
-        + '.templater-task .ttsk-input:focus { border-color: var(--interactive-accent); } '
-        + '.templater-task .ttsk-del { width: 20px; height: 20px; line-height: 1; padding: 0; border: none; border-radius: 4px; background: transparent; color: var(--text-muted); cursor: pointer; font-size: 13px; } '
-        + '.templater-task .ttsk-del:hover { color: var(--text-error); background: var(--background-modifier-hover); } '
-        + '.templater-task .ttsk-delcell { width: 32px; text-align: center; } '
-        + '.templater-task .ttsk-rowadd td { text-align: left; padding: 6px; }';
+      styleEl.textContent = '.templater-task { font-family: inherit; display: flex; flex-direction: column; min-height: 0; flex: 1; } '
+        + '.tst-list-head { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; } '
+        + '.tst-list-head .tst-label-check { width: 34px; } '
+        + '.tst-list-head .tst-label-task { flex: 1; } '
+        + '.tst-label { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); } '
+        + '.tst-list { display: flex; flex-direction: column; gap: 8px; } '
+        + '.tst-row { display: flex; gap: 8px; align-items: center; } '
+        + '.tst-check { width: 18px; height: 18px; flex: none; appearance: none; -webkit-appearance: none; background: var(--background-secondary); border: 1px solid var(--background-modifier-border); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; } '
+        + '.tst-check:hover { border-color: var(--interactive-accent); } '
+        + '.tst-check:checked { background: var(--interactive-accent); border-color: var(--interactive-accent); } '
+        + '.tst-check:checked::after { content: ""; width: 10px; height: 10px; background: var(--text-on-accent); clip-path: polygon(14% 44%, 0 62%, 40% 100%, 100% 16%, 80% 0%, 38% 60%); } '
+        + '.tst-input { width: 100%; box-sizing: border-box; padding: 8px 10px; background: var(--background-secondary); border: 1px solid transparent; color: var(--text-normal); border-radius: 0; font-size: 13px; outline: none; transition: border-color .15s; } '
+        + '.tst-input:hover { border-color: var(--background-modifier-border); } '
+        + '.tst-input:focus { border-color: var(--interactive-accent); } '
+        + '.tst-row-del { width: 26px; height: 26px; flex: none; border: none; background: transparent; color: var(--text-muted); cursor: pointer; font-size: 15px; line-height: 1; border-radius: 0; } '
+        + '.tst-row-del:hover { color: var(--text-error); background: var(--background-modifier-hover); } '
+        + '.tst-addrow { align-self: flex-start; margin-top: 4px; padding: 6px 12px; border-radius: 0; cursor: pointer; font-size: 13px; border: 1px dashed var(--background-modifier-border); background: transparent; color: var(--text-muted); transition: color .15s, border-color .15s; } '
+        + '.tst-addrow:hover { color: var(--interactive-accent); border-color: var(--interactive-accent); } '
+        + '.tst-body { flex: 1; overflow-y: auto; min-height: 0; scrollbar-width: none; } '
+        + '.tst-body::-webkit-scrollbar { display: none; } '
+        + '.tst-foot { display: flex; gap: 12px; justify-content: flex-end; margin-top: 16px; } '
+        + '.tst-btn { padding: 7px 14px; border-radius: 0; cursor: pointer; font-size: 13px; border: 1px solid var(--background-modifier-border); background: var(--background-secondary); color: var(--text-normal); transition: filter .15s; } '
+        + '.tst-btn:hover { filter: brightness(1.08); } '
+        + '.tst-btn-primary { background: var(--interactive-accent); border-color: var(--interactive-accent); color: var(--text-on-accent); }';
       document.head.appendChild(styleEl);
     }
 
@@ -35,110 +48,98 @@ module.exports = async (tp) => {
     const box = document.createElement('div');
     Object.assign(box.style, {
       background: 'var(--background-primary)', color: 'var(--text-normal)',
-      borderRadius: '8px', padding: '16px',
-      width: '640px', maxWidth: '92vw', maxHeight: '80vh',
-      display: 'flex', flexDirection: 'column',
+      borderRadius: '0', padding: '16px 18px',
+      width: '680px', maxWidth: '92vw', maxHeight: '84vh',
+      display: 'flex', flexDirection: 'column'
     });
     box.addEventListener('mousedown', e => e.stopPropagation());
 
     const title = document.createElement('div');
     title.textContent = 'Buat Tasklist';
-    Object.assign(title.style, { fontSize: '15px', fontWeight: '600', marginBottom: '12px' });
+    Object.assign(title.style, { fontSize: '14px', fontWeight: '600', marginBottom: '4px' });
     box.appendChild(title);
+
+    const sub = document.createElement('div');
+    sub.textContent = 'Satu tugas per baris · centang untuk selesai';
+    Object.assign(sub.style, { fontSize: '12px', color: 'var(--text-muted)', marginBottom: '14px' });
+    box.appendChild(sub);
 
     const wrap = document.createElement('div');
     wrap.className = 'templater-task';
+
+    const listHead = document.createElement('div');
+    listHead.className = 'tst-list-head';
+    const lCheck = document.createElement('span');
+    lCheck.className = 'tst-label tst-label-check';
+    lCheck.textContent = 'Selesai';
+    const lTask = document.createElement('span');
+    lTask.className = 'tst-label tst-label-task';
+    lTask.textContent = 'Tugas';
+    listHead.append(lCheck, lTask);
+
+    const body = document.createElement('div');
+    body.className = 'tst-body';
+
+    const list = document.createElement('div');
+    list.className = 'tst-list';
+    body.appendChild(list);
+
+    wrap.append(listHead, body);
     box.appendChild(wrap);
 
-    const table = document.createElement('table');
-    const thead = document.createElement('thead');
-    const headRow = document.createElement('tr');
-
-    const thCheck = document.createElement('th');
-    thCheck.className = 'ttsk-check';
-    thCheck.textContent = 'Selesai';
-    const thText = document.createElement('th');
-    thText.textContent = 'Tugas';
-    const thDel = document.createElement('th');
-    thDel.className = 'ttsk-delcell';
-    headRow.appendChild(thCheck);
-    headRow.appendChild(thText);
-    headRow.appendChild(thDel);
-    thead.appendChild(headRow);
-    table.appendChild(thead);
-
-    const tbody = document.createElement('tbody');
-    table.appendChild(tbody);
-
-    wrap.appendChild(table);
-
-    function buildResult() {
-      const lines = [];
-      for (const r of rows) {
-        const teks = r.teks.trim();
-        if (!teks) continue;
-        lines.push('- [' + (r.status ? 'x' : ' ') + '] ' + teks);
-      }
-      return lines.join(NL);
-    }
+    const foot = document.createElement('div');
+    foot.className = 'tst-foot';
+    const cancelBtn = document.createElement('button');
+    cancelBtn.className = 'tst-btn';
+    cancelBtn.type = 'button';
+    cancelBtn.textContent = 'Batal';
+    const okBtn = document.createElement('button');
+    okBtn.className = 'tst-btn tst-btn-primary';
+    okBtn.type = 'button';
+    okBtn.textContent = 'Buat Tasklist';
+    foot.append(cancelBtn, okBtn);
+    box.appendChild(foot);
 
     function render() {
-      tbody.innerHTML = '';
+      list.innerHTML = '';
       rows.forEach((row, i) => {
-        const tr = document.createElement('tr');
+        const rowEl = document.createElement('div');
+        rowEl.className = 'tst-row';
 
-        const tdCheck = document.createElement('td');
-        tdCheck.className = 'ttsk-check';
         const cb = document.createElement('input');
         cb.type = 'checkbox';
+        cb.className = 'tst-check';
         cb.checked = row.status;
         cb.dataset.status = String(i);
-        tdCheck.appendChild(cb);
-        tr.appendChild(tdCheck);
+        cb.title = 'Tandai selesai';
 
-        const tdText = document.createElement('td');
         const input = document.createElement('input');
-        input.className = 'ttsk-input';
+        input.className = 'tst-input';
         input.value = row.teks;
         input.placeholder = 'Tugas ' + (i + 1);
         input.dataset.row = String(i);
-        tdText.appendChild(input);
-        tr.appendChild(tdText);
 
-        const tdDel = document.createElement('td');
-        tdDel.className = 'ttsk-delcell';
-        const delBtn = document.createElement('button');
-        delBtn.type = 'button';
-        delBtn.textContent = '×';
-        delBtn.title = 'Hapus tugas ' + (i + 1);
-        delBtn.className = 'ttsk-del';
-        delBtn.addEventListener('click', () => removeRow(i));
-        tdDel.appendChild(delBtn);
-        tr.appendChild(tdDel);
+        const del = document.createElement('button');
+        del.type = 'button';
+        del.className = 'tst-row-del';
+        del.textContent = '×';
+        del.title = 'Hapus tugas ' + (i + 1);
+        del.addEventListener('click', () => removeRow(i));
 
-        tbody.appendChild(tr);
+        rowEl.append(cb, input, del);
+        list.appendChild(rowEl);
       });
 
-      const trAdd = document.createElement('tr');
-      trAdd.className = 'ttsk-rowadd';
-      const tdAdd = document.createElement('td');
-      tdAdd.colSpan = 3;
       const addBtn = document.createElement('button');
       addBtn.type = 'button';
+      addBtn.className = 'tst-addrow';
       addBtn.textContent = '+ Tambah baris';
-      Object.assign(addBtn.style, {
-        padding: '6px 12px', borderRadius: '6px', cursor: 'pointer', fontSize: '13px',
-        border: '1px solid var(--background-modifier-border)',
-        background: 'var(--background-secondary)', color: 'var(--text-normal)'
-      });
       addBtn.addEventListener('click', addRow);
-      tdAdd.appendChild(addBtn);
-      trAdd.appendChild(tdAdd);
-      tbody.appendChild(trAdd);
+      list.appendChild(addBtn);
     }
 
     function focusCell(i) {
-      const el = table.querySelector('tbody tr:nth-child(' + (i + 1) + ') input[data-row]');
+      const el = list.querySelectorAll('.tst-input')[i];
       if (el) { el.focus(); el.select(); }
     }
 
@@ -154,37 +155,19 @@ module.exports = async (tp) => {
       render();
     }
 
-    function makeBtn(label, kind) {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.textContent = label;
-      Object.assign(b.style, {
-        padding: '6px 12px', borderRadius: '6px', cursor: 'pointer',
-        fontSize: '13px',
-        border: '1px solid var(--background-modifier-border)',
-        background: kind === 'primary' ? 'var(--interactive-accent)' : 'var(--background-secondary)',
-        color: kind === 'primary' ? 'var(--text-on-accent)' : 'var(--text-normal)'
-      });
-      return b;
-    }
-
-    const foot = document.createElement('div');
-    Object.assign(foot.style, {
-      display: 'flex', gap: '8px', marginTop: '12px', justifyContent: 'flex-end'
-    });
-    const cancelBtn = makeBtn('Batal');
-    const okBtn = makeBtn('Buat Tasklist', 'primary');
-    foot.append(cancelBtn, okBtn);
-    box.appendChild(foot);
-
     function submit() {
-      const r = buildResult();
-      if (!r) {
+      const lines = [];
+      for (const r of rows) {
+        const teks = r.teks.trim();
+        if (!teks) continue;
+        lines.push('- [' + (r.status ? 'x' : ' ') + '] ' + teks);
+      }
+      if (!lines.length) {
         okBtn.textContent = 'Isi minimal 1 tugas';
         setTimeout(() => { okBtn.textContent = 'Buat Tasklist'; }, 1500);
         return;
       }
-      close(r);
+      close(lines.join(NL));
     }
 
     function close(result) {

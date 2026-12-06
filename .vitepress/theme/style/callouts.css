@@ -68,7 +68,7 @@
   display: none;
 }
 .custom-block.details summary:hover {
-  background-color: var(--vp-c-bg-alt);
+  background-color: rgba(128, 128, 128, 0.08);
 }
 .custom-block.details summary::after {
   content: '';

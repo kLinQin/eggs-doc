@@ -174,7 +174,7 @@ div.tabs input:nth-of-type(5):checked ~ .tab-labels label:nth-of-type(5) {
   transform: rotate(45deg);
 }
 .vp-callout > summary.custom-block-title:hover {
-  background: var(--vp-c-bg-alt);
+  background: rgba(128, 128, 128, 0.08);
 }
 .vp-callout > .details-content {
   padding: 12px 16px 16px;
