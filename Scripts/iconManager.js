@@ -67,7 +67,7 @@ module.exports = async (tp) => {
     check: '<path d="M20 6 9 17l-5-5"/>',
   };
 
-  
+
 
   const COLORS = ['#d97757', '#5e9be1', '#46ac79', '#ffc21f', '#b278f2', '#d07a40', '#d23838', '#e0607f', '#23a7a0', '#6b7280', '#000000', '#ffffff'];
 
@@ -197,7 +197,6 @@ module.exports = async (tp) => {
       borderRadius: '8px', padding: '16px',
       width: '640px', maxWidth: '92vw', maxHeight: '82vh',
       display: 'flex', flexDirection: 'column',
-      boxShadow: '0 8px 24px rgba(0,0,0,0.3)'
     });
     box.addEventListener('mousedown', e => e.stopPropagation());
 

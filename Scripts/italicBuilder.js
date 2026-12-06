@@ -23,7 +23,6 @@ module.exports = async (tp) => {
       borderRadius: '8px', padding: '16px',
       width: '520px', maxWidth: '92vw',
       display: 'flex', flexDirection: 'column',
-      boxShadow: '0 8px 24px rgba(0,0,0,0.3)'
     });
 
     box.addEventListener('mousedown', function (event) {
@@ -63,26 +62,6 @@ module.exports = async (tp) => {
     input.addEventListener('input', function () {
       state.text = input.value;
     });
-
-    const preview = document.createElement('div');
-    Object.assign(preview.style, {
-      padding: '10px 12px',
-      background: 'var(--background-secondary)',
-      border: '1px solid var(--background-modifier-border)',
-      borderRadius: '6px',
-      fontSize: '13px',
-      fontFamily: 'var(--font-monospace)',
-      whiteSpace: 'pre-wrap',
-      color: 'var(--text-normal)'
-    });
-
-    function renderPreview() {
-      preview.textContent = state.text.trim()
-        ? ASTERISK + state.text.trim() + ASTERISK
-        : 'Pratinjau akan muncul di sini';
-    }
-
-    renderPreview();
 
     const foot = document.createElement('div');
     Object.assign(foot.style, {
@@ -143,7 +122,7 @@ module.exports = async (tp) => {
       close(ASTERISK + state.text.trim() + ASTERISK);
     });
 
-    form.append(label, input, preview);
+    form.append(label, input);
     overlay.appendChild(box);
     document.body.appendChild(overlay);
     input.focus();

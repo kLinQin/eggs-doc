@@ -13,8 +13,7 @@ module.exports = async (tp) => {
         + '.templater-ltx .tltx-mode { padding: 6px 14px; border-radius: 6px; cursor: pointer; font-size: 13px; border: 1px solid var(--background-modifier-border); background: var(--background-secondary); color: var(--text-normal); } '
         + '.templater-ltx .tltx-mode.active { background: var(--interactive-accent); color: var(--text-on-accent); border-color: var(--interactive-accent); } '
         + '.templater-ltx .tltx-area { width: 100%; box-sizing: border-box; padding: 10px; background: var(--background-secondary); border: 1px solid var(--background-modifier-border); color: var(--text-normal); border-radius: 6px; font-size: 14px; font-family: var(--font-monospace); outline: none; resize: vertical; min-height: 110px; } '
-        + '.templater-ltx .tltx-area:focus { border-color: var(--interactive-accent); } '
-        + '.templater-ltx .tltx-preview { margin-top: 10px; font-size: 12px; color: var(--text-muted); white-space: pre-wrap; background: var(--background-secondary); border: 1px dashed var(--background-modifier-border); border-radius: 6px; padding: 8px; }';
+        + '.templater-ltx .tltx-area:focus { border-color: var(--interactive-accent); }';
       document.head.appendChild(styleEl);
     }
 
@@ -35,7 +34,6 @@ module.exports = async (tp) => {
       borderRadius: '8px', padding: '16px',
       width: '640px', maxWidth: '92vw', maxHeight: '80vh',
       display: 'flex', flexDirection: 'column',
-      boxShadow: '0 8px 24px rgba(0,0,0,0.3)'
     });
     box.addEventListener('mousedown', e => e.stopPropagation());
 
@@ -65,14 +63,9 @@ module.exports = async (tp) => {
 
     const area = document.createElement('textarea');
     area.className = 'tltx-area';
-    area.addEventListener('input', updatePreview);
-
-    const preview = document.createElement('div');
-    preview.className = 'tltx-preview';
 
     wrap.appendChild(modesWrap);
     wrap.appendChild(area);
-    wrap.appendChild(preview);
 
     function setMode(m) {
       mode = m;
@@ -80,7 +73,6 @@ module.exports = async (tp) => {
         btnMap[k].className = 'tltx-mode' + (k === mode ? ' active' : '');
       });
       area.placeholder = mode === 'matrix' ? 'Isi matriks, contoh: a & b, c & d' : 'Formula LaTeX...';
-      updatePreview();
     }
 
     function buildResult() {
@@ -93,11 +85,6 @@ module.exports = async (tp) => {
       } else {
         return '$$' + NL + BS + 'begin{pmatrix}' + NL + latex + NL + BS + 'end{pmatrix}' + NL + '$$';
       }
-    }
-
-    function updatePreview() {
-      const r = buildResult();
-      preview.textContent = r ? 'Pratinjau:\n' + r : '';
     }
 
     function makeBtn(label, kind) {

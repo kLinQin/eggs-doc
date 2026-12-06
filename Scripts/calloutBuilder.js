@@ -24,7 +24,7 @@ module.exports = async (tp) => {
         + '.templater-callout .tco-input { width: 100%; box-sizing: border-box; padding: 8px 10px; background: var(--background-secondary); border: 1px solid var(--background-modifier-border); color: var(--text-normal); border-radius: 6px; font-size: 13px; outline: none; } '
         + '.templater-callout .tco-input:focus { border-color: var(--interactive-accent); } '
         + '.templater-callout .tco-area { min-height: 90px; resize: vertical; font-family: var(--font-monospace); line-height: 1.5; } '
-        + '.templater-callout .tco-select-wrap { position: relative; } .templater-callout select.tco-input { appearance: none; -webkit-appearance: none; width: 100%; min-height: 44px; padding: 10px 40px 10px 12px; background: var(--background-secondary); border: 1px solid var(--background-modifier-border); color: var(--text-normal); border-radius: 6px; font-size: 13px; line-height: normal; outline: none; cursor: pointer; } .templater-callout select.tco-input:hover { border-color: var(--background-modifier-border-hover); } .templater-callout select.tco-input:focus { border-color: var(--interactive-accent); } .tco-arrow { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); pointer-events: none; width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid var(--text-muted); } .templater-callout .tco-preview { background: var(--background-secondary); border: 1px solid var(--background-modifier-border); border-radius: 6px; padding: 10px 12px; font-family: var(--font-monospace); font-size: 13px; white-space: pre-wrap; color: var(--text-normal); max-height: 140px; overflow: auto; }';
+        + '.templater-callout .tco-select-wrap { position: relative; } .templater-callout select.tco-input { appearance: none; -webkit-appearance: none; width: 100%; min-height: 44px; padding: 10px 40px 10px 12px; background: var(--background-secondary); border: 1px solid var(--background-modifier-border); color: var(--text-normal); border-radius: 6px; font-size: 13px; line-height: normal; outline: none; cursor: pointer; } .templater-callout select.tco-input:hover { border-color: var(--background-modifier-border-hover); } .templater-callout select.tco-input:focus { border-color: var(--interactive-accent); } .tco-arrow { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); pointer-events: none; width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid var(--text-muted); }';
       document.head.appendChild(styleEl);
     }
 
@@ -45,7 +45,6 @@ module.exports = async (tp) => {
       borderRadius: '8px', padding: '16px',
       width: '520px', maxWidth: '92vw', maxHeight: '80vh',
       display: 'flex', flexDirection: 'column',
-      boxShadow: '0 8px 24px rgba(0,0,0,0.3)'
     });
     box.addEventListener('mousedown', e => e.stopPropagation());
 
@@ -73,7 +72,7 @@ module.exports = async (tp) => {
       sel.appendChild(opt);
     });
     sel.value = state.tipe;
-    sel.addEventListener('change', () => { state.tipe = sel.value; renderPreview(); });
+    sel.addEventListener('change', () => { state.tipe = sel.value; });
     const arrow = document.createElement('span');
     arrow.className = 'tco-arrow';
     selWrap.append(sel, arrow);
@@ -87,7 +86,7 @@ module.exports = async (tp) => {
     inpJudul.className = 'tco-input';
     inpJudul.placeholder = 'Contoh: Catatan Penting';
     inpJudul.value = state.judul;
-    inpJudul.addEventListener('input', () => { state.judul = inpJudul.value; renderPreview(); });
+    inpJudul.addEventListener('input', () => { state.judul = inpJudul.value; });
     fieldJudul.append(labelJudul, inpJudul);
 
     const fieldIsi = document.createElement('div');
@@ -98,28 +97,10 @@ module.exports = async (tp) => {
     areaIsi.className = 'tco-input tco-area';
     areaIsi.placeholder = 'Tulis isi callout di sini...';
     areaIsi.value = state.isi;
-    areaIsi.addEventListener('input', () => { state.isi = areaIsi.value; renderPreview(); });
+    areaIsi.addEventListener('input', () => { state.isi = areaIsi.value; });
     fieldIsi.append(labelIsi, areaIsi);
 
-    const fieldPrev = document.createElement('div');
-    const labelPrev = document.createElement('div');
-    labelPrev.className = 'tco-label';
-    labelPrev.textContent = 'Pratinjau';
-    const prev = document.createElement('div');
-    prev.className = 'tco-preview';
-    fieldPrev.append(labelPrev, prev);
-
-    form.append(fieldTipe, fieldJudul, fieldIsi, fieldPrev);
-
-    function renderPreview() {
-      let md = '> [' + BANG + state.tipe + ']';
-      if (state.judul.trim()) md += ' ' + state.judul.trim();
-      if (state.isi.trim()) {
-        const lines = state.isi.replace(/\r\n/g, NL).split(NL);
-        md += NL + lines.map(l => GT + ' ' + l).join(NL);
-      }
-      prev.textContent = md;
-    }
+    form.append(fieldTipe, fieldJudul, fieldIsi);
 
     const foot = document.createElement('div');
     Object.assign(foot.style, {
@@ -171,7 +152,6 @@ module.exports = async (tp) => {
 
     overlay.appendChild(box);
     document.body.appendChild(overlay);
-    renderPreview();
     inpJudul.focus();
   });
 };

@@ -32,8 +32,7 @@ module.exports = async (tp) => {
         + '.templater-mmd .tmmd-del { width: 20px; height: 20px; line-height: 1; padding: 0; border: none; border-radius: 4px; background: transparent; color: var(--text-muted); cursor: pointer; font-size: 13px; } '
         + '.templater-mmd .tmmd-del:hover { color: var(--text-error); background: var(--background-modifier-hover); } '
         + '.templater-mmd .tmmd-delcell { width: 32px; text-align: center; } '
-        + '.templater-mmd .tmmd-rowadd td { text-align: left; padding: 6px; } '
-        + '.templater-mmd .tmmd-preview { margin-top: 10px; font-size: 12px; color: var(--text-muted); white-space: pre-wrap; background: var(--background-secondary); border: 1px dashed var(--background-modifier-border); border-radius: 6px; padding: 8px; max-height: 160px; overflow: auto; }';
+        + '.templater-mmd .tmmd-rowadd td { text-align: left; padding: 6px; }';
       document.head.appendChild(styleEl);
     }
 
@@ -54,7 +53,6 @@ module.exports = async (tp) => {
       borderRadius: '8px', padding: '16px',
       width: '680px', maxWidth: '92vw', maxHeight: '80vh',
       display: 'flex', flexDirection: 'column',
-      boxShadow: '0 8px 24px rgba(0,0,0,0.3)'
     });
     box.addEventListener('mousedown', e => e.stopPropagation());
 
@@ -95,30 +93,20 @@ module.exports = async (tp) => {
     const tbody = document.createElement('tbody');
     table.appendChild(tbody);
 
-    const preview = document.createElement('div');
-    preview.className = 'tmmd-preview';
-
     wrap.appendChild(typesWrap);
     wrap.appendChild(table);
-    wrap.appendChild(preview);
 
     function setType(t) {
       tipe = t;
       Object.keys(btnMap).forEach(k => {
         btnMap[k].className = 'tmmd-type' + (k === tipe ? ' active' : '');
       });
-      updatePreview();
     }
 
     function buildResult() {
       const lines = rows.map(s => s.trim()).filter(Boolean);
       if (!lines.length) return '';
       return '```mermaid' + NL + tipe + NL + lines.join(NL) + NL + '```';
-    }
-
-    function updatePreview() {
-      const r = buildResult();
-      preview.textContent = r ? 'Pratinjau:\n' + r : '';
     }
 
     function render() {
@@ -230,7 +218,6 @@ module.exports = async (tp) => {
       const el = e.target;
       if (el.matches('input[data-row]')) {
         rows[+el.dataset.row] = el.value;
-        updatePreview();
       }
     });
 

@@ -65,7 +65,6 @@ module.exports = async (tp, type) => {
       borderRadius: '8px', padding: '16px',
       width: '760px', maxWidth: '92vw', maxHeight: '80vh',
       display: 'flex', flexDirection: 'column',
-      boxShadow: '0 8px 24px rgba(0,0,0,0.3)'
     });
     box.addEventListener('mousedown', e => e.stopPropagation());
 

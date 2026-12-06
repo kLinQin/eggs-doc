@@ -25,7 +25,6 @@ module.exports = async (tp) => {
       borderRadius: '8px', padding: '16px',
       width: '640px', maxWidth: '94vw',
       display: 'flex', flexDirection: 'column',
-      boxShadow: '0 8px 24px rgba(0,0,0,0.3)'
     });
 
     box.addEventListener('mousedown', function (event) {
@@ -133,30 +132,6 @@ module.exports = async (tp) => {
       state.code = textarea.value;
     });
 
-    const preview = document.createElement('div');
-    Object.assign(preview.style, {
-      marginTop: '10px',
-      padding: '10px 12px',
-      background: 'var(--background-secondary)',
-      border: '1px solid var(--background-modifier-border)',
-      borderRadius: '6px',
-      fontSize: '12px',
-      fontFamily: 'var(--font-monospace)',
-      whiteSpace: 'pre-wrap',
-      color: 'var(--text-normal)',
-      maxHeight: '160px',
-      overflow: 'auto'
-    });
-
-    function renderPreview() {
-      const code = state.code.trim();
-      preview.textContent = code
-        ? TICK + TICK + TICK + state.language + NL + code + NL + TICK + TICK + TICK
-        : 'Pratinjau akan muncul di sini';
-    }
-
-    renderPreview();
-
     const foot = document.createElement('div');
     Object.assign(foot.style, {
       display: 'flex', gap: '8px', marginTop: '16px', justifyContent: 'flex-end'
@@ -224,7 +199,7 @@ module.exports = async (tp) => {
     });
 
     form.append(select, languageInput);
-    box.append(label, textarea, preview);
+    box.append(label, textarea);
     overlay.appendChild(box);
     document.body.appendChild(overlay);
     textarea.focus();

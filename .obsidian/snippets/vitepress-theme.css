@@ -14,7 +14,7 @@
 .markdown-source-view.mod-cm6 td {
   border: 1px solid var(--background-modifier-border);
   padding: 8px 16px;
-  font-size: 23px;
+  font-size: 1.30rem;
 }
 .markdown-preview-view th,
 .markdown-source-view.mod-cm6 th {
@@ -83,7 +83,7 @@ body {
 .markdown-preview-view,
 .markdown-source-view.mod-cm6 {
   font-family: 'EB Garamond', Georgia, 'Times New Roman', serif;
-  font-size: 20px;
+  font-size: 1.30rem;
   line-height: 1.30;
 }
 
@@ -160,6 +160,6 @@ body {
 @media (max-width: 959px) {
   .markdown-preview-view,
   .markdown-source-view.mod-cm6 {
-    font-size: 1.20rem;
+    font-size: 1.150rem;
   }
 }
