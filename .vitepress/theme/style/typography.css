@@ -10,7 +10,7 @@
   --vp-font-size-h4: 24px;
   --vp-font-size-h5: 20px;
   --vp-font-size-h6: 16px;
-  --vp-font-size-body: 1.4375rem;
+  --vp-font-size-body: 1.30rem;
   --vp-font-size-body-small: 1rem;
   --vp-font-size-ui-small: 0.8125rem;
   --vp-font-size-ui-medium: 1rem;
@@ -295,6 +295,6 @@
 /* mobile-body-20 */
 @media (max-width: 959px) {
   :root {
-    --vp-font-size-body: 1.20rem;
+    --vp-font-size-body: 1.150rem;
   }
 }
