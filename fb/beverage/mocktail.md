@@ -138,24 +138,16 @@ A rum-free mojito: bright lime, fresh mint, and soda over crushed ice. This is t
 | Soda water | 100–120 ml |
 | Crushed ice | 150 g |
 
-<ol class="steps">
-  <li>
-    <strong>Muddle the mint</strong><br>
-    Lightly muddle the mint with lime juice and simple syrup in a highball glass.
-  </li>
-  <li>
-    <strong>Fill with crushed ice</strong><br>
-    Pack the glass with crushed ice.
-  </li>
-  <li>
-    <strong>Top with soda</strong><br>
-    Pour soda water over the ice and stir once or twice.
-  </li>
-  <li>
-    <strong>Garnish</strong><br>
-    Add a lime wheel and a mint sprig. Serve with a straw.
-  </li>
-</ol>
+```steps
++ Muddle the mint
++ Lightly muddle the mint with lime juice and simple syrup in a highball glass.
++ Fill with crushed ice
++ Pack the glass with crushed ice.
++ Top with soda
++ Pour soda water over the ice and stir once or twice.
++ Garnish
++ Add a lime wheel and a mint sprig. Serve with a straw.
+```
 
 > [!tip] Smack the mint
 > Slap a mint sprig between your palms before garnishing; this releases its oils and makes the aroma noticeably stronger.
@@ -177,24 +169,16 @@ A classic sweet, fizzy highball of ginger ale, grenadine, and a cherry. It was p
 | Maraschino cherry | 1 |
 | Ice | 150 g |
 
-<ol class="steps">
-  <li>
-    <strong>Fill the glass</strong><br>
-    Fill a highball glass with ice.
-  </li>
-  <li>
-    <strong>Add grenadine</strong><br>
-    Pour the grenadine over the ice.
-  </li>
-  <li>
-    <strong>Top with ginger ale</strong><br>
-    Add ginger ale and stir gently to create a gradient of color.
-  </li>
-  <li>
-    <strong>Garnish</strong><br>
-    Garnish with an orange slice and a maraschino cherry.
-  </li>
-</ol>
+```steps
++ Fill the glass
++ Fill a highball glass with ice.
++ Add grenadine
++ Pour the grenadine over the ice.
++ Top with ginger ale
++ Add ginger ale and stir gently to create a gradient of color.
++ Garnish
++ Garnish with an orange slice and a maraschino cherry.
+```
 
 > [!note]- Shirley Temple vs. Roy Rogers
 > 
@@ -213,24 +197,16 @@ The cola cousin of the Shirley Temple: sweet cola, grenadine, and a cherry, name
 | Maraschino cherry | 1 |
 | Ice | 150 g |
 
-<ol class="steps">
-  <li>
-    <strong>Fill the glass</strong><br>
-    Fill a glass with ice.
-  </li>
-  <li>
-    <strong>Add grenadine</strong><br>
-    Pour the grenadine over the ice.
-  </li>
-  <li>
-    <strong>Top with cola</strong><br>
-    Add cola and stir gently.
-  </li>
-  <li>
-    <strong>Garnish</strong><br>
-    Drop in a maraschino cherry.
-  </li>
-</ol>
+```steps
++ Fill the glass
++ Fill a glass with ice.
++ Add grenadine
++ Pour the grenadine over the ice.
++ Top with cola
++ Add cola and stir gently.
++ Garnish
++ Drop in a maraschino cherry.
+```
 
 > [!warning] Balance the sweetness
 > Cola is already very sweet. Use 10 ml of grenadine first, taste, then add more if needed, since grenadine can quickly make this drink cloying.
@@ -252,24 +228,16 @@ A savory tomato-based mocktail, modeled on the Bloody Mary. It is almost a cold 
 | Ice | 100 g |
 | Celery stick, for garnish | 1 |
 
-<ol class="steps">
-  <li>
-    <strong>Build the base</strong><br>
-    Fill a highball glass with ice.
-  </li>
-  <li>
-    <strong>Combine flavors</strong><br>
-    Add tomato juice, lemon juice, Worcestershire, hot sauce, celery salt, and pepper.
-  </li>
-  <li>
-    <strong>Stir</strong><br>
-    Stir well until evenly blended.
-  </li>
-  <li>
-    <strong>Garnish</strong><br>
-    Garnish with a celery stick and, optionally, a lemon wedge.
-  </li>
-</ol>
+```steps
++ Build the base
++ Fill a highball glass with ice.
++ Combine flavors
++ Add tomato juice, lemon juice, Worcestershire, hot sauce, celery salt, and pepper.
++ Stir
++ Stir well until evenly blended.
++ Garnish
++ Garnish with a celery stick and, optionally, a lemon wedge.
+```
 
 > [!warning] Check the Worcestershire
 > Traditional Worcestershire sauce contains anchovies (not vegetarian) and can contain trace alcohol. Use a vegan or alcohol-free brand if either matters to you.
@@ -291,24 +259,16 @@ A frozen, creamy blend of pineapple and coconut. It is the non-alcoholic version
 | Pineapple wedge, for garnish | 1 |
 | Maraschino cherry, optional | 1 |
 
-<ol class="steps">
-  <li>
-    <strong>Blend</strong><br>
-    Combine pineapple juice, coconut cream, and crushed ice in a blender.
-  </li>
-  <li>
-    <strong>Process</strong><br>
-    Blend until smooth and slushy, about 20–30 seconds.
-  </li>
-  <li>
-    <strong>Pour</strong><br>
-    Pour into a hurricane glass or tall glass.
-  </li>
-  <li>
-    <strong>Garnish</strong><br>
-    Garnish with a pineapple wedge and cherry.
-  </li>
-</ol>
+```steps
++ Blend
++ Combine pineapple juice, coconut cream, and crushed ice in a blender.
++ Process
++ Blend until smooth and slushy, about 20–30 seconds.
++ Pour
++ Pour into a hurricane glass or tall glass.
++ Garnish
++ Garnish with a pineapple wedge and cherry.
+```
 
 > [!tip] Coconut cream, not coconut milk
 > Coconut cream is thick and rich; coconut milk is thin and watery. Using milk will make a watery, less satisfying colada.
@@ -328,24 +288,16 @@ An intensely refreshing summer drink made from watermelon, lime, and mint. Water
 | Soda water, optional | 60–80 ml |
 | Ice | 150 g |
 
-<ol class="steps">
-  <li>
-    <strong>Puree the watermelon</strong><br>
-    Blend the watermelon until smooth, then strain if you prefer a clear juice.
-  </li>
-  <li>
-    <strong>Muddle mint</strong><br>
-    Lightly muddle the mint with lime juice in a glass.
-  </li>
-  <li>
-    <strong>Assemble</strong><br>
-    Add ice, watermelon puree, and a splash of soda if you want fizz.
-  </li>
-  <li>
-    <strong>Garnish</strong><br>
-    Stir gently and garnish with a mint sprig.
-  </li>
-</ol>
+```steps
++ Puree the watermelon
++ Blend the watermelon until smooth, then strain if you prefer a clear juice.
++ Muddle mint
++ Lightly muddle the mint with lime juice in a glass.
++ Assemble
++ Add ice, watermelon puree, and a splash of soda if you want fizz.
++ Garnish
++ Stir gently and garnish with a mint sprig.
+```
 
 > [!tip] Seasonal tip
 > Freeze watermelon chunks instead of using ice cubes, so the drink gets colder without being diluted.
@@ -365,24 +317,16 @@ A tart, herbaceous spritz built on blended berries, basil, lemon, and soda. Basi
 | Soda water | 120 ml |
 | Ice | 150 g |
 
-<ol class="steps">
-  <li>
-    <strong>Muddle</strong><br>
-    Muddle berries, basil, simple syrup, and lemon juice in a shaker.
-  </li>
-  <li>
-    <strong>Shake</strong><br>
-    Add ice and shake for 10 seconds.
-  </li>
-  <li>
-    <strong>Double strain</strong><br>
-    Strain into a glass filled with fresh ice to remove seeds and pulp.
-  </li>
-  <li>
-    <strong>Top and garnish</strong><br>
-    Top with soda and garnish with a basil leaf and a berry.
-  </li>
-</ol>
+```steps
++ Muddle
++ Muddle berries, basil, simple syrup, and lemon juice in a shaker.
++ Shake
++ Add ice and shake for 10 seconds.
++ Double strain
++ Strain into a glass filled with fresh ice to remove seeds and pulp.
++ Top and garnish
++ Top with soda and garnish with a basil leaf and a berry.
+```
 
 > [!tip] Double strain
 > Pour through both a Hawthorne strainer and a fine mesh sieve. This keeps the drink clean and prevents a gritty, seedy mouthfeel.
@@ -402,24 +346,16 @@ A crisp, spa-like cooler. Cucumber gives a clean, vegetal freshness that pairs b
 | Ice | 150 g |
 | Cucumber ribbon, for garnish | 1 |
 
-<ol class="steps">
-  <li>
-    <strong>Blend cucumber</strong><br>
-    Blend cucumber chunks until smooth, then strain to extract juice (about 60–75 ml).
-  </li>
-  <li>
-    <strong>Build</strong><br>
-    In a glass with ice, combine cucumber juice, lime juice, and simple syrup.
-  </li>
-  <li>
-    <strong>Top with soda</strong><br>
-    Add soda water and stir gently.
-  </li>
-  <li>
-    <strong>Garnish</strong><br>
-    Garnish with a cucumber ribbon.
-  </li>
-</ol>
+```steps
++ Blend cucumber
++ Blend cucumber chunks until smooth, then strain to extract juice (about 60–75 ml).
++ Build
++ In a glass with ice, combine cucumber juice, lime juice, and simple syrup.
++ Top with soda
++ Add soda water and stir gently.
++ Garnish
++ Garnish with a cucumber ribbon.
+```
 
 > [!note]- Use English cucumber
 > 
@@ -439,24 +375,16 @@ A layered, alcohol-free take on the Tequila Sunrise: bright orange juice with a 
 | Maraschino cherry, optional | 1 |
 | Ice | 150 g |
 
-<ol class="steps">
-  <li>
-    <strong>Fill with ice</strong><br>
-    Fill a tall glass with ice.
-  </li>
-  <li>
-    <strong>Add orange juice</strong><br>
-    Pour in the orange juice.
-  </li>
-  <li>
-    <strong>Layer the grenadine</strong><br>
-    Slowly pour the grenadine over the back of a spoon so it sinks to the bottom.
-  </li>
-  <li>
-    <strong>Garnish</strong><br>
-    Garnish with an orange slice and cherry. Do not stir.
-  </li>
-</ol>
+```steps
++ Fill with ice
++ Fill a tall glass with ice.
++ Add orange juice
++ Pour in the orange juice.
++ Layer the grenadine
++ Slowly pour the grenadine over the back of a spoon so it sinks to the bottom.
++ Garnish
++ Garnish with an orange slice and cherry. Do not stir.
+```
 
 > [!tip] Patience with the pour
 > Pour the grenadine in one slow, steady stream. If you pour too fast, it will mix and lose the gradient.
@@ -478,24 +406,16 @@ A floral, tart sparkling lemonade. Lavender syrup is easy to make, and a little 
 | Ice | 150 g |
 | Lemon twist or lavender sprig, optional | 1 |
 
-<ol class="steps">
-  <li>
-    <strong>Make lavender syrup</strong><br>
-    Simmer 100 g sugar, 100 ml water, and 1 tablespoon food-grade dried lavender for 5 minutes, then steep 10 minutes and strain.
-  </li>
-  <li>
-    <strong>Combine</strong><br>
-    In a glass with ice, combine lemon juice and lavender syrup.
-  </li>
-  <li>
-    <strong>Top with sparkling water</strong><br>
-    Add sparkling water and stir gently.
-  </li>
-  <li>
-    <strong>Garnish</strong><br>
-    Garnish with a lemon twist or lavender sprig.
-  </li>
-</ol>
+```steps
++ Make lavender syrup
++ Simmer 100 g sugar, 100 ml water, and 1 tablespoon food-grade dried lavender for 5 minutes, then steep 10 minutes and strain.
++ Combine
++ In a glass with ice, combine lemon juice and lavender syrup.
++ Top with sparkling water
++ Add sparkling water and stir gently.
++ Garnish
++ Garnish with a lemon twist or lavender sprig.
+```
 
 > [!warning] Use food-grade lavender
 > Dried lavender sold for sachets or decoration is not food-safe. Only culinary lavender, often labeled "culinary" or "food-grade", should go into drinks and food.
@@ -515,24 +435,16 @@ A punch-style mocktail built on passion fruit, orange, lime, and ginger ale. Pas
 | Ice | 150 g |
 | Orange wheel, for garnish | 1 |
 
-<ol class="steps">
-  <li>
-    <strong>Combine the juices</strong><br>
-    In a shaker with ice, combine passion fruit pulp, orange juice, and lime juice.
-  </li>
-  <li>
-    <strong>Shake</strong><br>
-    Shake for 10 seconds.
-  </li>
-  <li>
-    <strong>Strain</strong><br>
-    Strain into a glass with fresh ice.
-  </li>
-  <li>
-    <strong>Top and garnish</strong><br>
-    Top with ginger ale and garnish with an orange wheel.
-  </li>
-</ol>
+```steps
++ Combine the juices
++ In a shaker with ice, combine passion fruit pulp, orange juice, and lime juice.
++ Shake
++ Shake for 10 seconds.
++ Strain
++ Strain into a glass with fresh ice.
++ Top and garnish
++ Top with ginger ale and garnish with an orange wheel.
+```
 
 > [!tip] Make it a punch bowl
 > Multiply every ingredient by 8 and mix in a large pitcher or bowl. Add the ginger ale only right before serving so the fizz survives.
@@ -552,24 +464,16 @@ A warm, spiced apple drink for cold evenings. It fills the role of mulled wine w
 | Star anise | 1 |
 | Honey, optional | 10 ml |
 
-<ol class="steps">
-  <li>
-    <strong>Combine</strong><br>
-    Combine cider, orange juice, and spices in a small saucepan.
-  </li>
-  <li>
-    <strong>Simmer</strong><br>
-    Heat gently for 10–15 minutes. Do not boil.
-  </li>
-  <li>
-    <strong>Sweeten</strong><br>
-    Stir in honey, if using.
-  </li>
-  <li>
-    <strong>Strain and serve</strong><br>
-    Strain into a mug and garnish with a cinnamon stick.
-  </li>
-</ol>
+```steps
++ Combine
++ Combine cider, orange juice, and spices in a small saucepan.
++ Simmer
++ Heat gently for 10–15 minutes. Do not boil.
++ Sweeten
++ Stir in honey, if using.
++ Strain and serve
++ Strain into a mug and garnish with a cinnamon stick.
+```
 
 > [!warning] Don't boil
 > Boiling evaporates the delicate apple aroma and can make the cider bitter. Keep it at a bare simmer.
@@ -644,4 +548,3 @@ A warm, spiced apple drink for cold evenings. It fills the role of mulled wine w
 > - Liquor.com: technique guides and mocktail collections.
 > - The Craft of Simple Syrups: ICI and culinary reference texts on syrup ratios.
 > - Food-safety guidelines on alcohol-free labeling (FDA, EU regulations).
-

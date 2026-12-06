@@ -21,3 +21,5 @@ cache/
 !.obsidian/plugins/smart-img/**
 !.obsidian/plugins/simple-timeline/
 !.obsidian/plugins/simple-timeline/**
+!.obsidian/plugins/simple-steps/
+!.obsidian/plugins/simple-steps/**

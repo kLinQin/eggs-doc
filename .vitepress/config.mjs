@@ -592,6 +592,85 @@ function obsidianTabsFencePlugin(md) {
 }
 
 
+function parseTimeline(src) {
+  const events = [];
+  let cur = null;
+  let state = 0;
+  for (const raw of src.replace(/\r/g, '').split('\n')) {
+    const m = raw.match(/^\s*\+\s?(.*)$/);
+    if (m) {
+      if (state === 1) {
+        cur.title = (m[1] || '').trim();
+        state = 2;
+      } else if (state === 2) {
+        cur.content = m[1] ? m[1] + '\n' : '';
+        state = 3;
+      } else {
+        cur = { date: (m[1] || '').trim(), title: '', content: '' };
+        events.push(cur);
+        state = 1;
+      }
+    } else if (cur && state === 3) {
+      cur.content += raw + '\n';
+    }
+  }
+  for (const ev of events) {
+    ev.content = ev.content.replace(/\n+$/, '');
+  }
+  return events;
+}
+
+function timelineFencePlugin(md) {
+  const origFence = md.renderer.rules.fence;
+  md.renderer.rules.fence = (tokens, idx, options, env, self) => {
+    const info = tokens[idx].info.trim().split(/\s+/)[0];
+    if (info !== 'timeline') return origFence(tokens, idx, options, env, self);
+    const events = parseTimeline(tokens[idx].content);
+    if (!events.length) return '<pre class="timeline-error"><code>' + escHtml(tokens[idx].content) + '</code></pre>\n';
+    const payload = events.map(e => ({ date: e.date, title: e.title, html: md.render(e.content) }));
+    let json = JSON.stringify(payload);
+    json = json.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/'/g, '&#39;');
+    return '<Timeline :events=\'' + json + '\' />\n';
+  };
+}
+function parseSteps(src) {
+  const events = [];
+  let cur = null;
+  let state = 0;
+  for (const raw of src.replace(/\r/g, '').split('\n')) {
+    const m = raw.match(/^\s*\+\s?(.*)$/);
+    if (m) {
+      if (state === 0 || state === 2) {
+        cur = { title: (m[1] || '').trim(), content: '' };
+        events.push(cur);
+        state = 1;
+      } else {
+        cur.content = m[1] ? m[1] + '\n' : '';
+        state = 2;
+      }
+    } else if (cur && state === 2) {
+      cur.content += raw + '\n';
+    }
+  }
+  for (const ev of events) {
+    ev.content = ev.content.replace(/\n+$/, '');
+  }
+  return events;
+}
+
+function stepsFencePlugin(md) {
+  const origFence = md.renderer.rules.fence;
+  md.renderer.rules.fence = (tokens, idx, options, env, self) => {
+    const info = tokens[idx].info.trim().split(/\s+/)[0];
+    if (info !== 'steps') return origFence(tokens, idx, options, env, self);
+    const events = parseSteps(tokens[idx].content);
+    if (!events.length) return '<pre class="steps-error"><code>' + escHtml(tokens[idx].content) + '</code></pre>\n';
+    const payload = events.map(e => ({ title: e.title, html: md.render(e.content) }));
+    let json = JSON.stringify(payload);
+    json = json.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/'/g, '&#39;');
+    return '<Steps :events=\'' + json + '\' />\n';
+  };
+}
 export default defineConfig({
 
   vite: {
@@ -621,6 +700,8 @@ md.use(mermaidFencePlugin)
 md.use(chartFencePlugin)
 md.use(obsidianTabsFencePlugin)
 md.use(smartImgPlugin)
+md.use(timelineFencePlugin)
+md.use(stepsFencePlugin)
     }
   },
 

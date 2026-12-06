@@ -5,6 +5,8 @@ import ThemeToggle from './components/ThemeToggle.vue'
 import ScreenActions from './components/ScreenActions.vue'
 import SmartImg from './components/SmartImg.vue'
 import Tabs from './components/Tabs.vue'
+import Timeline from './components/Timeline.vue'
+import Steps from './components/Steps.vue'
 import 'markdown-it-steps/style.css'
 import 'katex/dist/katex.min.css'
 import './style/base.css'
@@ -15,6 +17,8 @@ import './style/nav.css'
 import './style/home.css'
 import './style/components.css'
 import './style/tabs.css'
+import './style/timeline.css'
+import './style/steps.css'
 import { initMermaid } from './scripts/mermaid.js'
 import { initCharts } from './scripts/chart.js'
 import { initTables } from './scripts/tables.js'
@@ -119,6 +123,8 @@ export default {
   enhanceApp({ app, router }) {
     app.component('SmartImg', SmartImg)
     app.component('Tabs', Tabs)
+    app.component('Timeline', Timeline)
+    app.component('Steps', Steps)
     boot()
     toggleHomeScroll()
     featuresIndicator()

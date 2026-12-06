@@ -88,24 +88,16 @@ Espresso adalah concentrated coffee yang dibuat dengan memaksa hot water berteka
 - 18–20 g finely ground coffee
 - 30 ml hot water (single shot standar menghasilkan sekitar 25–35 ml)
 
-<ol class="steps">
-  <li>
-    <strong>Giling & takar</strong><br>
-    Giling coffee secara halus dan takar ke dalam portafilter.
-  </li>
-  <li>
-    <strong>Tamp merata</strong><br>
-    Tamp coffee secara merata untuk menciptakan bed yang datar dan rata.
-  </li>
-  <li>
-    <strong>Ekstraksi</strong><br>
-    Ekstraksi espresso menggunakan mesin espresso, dengan target sekitar 25–30 detik untuk single shot.
-  </li>
-  <li>
-    <strong>Sajikan segera</strong><br>
-    Sajikan segera sebagai single atau double shot, idealnya dengan crema di atas.
-  </li>
-</ol>
+```steps
++ Giling & takar
++ Giling coffee secara halus dan takar ke dalam portafilter.
++ Tamp merata
++ Tamp coffee secara merata untuk menciptakan bed yang datar dan rata.
++ Ekstraksi
++ Ekstraksi espresso menggunakan mesin espresso, dengan target sekitar 25–30 detik untuk single shot.
++ Sajikan segera
++ Sajikan segera sebagai single atau double shot, idealnya dengan crema di atas.
+```
 
 > [!tip] Watch the crema
 > Espresso yang baik memiliki crema cokelat keemasan. Crema pucat atau tidak ada biasanya berarti grind terlalu kasar, coffee basi, atau takaran/dose terlalu rendah.
@@ -119,24 +111,16 @@ Black coffee adalah coffee yang disajikan tanpa milk, cream, atau tambahan lain.
 - 15 g ground coffee
 - 250 ml hot water (90–96°C)
 
-<ol class="steps">
-  <li>
-    <strong>Tambahkan coffee</strong><br>
-    Tambahkan ground coffee ke filter, French press, atau perangkat brewing.
-  </li>
-  <li>
-    <strong>Tuang air</strong><br>
-    Tuang hot water ke atas coffee, menutupi semua bubuk secara merata.
-  </li>
-  <li>
-    <strong>Brew</strong><br>
-    Biarkan coffee terseduh. Drip standar atau pour-over memakan waktu sekitar 2–4 menit; French press memakan waktu 4 menit.
-  </li>
-  <li>
-    <strong>Sajikan</strong><br>
-    Sajikan tanpa hot water atau gula, kecuali diinginkan.
-  </li>
-</ol>
+```steps
++ Tambahkan coffee
++ Tambahkan ground coffee ke filter, French press, atau perangkat brewing.
++ Tuang air
++ Tuang hot water ke atas coffee, menutupi semua bubuk secara merata.
++ Brew
++ Biarkan coffee terseduh. Drip standar atau pour-over memakan waktu sekitar 2–4 menit; French press memakan waktu 4 menit.
++ Sajikan
++ Sajikan tanpa hot water atau gula, kecuali diinginkan.
+```
 
 > [!note]- Water temperature matters
 > 
@@ -151,20 +135,14 @@ Americano adalah espresso yang diencerkan dengan hot water. memiliki flavor coff
 - 30–60 ml espresso (1–2 shots)
 - 120–180 ml hot water
 
-<ol class="steps">
-  <li>
-    <strong>Brew espresso</strong><br>
-    Seduh 1 atau 2 shots espresso.
-  </li>
-  <li>
-    <strong>Tambahkan air</strong><br>
-    Tambahkan hot water ke espresso (beberapa lebih suka air dulu, lalu espresso di atas).
-  </li>
-  <li>
-    <strong>Sajikan</strong><br>
-    Sajikan hitam atau tambahkan hot water jika diinginkan.
-  </li>
-</ol>
+```steps
++ Brew espresso
++ Seduh 1 atau 2 shots espresso.
++ Tambahkan air
++ Tambahkan hot water ke espresso (beberapa lebih suka air dulu, lalu espresso di atas).
++ Sajikan
++ Sajikan hitam atau tambahkan hot water jika diinginkan.
+```
 
 > [!tip] Espresso first or water first?
 > Menambahkan espresso ke hot water mempertahankan lebih banyak crema. Menambahkan air ke espresso mencampurnya lebih menyeluruh. Keduanya dapat diterima; pilih yang kamu sukai.
@@ -179,24 +157,16 @@ Cappuccino secara tradisional dibuat dengan bagian sama rata espresso, steamed m
 - 60 ml steamed milk
 - 60 ml milk foam
 
-<ol class="steps">
-  <li>
-    <strong>Brew espresso</strong><br>
-    Seduh satu shot espresso.
-  </li>
-  <li>
-    <strong>Steam milk</strong><br>
-    Steam milk untuk menghasilkan milk panas dan foam, dengan target microfoam silky.
-  </li>
-  <li>
-    <strong>Susun bagian-bagian</strong><br>
-    Tuang bagian sama rata: espresso, steamed milk, dan milk foam.
-  </li>
-  <li>
-    <strong>Sentuhan akhir</strong><br>
-    Opsional taburi dengan bubuk kakao atau kayu manis.
-  </li>
-</ol>
+```steps
++ Brew espresso
++ Seduh satu shot espresso.
++ Steam milk
++ Steam milk untuk menghasilkan milk panas dan foam, dengan target microfoam silky.
++ Susun bagian-bagian
++ Tuang bagian sama rata: espresso, steamed milk, dan milk foam.
++ Sentuhan akhir
++ Opsional taburi dengan bubuk kakao atau kayu manis.
+```
 
 > [!tip] Foam control
 > Untuk cappuccino klasik, foam harus cukup tebal untuk mempertahankan bentuknya saat disendok. Jika cepat kempes, milk terlalu lama di-steam atau terlalu panas.
@@ -211,24 +181,16 @@ Latte adalah minuman berbasis espresso dengan lebih banyak steamed milk daripada
 - 180–240 ml steamed milk
 - Lapisan tipis milk foam
 
-<ol class="steps">
-  <li>
-    <strong>Brew espresso</strong><br>
-    Seduh satu shot espresso.
-  </li>
-  <li>
-    <strong>Steam milk</strong><br>
-    Steam milk sampai smooth dan creamy, dengan sedikit atau tanpa gelembung besar.
-  </li>
-  <li>
-    <strong>Tuang milk</strong><br>
-    Tuang steamed milk ke espresso, tahan foam-nya.
-  </li>
-  <li>
-    <strong>Tambahkan foam</strong><br>
-    Tambahkan lapisan tipis milk foam di atas.
-  </li>
-</ol>
+```steps
++ Brew espresso
++ Seduh satu shot espresso.
++ Steam milk
++ Steam milk sampai smooth dan creamy, dengan sedikit atau tanpa gelembung besar.
++ Tuang milk
++ Tuang steamed milk ke espresso, tahan foam-nya.
++ Tambahkan foam
++ Tambahkan lapisan tipis milk foam di atas.
+```
 
 > [!note]- Latte vs. cappuccino
 > 
@@ -244,24 +206,16 @@ Flat white adalah minuman berbasis espresso dengan steamed milk dan lapisan micr
 - 150 ml steamed milk dengan microfoam halus
 - Lapisan microfoam yang sangat tipis di atas
 
-<ol class="steps">
-  <li>
-    <strong>Brew espresso</strong><br>
-    Seduh espresso (1–2 shots).
-  </li>
-  <li>
-    <strong>Steam microfoam</strong><br>
-    Steam milk untuk menciptakan microfoam halus dengan gelembung kecil seperti beludru.
-  </li>
-  <li>
-    <strong>Tuang milk</strong><br>
-    Tuang milk ke atas espresso, mengintegrasikannya dengan smooth.
-  </li>
-  <li>
-    <strong>Jaga tetap tipis</strong><br>
-    Jaga lapisan foam tetap tipis: flat white harus memiliki permukaan datar dan smooth.
-  </li>
-</ol>
+```steps
++ Brew espresso
++ Seduh espresso (1–2 shots).
++ Steam microfoam
++ Steam milk untuk menciptakan microfoam halus dengan gelembung kecil seperti beludru.
++ Tuang milk
++ Tuang milk ke atas espresso, mengintegrasikannya dengan smooth.
++ Jaga tetap tipis
++ Jaga lapisan foam tetap tipis: flat white harus memiliki permukaan datar dan smooth.
+```
 
 > [!tip] The signature flat surface
 > Tidak seperti cappuccino, flat white harus memiliki sangat sedikit foam dome yang terlihat. Latih menuang dari ketinggian rendah untuk menjaga microfoam tetap terintegrasi.
@@ -277,28 +231,18 @@ Mocha menggabungkan espresso, chocolate, dan milk. adalah minuman coffee yang sw
 - 150–180 ml steamed milk
 - Milk foam atau whipped cream, opsional
 
-<ol class="steps">
-  <li>
-    <strong>Tambahkan chocolate</strong><br>
-    Tambahkan chocolate syrup atau cocoa powder ke cangkir.
-  </li>
-  <li>
-    <strong>Tambahkan espresso</strong><br>
-    Seduh dan tambahkan satu shot espresso.
-  </li>
-  <li>
-    <strong>Aduk</strong><br>
-    Aduk sampai chocolate larut sepenuhnya.
-  </li>
-  <li>
-    <strong>Tambahkan milk</strong><br>
-    Tambahkan steamed milk.
-  </li>
-  <li>
-    <strong>Lengkapi atas</strong><br>
-    Lengkapi atas dengan milk foam atau whipped cream jika diinginkan.
-  </li>
-</ol>
+```steps
++ Tambahkan chocolate
++ Tambahkan chocolate syrup atau cocoa powder ke cangkir.
++ Tambahkan espresso
++ Seduh dan tambahkan satu shot espresso.
++ Aduk
++ Aduk sampai chocolate larut sepenuhnya.
++ Tambahkan milk
++ Tambahkan steamed milk.
++ Lengkapi atas
++ Lengkapi atas dengan milk foam atau whipped cream jika diinginkan.
+```
 
 > [!warning] Sweetness check
 > Mocha adalah salah satu minuman coffee paling sweet. Jika kamu menggunakan chocolate syrup yang sudah dimaniskan, cicipi dulu sebelum menambahkan gula atau sirup tambahan.
@@ -312,20 +256,14 @@ Macchiato adalah espresso yang ditandai dengan sedikit milk atau milk foam. Kata
 - 30–60 ml espresso (1–2 shots)
 - 10–15 ml steamed milk atau milk foam
 
-<ol class="steps">
-  <li>
-    <strong>Brew espresso</strong><br>
-    Seduh espresso.
-  </li>
-  <li>
-    <strong>Tandai</strong><br>
-    Tambahkan sedikit steamed milk atau foam, cukup untuk "menandai" espresso.
-  </li>
-  <li>
-    <strong>Sajikan</strong><br>
-    Sajikan dalam cangkir kecil.
-  </li>
-</ol>
+```steps
++ Brew espresso
++ Seduh espresso.
++ Tandai
++ Tambahkan sedikit steamed milk atau foam, cukup untuk "menandai" espresso.
++ Sajikan
++ Sajikan dalam cangkir kecil.
+```
 
 > [!note]- Macchiato vs. latte macchiato
 > 
@@ -340,24 +278,16 @@ Cold brew adalah coffee yang diseduh dengan air dingin atau bersuhu ruangan dala
 - 100 g coarsely ground coffee
 - 800 ml air dingin atau bersuhu ruangan (rasio sekitar 1:8)
 
-<ol class="steps">
-  <li>
-    <strong>Campurkan</strong><br>
-    Campurkan coarsely ground coffee dengan air dingin dalam toples atau teko besar.
-  </li>
-  <li>
-    <strong>Rendam</strong><br>
-    Rendam selama 12 hingga 24 jam pada suhu ruangan atau di kulkas.
-  </li>
-  <li>
-    <strong>Saring</strong><br>
-    Saring bubuk coffee melalui saringan halus, filter, atau kain katun tipis.
-  </li>
-  <li>
-    <strong>Sajikan</strong><br>
-    Sajikan dengan es, bersama air atau milk jika diinginkan.
-  </li>
-</ol>
+```steps
++ Campurkan
++ Campurkan coarsely ground coffee dengan air dingin dalam toples atau teko besar.
++ Rendam
++ Rendam selama 12 hingga 24 jam pada suhu ruangan atau di kulkas.
++ Saring
++ Saring bubuk coffee melalui saringan halus, filter, atau kain katun tipis.
++ Sajikan
++ Sajikan dengan es, bersama air atau milk jika diinginkan.
+```
 
 > [!tip] Strength and storage
 > Cold brew concentrate dapat diencerkan dengan air atau milk dengan rasio 1:1 atau 2:1. Jika disimpan dalam botol tertutup, bertahan di kulkas hingga satu minggu.
@@ -372,24 +302,16 @@ Iced coffee adalah coffee seduh yang didinginkan dan disajikan dengan es. dapat 
 - Es untuk mengisi gelas (sekitar 150–200 ml)
 - milk, cream, atau sirup, opsional
 
-<ol class="steps">
-  <li>
-    <strong>Brew</strong><br>
-    Seduh coffee atau espresso.
-  </li>
-  <li>
-    <strong>Isi gelas dengan es</strong><br>
-    Isi gelas dengan es.
-  </li>
-  <li>
-    <strong>Tuang di atas es</strong><br>
-    Tuang coffee di atas es.
-  </li>
-  <li>
-    <strong>Sesuaikan</strong><br>
-    Tambahkan milk, cream, atau sirup jika diinginkan.
-  </li>
-</ol>
+```steps
++ Brew
++ Seduh coffee atau espresso.
++ Isi gelas dengan es
++ Isi gelas dengan es.
++ Tuang di atas es
++ Tuang coffee di atas es.
++ Sesuaikan
++ Tambahkan milk, cream, atau sirup jika diinginkan.
+```
 
 > [!warning] Avoid watery iced coffee
 > Coffee panas yang dituang di atas es mencairkan es dengan cepat dan mengencerkan minuman. Seduh coffee dengan kekuatan ganda atau dinginkan dulu untuk iced coffee yang lebih bold.

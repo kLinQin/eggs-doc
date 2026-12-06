@@ -1,0 +1,9 @@
+{
+  "id": "simple-steps",
+  "name": "Steps Sederhana",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Langkah bernomor: code block ```steps``` dengan nomor bulat & garis di kiri, konten markdown penuh di kanan",
+  "author": "eggs",
+  "isDesktopOnly": false
+}
