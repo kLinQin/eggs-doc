@@ -1,0 +1,9 @@
+{
+  "id": "folder-icon",
+  "name": "Folder Icon Sync",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Kelola ikon folder & file untuk Obsidian, sinkron ke VitePress sidenav (icon-map.json + folder-icon.css)",
+  "author": "eggs",
+  "isDesktopOnly": false
+}

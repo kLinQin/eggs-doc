@@ -1,0 +1,9 @@
+{
+  "id": "smart-img",
+  "name": "Smart Image",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Menyembunyikan sebagian tinggi gambar dengan tombol expand/collapse, meniru SmartImg.vue",
+  "author": "eggs",
+  "isDesktopOnly": false
+}

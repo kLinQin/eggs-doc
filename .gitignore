@@ -11,3 +11,10 @@ cache/
 !.obsidian/themes/
 !.obsidian/themes/**
 .obsidian.old/
+
+# Obsidian custom plugins (hanya folder-icon & smart-img)
+!.obsidian/plugins/
+!.obsidian/plugins/folder-icon/
+!.obsidian/plugins/folder-icon/**
+!.obsidian/plugins/smart-img/
+!.obsidian/plugins/smart-img/**

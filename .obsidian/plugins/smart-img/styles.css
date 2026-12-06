@@ -1,0 +1,48 @@
+.smart-img {
+  position: relative;
+  margin: 16px 0;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.smart-img-frame {
+  overflow: hidden;
+}
+.smart-img-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+}
+.smart-img-btn {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  cursor: pointer;
+  opacity: 0.85;
+  transition: opacity 0.2s;
+  box-shadow: none;
+}
+.smart-img-btn:hover {
+  opacity: 1;
+}
+.smart-img-btn svg {
+  width: 16px;
+  height: 16px;
+  color: hsl(12, 93%, 43%);
+}
+.theme-dark .smart-img-btn svg {
+  color: #d97757;
+}
