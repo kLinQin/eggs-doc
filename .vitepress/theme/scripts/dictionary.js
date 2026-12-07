@@ -36,6 +36,7 @@ async function loadDict() {
 }
 
 function apply(root) {
+  if (typeof document === 'undefined') return;
   if (!loaded || !dict.size || !root) return;
   root.querySelectorAll('.dict-word').forEach((el) => {
     el.replaceWith(document.createTextNode(el.textContent || ''));
@@ -132,6 +133,7 @@ async function pollDict() {
 }
 
 export async function initDictionary() {
+  if (typeof document === 'undefined') return;
   await loadDict();
   apply(document.querySelector('.vp-doc'));
   if (import.meta.env && import.meta.env.DEV) {
