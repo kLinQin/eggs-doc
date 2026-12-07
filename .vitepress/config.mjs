@@ -701,6 +701,7 @@ export default defineConfig({
   },
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    ['script', {}, "(function(){try{var m=localStorage.getItem('vp-theme-ext');if(m==='svelte'||!m){document.documentElement.setAttribute('data-svelte-theme','svelte');}}catch(e){}})();"],
   ],
   srcExclude: ['Templates/**', 'Scripts/**', 'kamus/**', '**/*.bak'],
   markdown: {
