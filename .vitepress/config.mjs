@@ -81,6 +81,26 @@ function obsidianCalloutPlugin(md) {
   md.renderer.rules.obsidian_quote_close = () => '</div>\n';
 }
 
+function kamusPlugin() {
+  const src = path.join(ROOT, 'kamus', 'kamus.md');
+  const dest = path.join(ROOT, 'public', 'kamus', 'kamus.md');
+  const copy = () => {
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    fs.copyFileSync(src, dest);
+  };
+  return {
+    name: 'vitepress-kamus',
+    buildStart: copy,
+    configureServer(server) {
+      copy();
+      server.watcher.add(src);
+      server.watcher.on('change', (file) => {
+        if (path.resolve(file) === path.resolve(src)) copy();
+      });
+    }
+  };
+}
+
 function rootImagesPlugin() {
   const imgDir = path.join(ROOT, 'images');
   const mime = {
@@ -674,7 +694,7 @@ function stepsFencePlugin(md) {
 export default defineConfig({
 
   vite: {
-    plugins: [rootImagesPlugin()],
+    plugins: [kamusPlugin(), rootImagesPlugin()],
     vue: {
       template: { compilerOptions: { isCustomElement: tag => ['center', 'u', 'kbd', 'details', 'summary'].includes(tag) } }
     }

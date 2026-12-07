@@ -18,12 +18,14 @@ import './style/home.css'
 import './style/components.css'
 import './style/tabs.css'
 import './style/timeline.css'
+import './style/dictionary.css'
 import './style/steps.css'
 import { initMermaid } from './scripts/mermaid.js'
 import { initCharts } from './scripts/chart.js'
 import { initTables } from './scripts/tables.js'
 import { toggleHomeScroll, featuresIndicator } from './scripts/home.js'
 import { asideAutoScroll, bindAsideAutoScroll } from './scripts/aside-scroll.js'
+import { initDictionary } from './scripts/dictionary.js'
 
 const SidebarFooter = defineComponent({
   name: 'SidebarFooter',
@@ -98,6 +100,7 @@ function bindLocalNavFooter() {
 
 function boot() {
   if (typeof document === 'undefined') return
+  initDictionary()
   initMermaid()
   initCharts()
   initTables()
@@ -133,6 +136,7 @@ export default {
     router.onAfterRouteChanged = () => {
       if (__origRoute) __origRoute()
       boot()
+      initDictionary()
       toggleHomeScroll()
       initMermaid()
       initCharts()

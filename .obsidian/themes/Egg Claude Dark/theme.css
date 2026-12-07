@@ -102,3 +102,10 @@ body {
   text-decoration-color: hsl(12, 94%, 62%);
   text-underline-offset: 3px;
 }
+
+/* ===== No Rounded Corners & No Shadow Boxes ===== */
+body,
+body * {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
