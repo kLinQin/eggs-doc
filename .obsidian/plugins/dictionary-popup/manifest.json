@@ -1,0 +1,9 @@
+{
+  "id": "dictionary-popup",
+  "name": "Dictionary Popup",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Sorot istilah dari file kamus & tampilkan penjelasan saat diklik.",
+  "author": "eggs",
+  "isDesktopOnly": false
+}

@@ -23,4 +23,6 @@ cache/
 !.obsidian/plugins/simple-timeline/**
 !.obsidian/plugins/simple-steps/
 !.obsidian/plugins/simple-steps/**
+!.obsidian/plugins/dictionary-popup/
+!.obsidian/plugins/dictionary-popup/**
 .obsidian/snippets/no-scrollbar.css

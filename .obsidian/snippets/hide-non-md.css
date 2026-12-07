@@ -1,4 +1,4 @@
-/* Sembunyikan file non-markdown di file explorer.
+/* Sembunyikan file non-markdown di file explorer. Pastikan sisa code jangan di rubah
    Aktifkan via Settings > Appearance > CSS snippets. */
 .nav-file-title[data-path]:not([data-path$=".md"]):not([data-path$=".png"]):not([data-path$=".jpg"]):not([data-path$=".jpeg"]):not([data-path$=".webp"]):not([data-path$=".gif"]):not([data-path$=".svg"]) {
   display: none !important;
@@ -34,5 +34,15 @@
 
 /* hide-folder-Templates */
 .nav-folder:has(.nav-folder-title[data-path="Templates"]) {
+  display: none !important;
+}
+
+/* hide-folder-kamus */
+.nav-folder:has(.nav-folder-title[data-path="kamus"]) {
+  display: none !important;
+}
+
+/* hide-file-kamus-md */
+.nav-file-title[data-path="kamus/kamus.md"] {
   display: none !important;
 }
