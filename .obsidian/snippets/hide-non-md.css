@@ -1,5 +1,4 @@
-/* Sembunyikan file non-markdown di file explorer. Pastikan sisa code jangan di rubah
-   Aktifkan via Settings > Appearance > CSS snippets. */
+/* Hide file non-markdown di file explorer */
 .nav-file-title[data-path]:not([data-path$=".md"]):not([data-path$=".png"]):not([data-path$=".jpg"]):not([data-path$=".jpeg"]):not([data-path$=".webp"]):not([data-path$=".gif"]):not([data-path$=".svg"]) {
   display: none !important;
 }

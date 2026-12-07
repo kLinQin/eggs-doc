@@ -127,7 +127,7 @@ async function pollDict() {
     hidePopup();
     apply(document.querySelector('.vp-doc'));
   } catch (e) {
-    /* silence: file mungkin belum ada saat build awal */
+    /* silence */
   }
 }
 

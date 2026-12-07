@@ -55,7 +55,7 @@
   font-family: 'Fira Sans', 'Fira Sans Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
-/* ===== docs theme: typography.css (dari style.css L464–L487) ===== */
+/* docs theme: typography.css */
 .vp-doc h1,
 .vp-doc h2 {
   color: hsl(12, 93%, 43%);
@@ -157,7 +157,6 @@
   font-weight: 700;
 }
 
-/* elemen lain ikut 24px */
 .vp-doc table,
 .vp-doc th,
 .vp-doc td,
@@ -221,7 +220,7 @@
 .vp-doc .custom-block p:first-child {
   margin-top: 0;
 }
-/* ===== fallback font metric tuning (hindari FOUT/jump ukuran) ===== */
+/* fallback font */
 @font-face {
   font-family: 'EB Garamond Fallback';
   src: local('Georgia');
@@ -248,7 +247,7 @@
   size-adjust: 94%;
 }
 
-/* paksa font-display optional: cegah swap/FOUT saat pertama visit */
+/* paksa font-display */
 @font-face {
   font-family: 'EB Garamond';
   font-style: normal;

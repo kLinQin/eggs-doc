@@ -1,4 +1,4 @@
-/* vitepress-chart.css — default palette utk obsidian-charts (cocok dgn CHART_PALETTE di VitePress) */
+/* vitepress-chart.css */
 .markdown-preview-view, .markdown-source-view, .block-language-chart {
   --chart-color-1: #0ea5e9;
   --chart-color-2: #f59e0b;

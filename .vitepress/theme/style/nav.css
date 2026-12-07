@@ -1,4 +1,4 @@
-/* ===== docs theme: nav.css (dari style.css L578–L772) ===== */
+/* nav.css */
 @media (min-width: 960px) and (max-width: 1279px) {
   .VPLocalNav .container {
     justify-content: flex-end !important;
@@ -16,7 +16,7 @@
     max-height: calc(100vh - var(--vp-nav-height) - 56px) !important;
   }
 }
-/* localnav-dropdown-height-mobile: lebih pendek di mobile */
+/* localnav-dropdown-height-mobile */
 @media (max-width: 959px) {
   .VPLocalNavOutlineDropdown .items {
     max-height: calc(var(--vp-vh, 100vh) - 140px) !important;
@@ -34,7 +34,7 @@
   z-index: 5;
   border-bottom: 1px solid var(--vp-c-divider);
 }
-/* localnav-bottom-link: mirror dari top-link, sticky bawah */
+/* localnav-bottom-link: mirror dari top-link, sticky bottom */
 .VPLocalNavOutlineDropdown .items .footer {
   position: sticky;
   bottom: 0;
@@ -193,7 +193,7 @@
   }
 }
 
-/* aside-top-gap: hapus jarak ekstra 48px */
+/* aside-top-gap */
 .VPDoc .aside-container {
   padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + var(--vp-doc-top-height, 0px));
 }
@@ -267,7 +267,7 @@
   color: var(--vp-c-text-3);
   white-space: nowrap;
 }
-/* aside-github-pinned: bottom bar selalu nempel di bawah aside TOC (mirip sidenav) */
+/* aside-github-pinned */
 @media (min-width: 960px) {
   .VPDoc .aside-container {
     box-sizing: border-box;
@@ -337,4 +337,9 @@
 
 .VPLocalNavOutlineDropdown .outline > ul.VPDocOutlineItem.nested::before {
   display: none !important;
+}
+
+/* hapus-underline-title */
+.VPNavBarTitle.has-sidebar .title {
+  border-bottom: none !important;
 }

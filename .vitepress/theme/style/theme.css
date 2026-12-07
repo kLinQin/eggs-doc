@@ -1,5 +1,5 @@
-/* ===== docs theme: theme.css (dari style.css L152–L350) ===== */
-/* claude-dark */
+/* docs theme: theme.css */
+/* dark */
 .dark {
   --vp-c-bg: #141413;
   --vp-c-bg-alt: #1a1918;
@@ -121,10 +121,10 @@
 
 /* switch-theme-bg */
 .dark {
-  --vp-c-neutral-inverse: var(--vp-c-bg-alt); /* Atau pakai #141413 langsung */
+  --vp-c-neutral-inverse: var(--vp-c-bg-alt);
 }
 
-/* Menimpa warna default markdown-it-steps agar ikut tema */
+/* warna default markdown-it-steps */
 .steps .step::before,
 .steps .step-number,
 .steps .step__number {
@@ -133,7 +133,7 @@
   border-color: var(--vp-c-brand-1) !important;
 }
 .steps .step::after {
-  background-color: var(--vp-c-divider) !important; /* Warna garis penghubung */
+  background-color: var(--vp-c-divider) !important;
 }
 
 /* custom-steps */
@@ -177,7 +177,7 @@
 .steps ol > li:last-child::after {
   display: none;
 }
-/* Reset list dalam */
+/* Reset list */
 .steps ol > li ul {
   list-style: disc !important;
   padding-left: 1.5rem !important;
@@ -211,7 +211,7 @@
   padding-bottom: 8px;
 }
 
-/* ===== svelte theme (dari sveltejs/svelte.dev site-kit tokens) ===== */
+/* svelte theme */
 :root[data-svelte-theme="svelte"] {
   color-scheme: dark;
   --sk-bg-hue: 220;

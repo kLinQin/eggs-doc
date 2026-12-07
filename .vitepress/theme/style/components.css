@@ -268,3 +268,12 @@ div.custom-block.bug .custom-block-title { color: var(--vp-custom-block-bug-text
 }
 .chart-block canvas { max-width: 100%; }
 .chart-error { font-size: var(--vp-font-size-small-em); color: var(--vp-c-text-2); overflow-x: auto; }
+
+/* hidden-header-anchor */
+/* Sembunyikan tanda # pada hover, namun anchor tetap berfungsi untuk klik/scroll */
+.header-anchor {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  font-size: 0 !important;
+  width: 0 !important;
+}
