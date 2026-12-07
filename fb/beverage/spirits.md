@@ -2,15 +2,18 @@
 
 ## 1. Whiskey
 
-Distilled from fermented grain mash and aged in wooden barrels, giving it rich flavor, complexity and character. Popular styles: Scotch, Bourbon, Irish, Rye.
+Distilled dari fermented grain mash dan di-aged dalam wooden barrels, memberikannya rich flavor, complexity, dan character.   
+Style populer: Scotch, Bourbon, Irish, Rye.
 
-- **Origin:** Scotland / USA / Ireland / Canada
-- **Main Ingredients:** Barley, Corn, Rye, Wheat
-- **Alcohol Content:** 40% - 50% ABV
-- **Flavor Profile:** Rich, smoky, malty, vanilla, oaky
-- **Common Cocktails:** Old Fashioned, Whiskey Sour, Manhattan
+| Aspect | Detail |
+| --- | --- |
+| Origin | Skotlandia / USA / Irlandia / Kanada |
+| Main Ingredients | Barley, Corn, Rye, Wheat |
+| Alcohol Content | 40% - 50% ABV |
+| Flavor Profile | Rich, smoky, malty, vanilla, oaky |
+| Common Cocktails | Old Fashioned, Whiskey Sour, Manhattan |
 
-### 10 Types of Whisky
+### 10 Jenis Whisky
 
 **Same spirit. Many styles.**
 
@@ -18,69 +21,89 @@ Distilled from fermented grain mash and aged in wooden barrels, giving it rich f
 
 ![single malt](https://lovescotch.com/cdn/shop/articles/LoveScotch_Blog_10_Best_Single_Malt_af05c768-6bba-4c6c-a377-c440162bbf3c.webp?v=1782261303&width=2000)
 
-Made from 100% malted barley at a single distillery. Known for its distinctive character and flavour.
+Dibuat dari 100% malted barley di satu distillery. Dikenal karena distinctive character dan flavour-nya.
 
-- **Origin:** Scotland (and other countries)
+| Aspect | Detail |
+| --- | --- |
+| Origin | Skotlandia (dan negara lain) |
 
 #### 2. Blended
 
 ![Blended](/images/Whisky.webp)
 
-A blend of different whiskies, often combining malt and grain whiskies for a balanced and consistent flavour.
+Blend dari berbagai macam whiskies, sering menggabungkan malt dan grain whiskies untuk flavour yang balanced dan consistent.
 
-- **Origin:** Scotland (and worldwide)
+| Aspect | Detail |
+| --- | --- |
+| Origin | Skotlandia (dan seluruh dunia) |
 
 #### 3. Grain
 
 ![Fuji](/images/fuji.webp)
 
-Made from malted barley, often combined with other cereals such as corn, wheat, or rye. Usually lighter in character.
+Dibuat dari malted barley, sering dikombinasikan dengan cereals lain seperti corn, wheat, atau rye. Biasanya lebih light dalam character.
 
-- **Origin:** Scotland (and worldwide)
+| Aspect | Detail |
+| --- | --- |
+| Origin | Skotlandia (dan seluruh dunia) |
 
 #### 4. Bourbon
 
 ![jim-beam](/images/jim-beam.webp)
 
-Made in the USA from a mash with at least 51% corn and aged in new, charred oak barrels. Often sweet, with vanilla and caramel notes.
+Dibuat di USA dari mash dengan setidaknya 51% corn dan di-aged dalam new, charred oak barrels. Sering sweet, dengan notes vanilla dan caramel.
 
-- **Origin:** USA
+| Aspect | Detail |
+| --- | --- |
+| Origin | USA |
 
 #### 5. Rye
 
-American rye whiskey contains at least 51% rye grain. Often spicy, dry, and robust in character.
+American rye whiskey mengandung setidaknya 51% rye grain. Sering spicy, dry, dan robust dalam character.
 
-- **Origin:** USA (and Canada)
+| Aspect | Detail |
+| --- | --- |
+| Origin | USA (dan Kanada) |
 
 #### 6. Scotch
 
-Produced and matured in Scotland for at least three years in oak casks. Flavours range from light and floral to rich and smoky.
+Diproduksi dan dimatangkan di Skotlandia setidaknya tiga tahun dalam oak casks. Flavours berkisar dari light dan floral hingga rich dan smoky.
 
-- **Origin:** Scotland
+| Aspect | Detail |
+| --- | --- |
+| Origin | Skotlandia |
 
 #### 7. Irish
 
-Made in Ireland and available in malt, pot still, grain, and blended styles. Often smooth and approachable.
+Dibuat di Irlandia dan tersedia dalam gaya malt, pot still, grain, dan blended. Sering smooth dan approachable.
 
-- **Origin:** Ireland
+| Aspect | Detail |
+| --- | --- |
+| Origin | Irlandia |
 
 #### 8. Tennessee
 
-A style of American whiskey made in Tennessee, generally following bourbon production requirements. Often charcoal-filtered before ageing (common, with some exceptions).
+Style American whiskey yang dibuat di Tennessee, umumnya mengikuti persyaratan produksi bourbon. Sering charcoal-filtered sebelum ageing (umum, dengan beberapa pengecualian).
 
-- **Origin:** Tennessee, USA
+| Aspect | Detail |
+| --- | --- |
+| Origin | Tennessee, USA |
 
 #### 9. Canadian
 
-Made and aged in Canada for at least three years. Often blended and known for its smooth, mellow, and approachable character.
+Dibuat dan di-aged di Kanada setidaknya tiga tahun. Sering blended dan dikenal karena character smooth, mellow, dan approachable.
 
-- **Origin:** Canada
+| Aspect | Detail |
+| --- | --- |
+| Origin | Kanada |
 
 #### 10. Japanese
 
-Made in Japan in accordance with Japanese whisky standards (specific production, maturation, and quality requirements). Known for balance, precision, and refined flavour.
+Dibuat di Jepang sesuai standar Japanese whisky (persyaratan produksi, maturation, dan kualitas spesifik). Dikenal karena balance, precision, dan refined flavour.
 
-- **Origin:** Japan
+| Aspect | Detail |
+| --- | --- |
+| Origin | Jepang |
 
 ### Irish Whiskey Brands
 
@@ -88,111 +111,123 @@ Made in Japan in accordance with Japanese whisky standards (specific production,
 
 #### Blends (Blended Irish Whiskey)
 
-A blend of two or more Irish whiskey types (malt, grain, and pot still whiskey), crafted for balance and consistency.
+Blend dari dua atau lebih jenis Irish whiskey (malt, grain, dan pot still whiskey), dibuat untuk balance dan consistency.
 
 | Brand | Origin |
 | --- | --- |
-| Jameson | County Cork (Ireland) |
-| Bushmills | County Antrim (Northern Ireland) |
-| Paddy | County Cork (Ireland) |
-| Tullamore D.E.W. | County Offaly (Ireland) |
-| Kilbeggan | County Westmeath (Ireland) |
-| Black Bush® | County Antrim (Northern Ireland) |
-| Powers | County Cork (Ireland) |
-| Teeling | Dublin (Ireland) |
+| Jameson | County Cork (Irlandia) |
+| Bushmills | County Antrim (Irlandia Utara) |
+| Paddy | County Cork (Irlandia) |
+| Tullamore D.E.W. | County Offaly (Irlandia) |
+| Kilbeggan | County Westmeath (Irlandia) |
+| Black Bush® | County Antrim (Irlandia Utara) |
+| Powers | County Cork (Irlandia) |
+| Teeling | Dublin (Irlandia) |
 
 #### Single Pot Still (Single Pot Still Irish Whiskey)
 
-Made from a mash containing malted and unmalted barley and distilled in traditional pot stills. Known for its rich, spicy, and full-bodied character.
+Dibuat dari mash yang mengandung malted dan unmalted barley serta didistilasi dalam traditional pot stills. Dikenal karena character rich, spicy, dan full-bodied.
 
 | Brand | Origin |
 | --- | --- |
-| Green Spot | County Cork (Ireland) |
-| Redbreast | County Cork (Ireland) |
-| Teeling | Dublin (Ireland) |
-| Jameson 1780 | County Cork (Ireland) |
-| Powers | County Cork (Ireland) |
+| Green Spot | County Cork (Irlandia) |
+| Redbreast | County Cork (Irlandia) |
+| Teeling | Dublin (Irlandia) |
+| Jameson 1780 | County Cork (Irlandia) |
+| Powers | County Cork (Irlandia) |
 
 #### Single Malt (Single Malt Irish Whiskey)
 
-Made from 100% malted barley at a single distillery and distilled in pot stills. Known for its depth, complexity, and unique character.
+Dibuat dari 100% malted barley di satu distillery dan didistilasi dalam pot stills. Dikenal karena depth, complexity, dan unique character.
 
 | Brand | Origin |
 | --- | --- |
-| Bushmills | County Antrim (Northern Ireland) |
-| Tyrconnell | County Louth (Ireland) |
-| The Irishman | County Offaly (Ireland) |
-| Teeling | Dublin (Ireland) |
-| Tullamore D.E.W. Single Malt | County Offaly (Ireland) |
+| Bushmills | County Antrim (Irlandia Utara) |
+| Tyrconnell | County Louth (Irlandia) |
+| The Irishman | County Offaly (Irlandia) |
+| Teeling | Dublin (Irlandia) |
+| Tullamore D.E.W. Single Malt | County Offaly (Irlandia) |
 
 #### Single Grain (Single Grain Irish Whiskey)
 
-Produced at a single distillery using grain whiskey and typically distilled in column stills. Known for its light, smooth, and approachable character.
+Diproduksi di satu distillery menggunakan grain whiskey dan biasanya didistilasi dalam column stills. Dikenal karena character light, smooth, dan approachable.
 
 | Brand | Origin |
 | --- | --- |
-| Teeling | Dublin (Ireland) |
+| Teeling | Dublin (Irlandia) |
 
 ## 2. Vodka
 
-A clear, neutral spirit distilled for smoothness and purity. Extremely versatile and mixable.
+Spirit jernih dan neutral yang didistilasi untuk smoothness dan purity. Sangat versatile dan mudah dicampur.
 
-- **Origin:** Poland / Russia / Sweden
-- **Main Ingredients:** Grains, Potatoes
-- **Alcohol Content:** 37.5% - 50% ABV
-- **Flavor Profile:** Clean, neutral, smooth
-- **Common Cocktails:** Vodka Martini, Moscow Mule, Screwdriver
+| Aspect | Detail |
+| --- | --- |
+| Origin | Polandia / Rusia / Swedia |
+| Main Ingredients | Grains, Potatoes |
+| Alcohol Content | 37.5% - 50% ABV |
+| Flavor Profile | Clean, neutral, smooth |
+| Common Cocktails | Vodka Martini, Moscow Mule, Screwdriver |
 
-### 4 Styles of Vodka
+### 4 Style Vodka
 
 **Same spirit. Different character.**
 
 #### 1. Plain / Unflavoured Vodka
 
-Commonly distilled from grains or potatoes and highly rectified. Some producers filter the spirit through activated charcoal, quartz, or other filtration media.
+Umumnya didistilasi dari grains atau potatoes dan highly rectified. Beberapa produsen memfilter spirit melalui activated charcoal, quartz, atau media filtrasi lainnya.
 
-- **Uses:** Vodka's relatively neutral profile allows it to work with juices, soft drinks, mixers, and other cocktail ingredients without strongly dominating the drink.
+| Aspect | Detail |
+| --- | --- |
+| Uses | Profil vodka yang relatif neutral memungkinkannya cocok dengan juices, soft drinks, mixers, dan bahan cocktail lain tanpa mendominasi minuman secara kuat. |
 
 #### 2. Flavoured Vodka
 
-Made by adding flavouring materials to vodka to create flavours such as citrus, vanilla, fruit, or spice.
+Dibuat dengan menambahkan bahan flavouring ke vodka untuk menciptakan flavour seperti citrus, vanilla, fruit, atau spice.
 
-- **Examples:** Absolut Citron, Absolut Raspberri, Absolut Vanilia
-- **Uses:** Flavoured vodka adds a specific flavour through the base spirit, making it useful when a cocktail requires a pronounced fruit, citrus, vanilla, or spice character.
+| Aspect | Detail |
+| --- | --- |
+| Examples | Absolut Citron, Absolut Raspberri, Absolut Vanilia |
+| Uses | Flavoured vodka menambahkan flavour spesifik melalui base spirit, menjadikannya berguna saat cocktail membutuhkan character fruit, citrus, vanilla, atau spice yang menonjol. |
 
 #### 3. Infused Vodka
 
-Made by steeping fruits, herbs, spices, or other ingredients in vodka to extract their flavours and aromas.
+Dibuat dengan merendam (steeping) fruits, herbs, spices, atau bahan lain dalam vodka untuk mengekstraksi flavour dan aromanya.
 
-- **Examples:** Absolut Infusion Cucumber Mint
-- **Uses:** Infused vodka provides fresh, ingredient-driven flavours and allows bartenders to create distinctive house preparations with control over flavour intensity.
+| Aspect | Detail |
+| --- | --- |
+| Examples | Absolut Infusion Cucumber Mint |
+| Uses | Infused vodka memberikan flavour segar yang ingredient-driven dan memungkinkan bartenders menciptakan house preparations khas dengan kontrol atas intensitas flavour. |
 
 #### 4. Botanical Vodka / Vodka-Based Botanical Spirit
 
-Made by enhancing vodka or a vodka-based spirit with botanicals such as herbs, spices, fruits, or flowers.
+Dibuat dengan memperkaya vodka atau spirit berbasis vodka dengan botanicals seperti herbs, spices, fruits, atau flowers.
 
-- **Examples:** The Botanist, XOdis
-- **Uses:** Botanical expressions add fresh, aromatic and herbal character, making them useful when a more complex and fragrant profile is desired.
+| Aspect | Detail |
+| --- | --- |
+| Examples | The Botanist, XOdis |
+| Uses | Ekspresi botanical menambahkan character segar, aromatik, dan herbal, menjadikannya berguna saat profil yang lebih complex dan fragrant diinginkan. |
 
 #### Small Educational Note
 
 | Term | Meaning |
 | --- | --- |
-| Flavoured | Flavour is **added** to the vodka |
-| Infused | Flavour is **extracted** from ingredients steeped in the vodka |
-| Botanical | Highlights botanical ingredients; legal classification can vary by product and market |
+| Flavoured | Flavour **ditambahkan** ke vodka |
+| Infused | Flavour **diekstraksi** dari bahan yang direndam dalam vodka |
+| Botanical | Menonjolkan botanical ingredients; klasifikasi hukum dapat bervariasi tergantung produk dan pasar |
 
 ## 3. Rum
 
-Made from sugarcane juice or molasses and available in a variety of styles and flavors.
+Dibuat dari sugarcane juice atau molasses dan tersedia dalam berbagai macam style dan flavors.
 
-- **Origin:** Caribbean / Central & South America
-- **Main Ingredients:** Sugarcane Juice, Molasses
-- **Alcohol Content:** 37.5% - 50% ABV
-- **Flavor Profile:** Sweet, rich, fruity, spicy
-- **Common Cocktails:** Mojito, Daiquiri, Piña Colada
+| Aspect | Detail |
+| --- | --- |
+| Origin | Karibia / Amerika Tengah & Selatan |
+| Main Ingredients | Sugarcane Juice, Molasses |
+| Alcohol Content | 37.5% - 50% ABV |
+| Flavor Profile | Sweet, rich, fruity, spicy |
+| Common Cocktails | Mojito, Daiquiri, Piña Colada |
 
-### Popular Brands of Rum
+### Brand Rum Populer
 
 **Iconic Brands, Distinctive Origins**
 
@@ -200,9 +235,9 @@ Made from sugarcane juice or molasses and available in a variety of styles and f
 
 | Brand | Origin |
 | --- | --- |
-| Myers's Rum | Jamaica |
+| Myers's Rum | Jamaika |
 | Ron del Barrilito | Puerto Rico |
-| Lamb's Navy Original Dark | Jamaica |
+| Lamb's Navy Original Dark | Jamaika |
 | El Dorado | Guyana |
 | Gosling's Black Seal | Bermuda |
 | Rhum Barbancourt | Haiti |
@@ -221,206 +256,218 @@ Made from sugarcane juice or molasses and available in a variety of styles and f
 | Don Q Cristal | Puerto Rico |
 | Mount Gay Eclipse | Barbados |
 | Cruzan | US Virgin Islands |
-| Ron Rico | Costa Rica |
+| Ron Rico | Kosta Rika |
 | 10 Cane | Trinidad |
 
 ## 4. Gin
 
-Distilled from neutral grains and flavored primarily with juniper berries and botanicals.
+Distilled dari neutral grains dan diberi flavour terutama dengan juniper berries dan botanicals.
 
-- **Origin:** Netherlands / England
-- **Main Ingredients:** Grains, Juniper Berries, Botanicals
-- **Alcohol Content:** 37.5% - 47% ABV
-- **Flavor Profile:** Herbal, citrusy, piney, floral
-- **Common Cocktails:** Gin & Tonic, Negroni, Martini
+| Aspect | Detail |
+| --- | --- |
+| Origin | Belanda / Inggris |
+| Main Ingredients | Grains, Juniper Berries, Botanicals |
+| Alcohol Content | 37.5% - 47% ABV |
+| Flavor Profile | Herbal, citrusy, piney, floral |
+| Common Cocktails | Gin & Tonic, Negroni, Martini |
 
-### Gin Terminology
+### Terminologi Gin
 
 #### 1. London Dry Gin
 
-A gin style made by distilling agricultural spirit with botanicals. It has no added colouring and allows only a very small amount of added sweetening.
+Style gin yang dibuat dengan mendistilasi agricultural spirit bersama botanicals. Tidak memiliki added colouring dan hanya mengizinkan penambahan sweetening dalam jumlah sangat kecil.
 
-- **Note:** "London Dry" does not mean it must be made in London.
+| Aspect | Detail |
+| --- | --- |
+| Note | "London Dry" tidak berarti harus dibuat di London. |
 
 #### 2. Distilled Gin
 
-Gin made by distilling agricultural spirit with juniper and other natural botanicals. Juniper must remain the main flavour.
+Gin yang dibuat dengan mendistilasi agricultural spirit bersama juniper dan natural botanicals lainnya. Juniper harus tetap menjadi flavour utama.
 
 #### 3. Compound Gin
 
-Gin made by adding botanical flavours to agricultural spirit without necessarily redistilling it with the botanicals.
+Gin yang dibuat dengan menambahkan botanical flavours ke agricultural spirit tanpa harus mendistilasi ulang bersama botanicals.
 
 #### 4. Old Tom Gin
 
-A traditionally styled gin that is generally sweeter and softer than London Dry Gin.
+Gin bergaya tradisional yang umumnya lebih sweet dan softer daripada London Dry Gin.
 
 #### 5. Navy Strength Gin
 
-A high-strength gin traditionally associated with about 57% ABV.
+Gin berkekuatan tinggi yang secara tradisional dikaitkan dengan sekitar 57% ABV.
 
-- **Strength:** 57% ABV = 100 UK proof
+| Aspect | Detail |
+| --- | --- |
+| Strength | 57% ABV = 100 UK proof |
 
 #### 6. New Western Gin
 
-A modern style of gin where botanicals such as citrus, herbs, or flowers may stand out strongly alongside juniper.
+Style gin modern di mana botanicals seperti citrus, herbs, atau flowers dapat menonjol kuat di samping juniper.
 
 #### 7. Genever
 
-A traditional Dutch and Belgian juniper spirit and an important historical precursor to modern gin.
+Spirit juniper tradisional Belanda dan Belgia serta pendahulu historis penting bagi gin modern.
 
 #### 8. Botanicals
 
-Plants, spices, fruits, and other natural ingredients used to give gin its flavour and aroma.
+Tanaman, rempah, buah, dan bahan alami lain yang digunakan untuk memberi gin flavour dan aromanya.
 
-- **Examples:** Juniper, Coriander, Citrus Peel, Angelica, Cardamom
+| Aspect | Detail |
+| --- | --- |
+| Examples | Juniper, Coriander, Citrus Peel, Angelica, Cardamom |
 
 #### 9. Juniper
 
-An evergreen tree or shrub with small, berry-like seed cones, often blue-purple when ripe. Its distinctive flavour is the key character of gin.
+Pohon atau semak evergreen dengan kerucut biji kecil seperti berry, sering biru-ungu saat matang. Flavour khasnya adalah character utama gin.
 
 #### 10. Botanical Profile
 
-The mix of aromas and flavours created by the different botanicals in a gin.
+Campuran aroma dan flavour yang diciptakan oleh berbagai botanicals dalam gin.
 
 #### 11. Maceration
 
-Soaking botanicals in alcohol to extract their flavours and aromas.
+Merendam botanicals dalam alkohol untuk mengekstraksi flavour dan aromanya.
 
 #### 12. Vapour Infusion
 
-A method where alcohol vapour passes through botanicals and picks up their aromatic flavours.
+Metode di mana uap alkohol melewati botanicals dan menyerap flavour aromatiknya.
 
 #### 13. Dry Gin
 
-Gin with no more than 0.1 g/L of added sweetening under the EU definition. "Dry" refers to sweetness, not botanical flavour.
+Gin dengan sweetening tambahan tidak lebih dari 0.1 g/L menurut definisi EU. "Dry" mengacu pada sweetness, bukan botanical flavour.
 
 #### 14. London Dry Origin
 
-"London Dry" describes a gin style and production requirements, not where the gin is made.
+"London Dry" menggambarkan style gin dan persyaratan produksi, bukan tempat gin dibuat.
 
 ## 5. Tequila
 
-Made from blue agave plant and produced exclusively in Mexico.
+Dibuat dari tanaman blue agave dan diproduksi secara eksklusif di Meksiko.
 
-- **Origin:** Mexico
-- **Main Ingredients:** Blue Agave
-- **Alcohol Content:** 35% - 55% ABV
-- **Flavor Profile:** Earthy, herbal, citrus, peppery
-- **Common Cocktails:** Margarita, Tequila Sunrise, Paloma
+| Aspect | Detail |
+| --- | --- |
+| Origin | Meksiko |
+| Main Ingredients | Blue Agave |
+| Alcohol Content | 35% - 55% ABV |
+| Flavor Profile | Earthy, herbal, citrus, peppery |
+| Common Cocktails | Margarita, Tequila Sunrise, Paloma |
 
-### Tequila Terminology
+### Terminologi Tequila
 
 #### 1. Tequila
 
-A Mexican distilled spirit made from Blue Weber Agave under specific regulations.
+Spirit distilled Meksiko yang dibuat dari Blue Weber Agave di bawah regulasi spesifik.
 
 #### 2. 100% Agave Tequila
 
-Tequila produced using 100% of its sugars from Blue Weber Agave.
+Tequila yang diproduksi menggunakan 100% gulanya dari Blue Weber Agave.
 
 #### 3. Mixto Tequila
 
-Tequila made with at least 51% agave-derived sugars, with other permitted sugars making up the remainder.
+Tequila yang dibuat dengan setidaknya 51% agave-derived sugars, dengan gula lain yang diizinkan mengisi sisanya.
 
 #### 4. Blanco Tequila
 
-Tequila that is generally unaged or matured for less than two months; it retains a fresh agave character.
+Tequila yang umumnya unaged atau dimatangkan kurang dari dua bulan; ia mempertahankan character agave yang segar.
 
 #### 5. Joven / Oro (Young/Gold)
 
-A tequila that can be a blend of Blanco with Reposado, Añejo, or Extra Añejo, or Blanco treated with permitted ingredients.
+Tequila yang dapat berupa blend Blanco dengan Reposado, Añejo, atau Extra Añejo, atau Blanco yang diberi bahan yang diizinkan.
 
 #### 6. Reposado (Rested/Aged)
 
-Tequila matured in direct contact with oak or holm-oak wood for at least 2 months.
+Tequila yang dimatangkan dalam kontak langsung dengan kayu oak atau holm-oak setidaknya 2 bulan.
 
 #### 7. Añejo (Aged)
 
-Tequila matured in oak or holm-oak wood for at least 1 year.
+Tequila yang dimatangkan dalam kayu oak atau holm-oak setidaknya 1 tahun.
 
 #### 8. Extra Añejo (Extra Aged)
 
-Tequila matured in oak or holm-oak wood for at least 3 years.
+Tequila yang dimatangkan dalam kayu oak atau holm-oak setidaknya 3 tahun.
 
 #### 9. Abocadoado
 
-Tequila that has been treated with permitted ingredients to modify or enhance its colour, aroma, or flavour.
+Tequila yang diberi bahan yang diizinkan untuk memodifikasi atau meningkatkan warna, aroma, atau flavour-nya.
 
 #### 10. Jimador
 
-A skilled agave harvester who cuts and prepares mature agave plants for production.
+Pemanen agave terampil yang memotong dan menyiapkan tanaman agave matang untuk produksi.
 
 #### 11. Mezcal
 
-A different Mexican agave spirit, made under separate regulations; tequila is made specifically from Blue Weber Agave.
+Spirit agave Meksiko yang berbeda, dibuat di bawah regulasi terpisah; tequila dibuat khusus dari Blue Weber Agave.
 
 #### 12. Blue Weber Agave
 
-The specific agave variety used to make tequila: *Agave tequilana Weber var. azul*.
+Varietas agave spesifik yang digunakan untuk membuat tequila: *Agave tequilana Weber var. azul*.
 
 #### 13. Piña
 
-The heart of the agave, which closely resembles a pineapple and contains the sugars used to make tequila.
+Bagian jantung agave, yang sangat mirip nanas dan mengandung gula yang digunakan untuk membuat tequila.
 
 #### 14. Aguamiel
 
-The sweet sap collected from an agave plant. It is different from the cooked agave juice used to make tequila.
+Getah manis yang dikumpulkan dari tanaman agave. Ini berbeda dari jus agave matang yang digunakan untuk membuat tequila.
 
 ## 6. Brandy
 
-Distilled from wine or fruit juice and aged in oak barrels for depth.
+Distilled dari wine atau fruit juice dan di-aged dalam oak barrels untuk depth.
 
-- **Origin:** France / Spain
-- **Main Ingredients:** Wine, Fruit Juice
-- **Alcohol Content:** 36% - 60% ABV
-- **Flavor Profile:** Smooth, rich, fruity, oaky
+| Aspect | Detail |
+| --- | --- |
+| Origin | Prancis / Spanyol |
+| Main Ingredients | Wine, Fruit Juice |
+| Alcohol Content | 36% - 60% ABV |
+| Flavor Profile | Smooth, rich, fruity, oaky |
 
-### Brandy Terminology
+### Terminologi Brandy
 
 #### 1. Brandy
 
-A spirit produced by distilling wine or other fermented fruit material, and often matured in wood.
+Spirit yang diproduksi dengan mendistilasi wine atau bahan buah terfermentasi lainnya, dan sering dimatangkan dalam kayu.
 
 #### 2. Cognac
 
-A type of grape brandy produced in France's Cognac region under specific production and aging regulations.
+Jenis grape brandy yang diproduksi di kawasan Cognac, Prancis, di bawah regulasi produksi dan aging spesifik.
 
 #### 3. Armagnac
 
-A French grape brandy from the Armagnac region, traditionally distilled in an Armagnac continuous still and known for its rich, distinctive character.
+Grape brandy Prancis dari kawasan Armagnac, secara tradisional didistilasi dalam Armagnac continuous still dan dikenal karena character rich dan distinctive.
 
 #### 4. Eau-de-Vie
 
-A clear, typically unaged spirit distilled from fermented fruit or other agricultural materials. The term literally means "water of life."
+Spirit jernih yang biasanya unaged, didistilasi dari buah terfermentasi atau bahan pertanian lainnya. Istilah ini secara harfiah berarti "air kehidupan."
 
 #### 5. VS Cognac
 
-Cognac VS requires the youngest eau-de-vie to be aged for at least 2 years.
+Cognac VS mensyaratkan eau-de-vie termuda di-aged setidaknya 2 tahun.
 
 #### 6. VSOP Cognac
 
-Cognac VSOP requires the youngest eau-de-vie to be aged for at least 4 years.
+Cognac VSOP mensyaratkan eau-de-vie termuda di-aged setidaknya 4 tahun.
 
 #### 7. XO Cognac
 
-Cognac XO requires the youngest eau-de-vie to be aged for at least 10 years.
+Cognac XO mensyaratkan eau-de-vie termuda di-aged setidaknya 10 tahun.
 
 #### 8. Pomace Brandy
 
-A spirit distilled from grape marc: the skins, seeds, and stems left after pressing grapes for winemaking.
+Spirit yang didistilasi dari grape marc: kulit, biji, dan tangkai yang tersisa setelah anggur diperas untuk winemaking.
 
 #### 9. Solera
 
-A fractional blending and maturation system in which portions of older and younger spirit are regularly blended to maintain consistency and complexity.
+Sistem blending dan maturation fraksional di mana porsi spirit lebih tua dan lebih muda secara teratur dicampur untuk menjaga consistency dan complexity.
 
 #### 10. ABV
 
-Alcohol by Volume: the percentage of alcohol by volume in the spirit, shown as % ABV on the label.
+Alcohol by Volume: persentase alkohol per volume dalam spirit, ditampilkan sebagai % ABV pada label.
 
 #### 11. Aging
 
-The maturation of brandy in wooden/oak casks, which can develop colour, aroma, flavour, and texture.
+Maturation brandy dalam wooden/oak casks, yang dapat mengembangkan warna, aroma, flavour, dan tekstur.
 
 #### 12. Tasting Notes
 
-A brandy's aromas and flavours can include vanilla, oak, dried fruit, spice, and caramel, among others.
+Aroma dan flavour brandy dapat mencakup vanilla, oak, dried fruit, spice, dan caramel, dan lainnya.
