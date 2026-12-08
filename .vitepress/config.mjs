@@ -705,8 +705,6 @@ export default defineConfig({
 ['link', { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/eb-garamond-latin-400-normal.woff2', crossorigin: '' }],
 ['link', { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/eb-garamond-latin-500-normal.woff2', crossorigin: '' }],
 ['link', { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/fira-mono-latin-400-normal.woff2', crossorigin: '' }],
-['link', { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/georgia.woff2', crossorigin: '' }],
-['link', { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/segoe-ui.woff2', crossorigin: '' }],
   ],
   srcExclude: ['Templates/**', 'Scripts/**', 'kamus/**', '**/*.bak'],
   markdown: {

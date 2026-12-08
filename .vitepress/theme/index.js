@@ -100,6 +100,7 @@ function bindLocalNavFooter() {
 
 function boot() {
   if (typeof document === 'undefined') return
+  if (typeof document === 'undefined') return
   initDictionary()
   initMermaid()
   initCharts()

@@ -1,8 +1,8 @@
 :root {
-  --vp-font-family-base: 'EB Garamond';
+  --vp-font-family-base: 'EB Garamond', 'EB Garamond Fallback', 'Segoe UI', sans-serif;
   --vp-font-family-heading: 'Georgia';
   --vp-font-family-mono: 'Fira Mono';
-  --vp-font-family-body: 'EB Garamond';
+  --vp-font-family-body: 'EB Garamond', 'EB Garamond Fallback', 'Segoe UI', sans-serif;
 
   --vp-font-size-h1: 2.25rem;
   --vp-font-size-h2: 1.875rem;
@@ -54,7 +54,7 @@
 .VPLocalNavOutlineDropdown button,
 .VPLocalNavOutlineDropdown .outline-link,
 .VPLocalNavOutlineDropdown .top-link {
-  font-family: 'Segoe UI';
+  font-family: 'Segoe UI', 'Arial', sans-serif;
 }
 
 /* docs theme: typography.css */
@@ -104,7 +104,7 @@
 .vp-doc h4,
 .vp-doc h5,
 .vp-doc h6 {
-  font-family: 'Georgia';
+  font-family: 'Georgia', serif;
   font-weight: 500;
   line-height: 1.2;
   letter-spacing: 0.01em;
@@ -188,21 +188,21 @@
 
 .container > button.menu,
 .VPLocalNavOutlineDropdown > button {
-  font-family: 'Segoe UI';
+  font-family: 'Segoe UI', 'Arial', sans-serif;
   font-size: 14px;
 }
 
 .VPLastUpdated {
-  font-family: 'Segoe UI';
+  font-family: 'Segoe UI', 'Arial', sans-serif;
 }
 
 .edit-link-button {
-  font-family: 'Segoe UI';
+  font-family: 'Segoe UI', 'Arial', sans-serif;
 }
 
 .prev-next .desc,
 .prev-next .title {
-  font-family: 'Segoe UI';
+  font-family: 'Segoe UI', 'Arial', sans-serif;
 }
 
 .vp-doc .details-content a[href] {
@@ -228,7 +228,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url('/fonts/eb-garamond-latin-400-normal.woff2') format('woff2'),
+  src: local('EB Garamond'), url('/fonts/eb-garamond-latin-400-normal.woff2') format('woff2'),
        url('/fonts/eb-garamond-latin-400-normal.woff') format('woff');
 }
 @font-face {
@@ -236,7 +236,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url('/fonts/eb-garamond-latin-500-normal.woff2') format('woff2'),
+  src: local('EB Garamond'), url('/fonts/eb-garamond-latin-500-normal.woff2') format('woff2'),
        url('/fonts/eb-garamond-latin-500-normal.woff') format('woff');
 }
 @font-face {
@@ -248,6 +248,28 @@
        url('/fonts/fira-mono-latin-400-normal.woff') format('woff');
 }
 
+@font-face {
+  font-family: 'EB Garamond Fallback';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Arial');
+  size-adjust: 77.13%;
+  ascent-override: 100.7%;
+  descent-override: 29.8%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'EB Garamond Fallback';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: local('Arial');
+  size-adjust: 77.13%;
+  ascent-override: 100.7%;
+  descent-override: 29.8%;
+  line-gap-override: 0%;
+}
 /* mobile-body-20 */
 @media (max-width: 959px) {
   :root {
@@ -256,12 +278,12 @@
 }
 
 @font-face {
-  font-family: 'Georgia';
+  font-family: 'Georgia', serif;
   src: local('Georgia'), url('/fonts/georgia.woff2') format('woff2');
   font-display: swap;
 }
 @font-face {
-  font-family: 'Segoe UI';
+  font-family: 'Segoe UI', 'Arial', sans-serif;
   src: local('Segoe UI'), url('/fonts/segoe-ui.woff2') format('woff2');
   font-display: swap;
 }
