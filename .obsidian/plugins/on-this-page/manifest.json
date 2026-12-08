@@ -1,0 +1,9 @@
+{
+  "id": "on-this-page",
+  "name": "On This Page",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Dropdown TOC mirip \"On this page\" VitePress di tombol header.",
+  "author": "eggs",
+  "isDesktopOnly": false
+}

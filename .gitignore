@@ -12,7 +12,7 @@ cache/
 !.obsidian/themes/**
 .obsidian.old/
 
-# Obsidian custom plugins (hanya folder-icon & smart-img)
+# Obsidian custom plugins
 !.obsidian/plugins/
 .obsidian/plugins/*
 !.obsidian/plugins/folder-icon/
@@ -25,4 +25,6 @@ cache/
 !.obsidian/plugins/simple-steps/**
 !.obsidian/plugins/dictionary-popup/
 !.obsidian/plugins/dictionary-popup/**
+!.obsidian/plugins/on-this-page/
+!.obsidian/plugins/on-this-page/**
 .obsidian/snippets/no-scrollbar.css
