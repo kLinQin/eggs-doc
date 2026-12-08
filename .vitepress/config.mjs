@@ -160,23 +160,28 @@ function loadIconMap() {
   try { return JSON.parse(fs.readFileSync(ICON_MAP_FILE, 'utf-8')) } catch { return {} }
 }
 const ICON_MAP = loadIconMap()
+function iconImgDataUri(name) {
+  const fp = path.join(ICONS_DIR, name + '.svg')
+  if (!fs.existsSync(fp)) return ''
+  return '<img class="sidebar-icon" src="data:image/svg+xml,' + encodeURIComponent(fs.readFileSync(fp, 'utf-8')) + '" alt="" />'
+}
 function iconFor(name, key, kind) {
   const keys = Array.isArray(key) ? key : (key ? [key] : [])
   let entry = null
   for (const k of keys) { if (ICON_MAP[k]) { entry = ICON_MAP[k]; break } }
   if (entry && entry.icon) {
-    const svgMap = path.join(ICONS_DIR, entry.icon + '.svg')
-    if (fs.existsSync(svgMap)) return '<img class="sidebar-icon" src="/icons/' + entry.icon + '.svg" alt="" />'
+    const im1 = iconImgDataUri(entry.icon)
+    if (im1) return im1
   }
   if (entry && entry.inner) {
     const svg = "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'>" + entry.inner + '</svg>'
     return '<img class="sidebar-icon" src="data:image/svg+xml,' + encodeURIComponent(svg) + '" alt="" />'
   }
-  const svg = path.join(ICONS_DIR, name + '.svg')
-  if (fs.existsSync(svg)) return '<img class="sidebar-icon" src="/icons/' + name + '.svg" alt="" />'
+  const im2 = iconImgDataUri(name)
+  if (im2) return im2
   const fallback = kind === 'folder' ? 'folder' : 'file'
-  const fbSvg = path.join(ICONS_DIR, fallback + '.svg')
-  if (fs.existsSync(fbSvg)) return '<img class="sidebar-icon" src="/icons/' + fallback + '.svg" alt="" />'
+  const im3 = iconImgDataUri(fallback)
+  if (im3) return im3
   const inner = kind === 'folder'
     ? '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>'
     : '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/>'

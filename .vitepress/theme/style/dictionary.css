@@ -1,4 +1,27 @@
-.dict-word{border-bottom:1px solid var(--vp-c-brand-1);cursor:pointer}
-.dict-popup{position:fixed;z-index:9999;max-width:320px;background:var(--vp-c-bg);border:1px solid var(--vp-c-divider);padding:10px 12px;font-size:14px;color:var(--vp-c-text-1);box-shadow:0 4px 16px rgba(0,0,0,.25)}
-.dict-popup-term{font-weight:600;margin-bottom:4px}
-.dict-popup-def{color:var(--vp-c-text-2);line-height:1.5}
+.dict-word {
+  border-bottom: 1px solid var(--vp-c-brand-1);
+  cursor: pointer;
+}
+
+.dict-popup {
+  position: fixed;
+  z-index: 9999;
+  max-width: min(480px, calc(100vw - 24px));
+  background: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-divider);
+  padding: 10px 12px;
+  font-size: 16px;
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+  color: var(--vp-c-text-1);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .25);
+}
+
+.dict-popup-term {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.dict-popup-def {
+  color: var(--vp-c-text-2);
+  line-height: 1.5;
+}
