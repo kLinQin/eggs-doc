@@ -10,7 +10,8 @@ export function featuresIndicator() {
   const tryInject = () => {
     const items = document.querySelector('.VPFeatures .items')
     if (!items) return false
-    if (items.querySelector('.features-dots')) return true
+    const host = items.parentElement
+    if (!host || host.querySelector('.features-dots')) return true
     const cards = Array.from(items.querySelectorAll(':scope > .item'))
     if (cards.length < 2) return false
     const dots = document.createElement('div')
@@ -23,7 +24,7 @@ export function featuresIndicator() {
       })
       dots.appendChild(d)
     })
-    items.parentElement.appendChild(dots)
+    host.appendChild(dots)
     const sync = () => {
       const w = items.clientWidth
       const idx = Math.round(items.scrollLeft / w)
@@ -32,10 +33,8 @@ export function featuresIndicator() {
     items.addEventListener('scroll', () => requestAnimationFrame(sync), { passive: true })
     return true
   }
-  if (tryInject()) return
-  let tries = 0
   const iv = setInterval(() => {
-    tries++
-    if (tryInject() || tries > 40) clearInterval(iv)
-  }, 200)
+    tryInject()
+  }, 250)
+  setTimeout(() => clearInterval(iv), 15000)
 }
