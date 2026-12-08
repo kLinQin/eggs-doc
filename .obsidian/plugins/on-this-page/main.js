@@ -101,12 +101,13 @@ class OnThisPagePlugin extends Plugin {
   parseHeadings(src) {
     const items = [];
     const stack = [];
-    for (const line of src.split('\n')) {
-      const m = line.match(/^(#{1,6})\s+(.+?)\s*$/);
+    const lines = src.split('\n');
+    for (let idx = 0; idx < lines.length; idx++) {
+      const m = lines[idx].match(/^(#{1,6})\s+(.+?)\s*$/);
       if (!m) continue;
       const level = m[1].length;
       const title = m[2].trim();
-      const node = { level, title, children: [], element: null };
+      const node = { level, title, children: [], element: null, line: idx };
       while (stack.length && stack[stack.length - 1].level >= level) stack.pop();
       const parent = stack[stack.length - 1];
       if (parent) parent.children.push(node);
@@ -123,6 +124,7 @@ class OnThisPagePlugin extends Plugin {
         level: it.level,
         title: it.title,
         element: it.element,
+        line: it.line,
         children: this.filterTree(it.children, min, max)
       };
       if (it.level < min) {
@@ -132,6 +134,12 @@ class OnThisPagePlugin extends Plugin {
       }
     }
     return out;
+  }
+
+  filterTreeSmart(items) {
+    const filtered = this.filterTree(items, 2, 3);
+    if (filtered.length) return filtered;
+    return this.filterTree(items, 1, 6);
   }
 
   renderItems(parentUl, items, view) {
@@ -150,8 +158,54 @@ class OnThisPagePlugin extends Plugin {
     }
   }
 
+  normalizeTitle(t) {
+    return String(t || '').replace(/\s+/g, ' ').trim();
+  }
+
+  findHeadingEl(view, title) {
+    const want = this.normalizeTitle(title);
+    const preview = view.contentEl.querySelector('.markdown-preview-view');
+    if (preview) {
+      const els = preview.querySelectorAll('h1, h2, h3, h4, h5, h6');
+      for (const el of els) {
+        const got = this.normalizeTitle(el.dataset.heading || el.textContent);
+        if (got === want) return el;
+      }
+      for (const el of els) {
+        if (this.normalizeTitle(el.textContent).includes(want)) return el;
+      }
+    }
+    return null;
+  }
+
   scrollToHeading(view, node) {
-    const el = (node && node.element) || this.findHeadingEl(view, node.title);
+    const preview = view.contentEl.querySelector('.markdown-preview-view');
+    let el = (node && node.element) || null;
+    if (!el) el = this.findHeadingEl(view, node.title);
+
+    if (preview) {
+      const scroller = preview.scrollHeight > preview.clientHeight ? preview : this.getScroller(view);
+      if (el && scroller) {
+        const top = el.getBoundingClientRect().top - scroller.getBoundingClientRect().top + scroller.scrollTop - 14;
+        this.applyScroll(scroller, Math.max(0, top));
+        return;
+      }
+      if (view.editor && typeof node.line === 'number' && node.line >= 0) {
+        try {
+          view.editor.scrollIntoView({ from: { line: node.line, ch: 0 }, to: { line: node.line, ch: 0 } }, true);
+          return;
+        } catch (e) {}
+      }
+      return;
+    }
+
+    if (view.editor && typeof node.line === 'number' && node.line >= 0) {
+      try {
+        view.editor.scrollIntoView({ from: { line: node.line, ch: 0 }, to: { line: node.line, ch: 0 } }, true);
+        return;
+      } catch (e) {}
+    }
+
     if (!el) return;
     const scroller = this.getScroller(view);
     if (scroller) {
@@ -163,62 +217,30 @@ class OnThisPagePlugin extends Plugin {
   }
 
   collectHeadings(view) {
+    const src = (view.editor && view.editor.getValue()) || '';
+    const parsed = this.parseHeadings(src);
+
     const preview = view.contentEl.querySelector('.markdown-preview-view');
     if (preview) {
       const els = Array.from(preview.querySelectorAll('h1, h2, h3, h4, h5, h6'));
-      const items = [];
-      const stack = [];
-      for (const el of els) {
-        const level = Number(el.tagName[1]);
-        const title = (el.dataset.heading || el.textContent || '').trim();
-        if (!title) continue;
-        const node = { level, title, children: [], element: el };
-        while (stack.length && stack[stack.length - 1].level >= level) stack.pop();
-        const parent = stack[stack.length - 1];
-        if (parent) parent.children.push(node);
-        else items.push(node);
-        stack.push(node);
+      const flat = [];
+      const walk = (list) => {
+        for (const n of list) {
+          flat.push(n);
+          walk(n.children);
+        }
+      };
+      walk(parsed);
+      for (const n of flat) {
+        const el = els.find(e =>
+          Number(e.tagName[1]) === n.level &&
+          this.normalizeTitle(e.dataset.heading || e.textContent) === this.normalizeTitle(n.title)
+        );
+        if (el) n.element = el;
       }
-      return this.filterTree(items, 2, 3);
     }
 
-    const src = (view.editor && view.editor.getValue()) || '';
-    const parsed = this.parseHeadings(src);
-    const cm = view.contentEl.querySelector('.cm-content');
-    const headingEls = cm ? Array.from(cm.querySelectorAll('.cm-line.HyperMD-header')) : [];
-    const flat = [];
-    const walk = (list) => {
-      for (const n of list) {
-        flat.push(n);
-        walk(n.children);
-      }
-    };
-    walk(parsed);
-    const maxLen = Math.min(flat.length, headingEls.length);
-    for (let i = 0; i < maxLen; i++) {
-      flat[i].element = headingEls[i];
-    }
-    return this.filterTree(parsed, 2, 3);
-  }
-
-  findHeadingEl(view, title) {
-    const preview = view.contentEl.querySelector('.markdown-preview-view');
-    if (preview) {
-      const els = preview.querySelectorAll('h1, h2, h3, h4, h5, h6');
-      for (const el of els) {
-        if ((el.dataset.heading || el.textContent || '').trim() === title) return el;
-      }
-    }
-    const cm = view.contentEl.querySelector('.cm-content');
-    if (cm) {
-      const lines = cm.querySelectorAll('.cm-line.HyperMD-header');
-      for (const line of lines) {
-        const headerSpan = line.querySelector('span:not(.cm-formatting)');
-        const txt = headerSpan ? headerSpan.textContent.trim() : '';
-        if (txt === title) return line;
-      }
-    }
-    return null;
+    return this.filterTreeSmart(parsed);
   }
 
   getScroller(view) {

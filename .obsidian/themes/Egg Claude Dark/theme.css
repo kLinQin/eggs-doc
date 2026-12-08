@@ -70,8 +70,8 @@
 }
 
 body {
-  --font-interface: 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-text: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  --font-interface: 'Segoe UI', 'Arial', sans-serif;
+  --font-text: 'EB Garamond', Georgia, serif;
   --font-monospace: 'Fira Mono', ui-monospace, SFMono-Regular, monospace;
 }
 

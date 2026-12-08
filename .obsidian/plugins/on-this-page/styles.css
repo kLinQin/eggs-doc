@@ -4,6 +4,7 @@
   min-width: 220px;
   max-width: 360px;
   overflow-y: auto;
+  overscroll-behavior: contain;
   background: var(--background-secondary);
   border: 1px solid var(--background-modifier-border);
   border-radius: 8px;
@@ -13,12 +14,21 @@
 }
 
 .otp-header {
-  padding: 4px 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--background-secondary);
+  border-bottom: 1px solid var(--background-modifier-border);
+  padding: 4px 14px;
 }
 
 .otp-footer {
-  padding: 0 14px 4px;
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  background: var(--background-secondary);
   border-top: 1px solid var(--background-modifier-border);
+  padding: 0 14px 4px;
   margin-top: 4px;
 }
 

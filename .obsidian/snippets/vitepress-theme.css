@@ -75,14 +75,14 @@
 
 /* VitePress typography sync */
 body {
-  --font-text-theme: 'EB Garamond', Georgia, 'Times New Roman', serif;
-  --font-interface-theme: 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-text-theme: 'EB Garamond', Georgia, serif;
+  --font-interface-theme: 'Segoe UI', 'Arial', sans-serif;
   --font-monospace-theme: 'Fira Mono', ui-monospace, SFMono-Regular, monospace;
 }
 
 .markdown-preview-view,
 .markdown-source-view.mod-cm6 {
-  font-family: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  font-family: 'EB Garamond', Georgia, serif;
   font-size: 1.30rem;
   line-height: 1.30;
 }
@@ -105,7 +105,7 @@ body {
 .markdown-source-view.mod-cm6 .HyperMD-header-4,
 .markdown-source-view.mod-cm6 .HyperMD-header-5,
 .markdown-source-view.mod-cm6 .HyperMD-header-6 {
-  font-family: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  font-family: Georgia, serif;
   font-weight: 500;
   line-height: 1.2;
   letter-spacing: 0.01em;
