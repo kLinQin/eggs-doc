@@ -49,7 +49,7 @@
   line-height: 48px;
   font-size: 14px;
   font-weight: 500;
-  font-family: 'Fira Sans', sans-serif;
+  font-family: 'Segoe UI';
   color: var(--vp-c-brand-1);
   text-decoration: none;
   transition: color 0.25s;
@@ -339,6 +339,12 @@
   display: none !important;
 }
 
+
+.VPNavBarTitle .title .logo {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
 /* hapus-underline-title */
 .VPNavBarTitle.has-sidebar .title {
   border-bottom: none !important;

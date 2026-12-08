@@ -1,8 +1,8 @@
 :root {
-  --vp-font-family-base: 'EB Garamond', 'EB Garamond Fallback', Georgia, 'Times New Roman', serif;
-  --vp-font-family-heading: 'DM Serif Display', 'DM Serif Display Fallback', 'EB Garamond', Georgia, serif;
-  --vp-font-family-mono: 'Fira Mono', 'Fira Mono Fallback', ui-monospace, SFMono-Regular, monospace;
-  --vp-font-family-body: 'EB Garamond', 'EB Garamond Fallback', Georgia, 'Times New Roman', serif;
+  --vp-font-family-base: 'EB Garamond';
+  --vp-font-family-heading: 'Georgia';
+  --vp-font-family-mono: 'Fira Mono';
+  --vp-font-family-body: 'EB Garamond';
 
   --vp-font-size-h1: 2.25rem;
   --vp-font-size-h2: 1.875rem;
@@ -44,7 +44,9 @@
 }
 
 .VPNavBar,
+.VPNavBar *,
 .VPSidebar,
+.VPSidebar *,
 .VPButton,
 .VPDocAside,
 .VPFooter,
@@ -52,7 +54,7 @@
 .VPLocalNavOutlineDropdown button,
 .VPLocalNavOutlineDropdown .outline-link,
 .VPLocalNavOutlineDropdown .top-link {
-  font-family: 'Fira Sans', 'Fira Sans Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: 'Segoe UI';
 }
 
 /* docs theme: typography.css */
@@ -102,7 +104,7 @@
 .vp-doc h4,
 .vp-doc h5,
 .vp-doc h6 {
-  font-family: 'DM Serif Display', 'DM Serif Display Fallback', Georgia, 'Times New Roman', serif;
+  font-family: 'Georgia';
   font-weight: 500;
   line-height: 1.2;
   letter-spacing: 0.01em;
@@ -186,21 +188,21 @@
 
 .container > button.menu,
 .VPLocalNavOutlineDropdown > button {
-  font-family: 'Fira Sans', 'Fira Sans Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: 'Segoe UI';
   font-size: 14px;
 }
 
 .VPLastUpdated {
-  font-family: 'Fira Sans', 'Fira Sans Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: 'Segoe UI';
 }
 
 .edit-link-button {
-  font-family: 'Fira Sans', 'Fira Sans Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: 'Segoe UI';
 }
 
 .prev-next .desc,
 .prev-next .title {
-  font-family: 'Fira Sans', 'Fira Sans Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: 'Segoe UI';
 }
 
 .vp-doc .details-content a[href] {
@@ -220,80 +222,46 @@
 .vp-doc .custom-block p:first-child {
   margin-top: 0;
 }
-/* fallback font */
-@font-face {
-  font-family: 'EB Garamond Fallback';
-  src: local('Georgia');
-  size-adjust: 86%;
-  ascent-override: 85%;
-  descent-override: 22%;
-  line-gap-override: 0%;
-}
-@font-face {
-  font-family: 'DM Serif Display Fallback';
-  src: local('Georgia');
-  size-adjust: 93%;
-  ascent-override: 88%;
-}
-@font-face {
-  font-family: 'Fira Sans Fallback';
-  src: local('Segoe UI');
-  size-adjust: 98%;
-  ascent-override: 95%;
-}
-@font-face {
-  font-family: 'Fira Mono Fallback';
-  src: local('Consolas');
-  size-adjust: 94%;
-}
-
 /* paksa font-display */
 @font-face {
   font-family: 'EB Garamond';
   font-style: normal;
   font-weight: 400;
-  font-display: optional;
+  font-display: block;
+  src: url('/fonts/eb-garamond-latin-400-normal.woff2') format('woff2'),
+       url('/fonts/eb-garamond-latin-400-normal.woff') format('woff');
 }
 @font-face {
   font-family: 'EB Garamond';
   font-style: normal;
   font-weight: 500;
-  font-display: optional;
-}
-@font-face {
-  font-family: 'DM Serif Display';
-  font-style: normal;
-  font-weight: 400;
-  font-display: optional;
-}
-@font-face {
-  font-family: 'Fira Sans';
-  font-style: normal;
-  font-weight: 400;
-  font-display: optional;
-}
-@font-face {
-  font-family: 'Fira Sans';
-  font-style: normal;
-  font-weight: 500;
-  font-display: optional;
-}
-@font-face {
-  font-family: 'Fira Sans';
-  font-style: normal;
-  font-weight: 600;
-  font-display: optional;
+  font-display: block;
+  src: url('/fonts/eb-garamond-latin-500-normal.woff2') format('woff2'),
+       url('/fonts/eb-garamond-latin-500-normal.woff') format('woff');
 }
 @font-face {
   font-family: 'Fira Mono';
   font-style: normal;
   font-weight: 400;
-  font-display: optional;
+  font-display: block;
+  src: url('/fonts/fira-mono-latin-400-normal.woff2') format('woff2'),
+       url('/fonts/fira-mono-latin-400-normal.woff') format('woff');
 }
 
 /* mobile-body-20 */
 @media (max-width: 959px) {
   :root {
-    --vp-font-size-body: 1.150rem;
+    --vp-font-size-body: 1.330rem;
   }
+}
+
+@font-face {
+  font-family: 'Georgia';
+  src: url('/fonts/georgia.woff2') format('woff2');
+  font-display: block;
+}
+@font-face {
+  font-family: 'Segoe UI';
+  src: url('/fonts/segoe-ui.woff2') format('woff2');
+  font-display: block;
 }

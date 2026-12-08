@@ -702,6 +702,11 @@ export default defineConfig({
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['script', {}, "(function(){try{var m=localStorage.getItem('vp-theme-ext');if(m==='svelte'||!m){document.documentElement.setAttribute('data-svelte-theme','svelte');}}catch(e){}})();"],
+['link', { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/eb-garamond-latin-400-normal.woff2', crossorigin: '' }],
+['link', { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/eb-garamond-latin-500-normal.woff2', crossorigin: '' }],
+['link', { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/fira-mono-latin-400-normal.woff2', crossorigin: '' }],
+['link', { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/georgia.woff2', crossorigin: '' }],
+['link', { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/segoe-ui.woff2', crossorigin: '' }],
   ],
   srcExclude: ['Templates/**', 'Scripts/**', 'kamus/**', '**/*.bak'],
   markdown: {
