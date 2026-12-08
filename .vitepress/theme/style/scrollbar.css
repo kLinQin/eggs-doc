@@ -1,34 +1,24 @@
-/* venav & TOC: scrollbar disembunyikan */
-.VPSidebar,
-.VPDocAside,
-.VPDocAsideOutline {
+/* sembunyikan semua scrollbar (Firefox / IE) */
+* {
   scrollbar-width: none;
   -ms-overflow-style: none;
 }
-.VPSidebar::-webkit-scrollbar,
-.VPDocAside::-webkit-scrollbar,
-.VPDocAsideOutline::-webkit-scrollbar {
+
+/* sembunyikan semua scrollbar (WebKit/Blink) */
+*::-webkit-scrollbar {
+  width: 0;
+  height: 0;
   display: none;
 }
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: transparent;
+}
 
-/* konten: scrollbar transparan, tipis saat hover */
+/* cegah layout shift saat scrollbar hilang */
 html,
 body {
   scrollbar-gutter: stable;
-  scrollbar-width: thin;
-  scrollbar-color: var(--vp-c-brand-1) transparent;
-}
-html::-webkit-scrollbar,
-body::-webkit-scrollbar {
-  width: 4px;
-  height: 4px;
-}
-html::-webkit-scrollbar-track,
-body::-webkit-scrollbar-track {
-  background: transparent;
-}
-html::-webkit-scrollbar-thumb,
-body::-webkit-scrollbar-thumb {
-  background: var(--vp-c-brand-1);
-  border-radius: 1px;
 }

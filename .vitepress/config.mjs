@@ -295,7 +295,7 @@ function obsidianBlockquoteCalloutPlugin(md) {
       const full = tokens[firstInline].content;
       const nl = full.indexOf('\n');
       const firstLine = nl === -1 ? full : full.slice(0, nl);
-      const m = firstLine.match(/^\s*$$!([A-Za-z]+)([+-]?)$$\s*(.*)$/);
+      const m = firstLine.match(/^\s*\u005b!([A-Za-z]+)([+-]?)\u005d\s*(.*)$/);
       if (!m) continue;
       const type = m[1].toLowerCase();
       if (!LABELS[type]) continue;
@@ -715,7 +715,7 @@ md.use(markdownItSub)
 md.use(markdownItSup)
 md.use(markdownItMark)
 md.use(markdownItFootnote)
-        md.use(markdownItTaskLists, { enabled: false })
+        md.use(markdownItTaskLists, { enabled: true })
 md.use(katex, { throwOnError: false })
 md.use(mermaidFencePlugin)
 md.use(chartFencePlugin)

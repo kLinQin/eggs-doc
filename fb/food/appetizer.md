@@ -3,7 +3,7 @@
 > [!quote] The kitchen philosophy
 > First bite terbaik menentukan mood seluruh meal.
 
-## The Anatomy of a Great Appetizer
+## Anatomy
 
 Appetizer harus melakukan empat tugas sekaligus.
 
@@ -17,7 +17,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 > [!note] 5 flavor gates
 > Basic tastes adalah sweet, sour, salty, bitter, dan umami. Memorable appetizer biasanya pairs salt dengan sweet, acid dengan fat, atau bitter dengan sweet. Saat makanan terasa "flat", biasanya yang kurang adalah salt atau acid, bukan lebih banyak spice.
 
-### Kategori Appetizer
+### categories
 
 | Category | Examples | Texture character |
 |---|---|---|
@@ -34,7 +34,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 | Sit-down dinner starter | 3 hingga 4 pieces |
 | Pre-dinner grazing board | 4 hingga 5 pieces |
 
-## Appetizer Index
+## Index
 
 | # | Appetizer | Hot or cold | Hero flavor | Time |
 |---|------------|-------------|-------------|------|
@@ -51,7 +51,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 | 11 | Prosciutto-Wrapped Melon | Cold | Salty prosciutto, sweet melon | 10 min |
 | 12 | Baked Brie | Hot | Brie, honey, nuts | 25 min |
 
-## 1. Bruschetta
+### 1. Bruschetta
 
 | Aspect | Detail |
 | --- | --- |
@@ -93,7 +93,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 - iced tea
 - sparkling water dengan lemon.
 
-## 2. Caprese Skewers
+### 2. Caprese Skewers
 
 | Aspect | Detail |
 | --- | --- |
@@ -132,7 +132,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 **Pair with**    
 - Lemonade (acidity-nya mencerminkan balsamic) atau light green tea.
 
-## 3. Hummus
+### 3. Hummus
 
 | Aspect | Detail |
 | --- | --- |
@@ -172,7 +172,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 **Pair with**    
 - Cucumber Lime Cooler, yang memotong richness tahini.
 
-## 4. Guacamole
+### 4. Guacamole
 
 | Aspect | Detail |
 | --- | --- |
@@ -211,7 +211,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 **Pair with**    
 - Virgin Mojito.
 
-## 5. Stuffed Mushrooms
+### 5. Stuffed Mushrooms
 
 | Aspect | Detail |
 | --- | --- |
@@ -252,7 +252,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 **Pair with**    
 - Mulled Apple Cider jika disajikan di cool weather, atau sparkling lemonade yang agak dry.
 
-## 6. Mozzarella Sticks
+### 6. Mozzarella Sticks
 
 | Aspect | Detail |
 | --- | --- |
@@ -292,7 +292,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 **Pair with**    
 - Tomato juice atau Virgin Mary, yang sekaligus menjadi dipping sauce family.
 
-## 7. Deviled Eggs
+### 7. Deviled Eggs
 
 | Aspect | Detail |
 | --- | --- |
@@ -332,7 +332,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 **Pair with**    
 - Lemonade atau light jasmine tea, yang refreshes creamy yolk.
 
-## 8. Fresh Spring Rolls
+### 8. Fresh Spring Rolls
 
 | Aspect | Detail |
 | --- | --- |
@@ -380,7 +380,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 **Pair with**    
 - Thai-style iced tea atau Passion Punch.
 
-## 9. Loaded Nachos
+### 9. Loaded Nachos
 
 | Aspect | Detail |
 | --- | --- |
@@ -421,7 +421,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 **Pair with**    
 - Watermelon Mint Cooler atau mocktail yang banyak lime.
 
-## 10. Onion Rings
+### 10. Onion Rings
 
 | Aspect | Detail |
 | --- | --- |
@@ -461,7 +461,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 **Pair with**    
 - Ranch atau honey mustard dari bagian dressing, plus iced tea.
 
-## 11. Prosciutto-Wrapped Melon
+### 11. Prosciutto-Wrapped Melon
 
 | Aspect | Detail |
 | --- | --- |
@@ -498,7 +498,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 **Pair with**    
 - Sparkling lemonade atau cold white grape juice.
 
-## 12. Baked Brie
+### 12. Baked Brie
 
 | Aspect | Detail |
 | --- | --- |
@@ -570,7 +570,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 | 9 | Soy-Ginger | Asian savory | Soy, ginger, sesame | Mie, slaws, lettuce wraps |
 | 10 | Green Goddess | Fresh herbal | Herbs, anchovy, yogurt | Crudités, salad musim semi |
 
-## 1. Classic Vinaigrette
+### 1. Classic Vinaigrette
 
 | Aspect | Detail |
 | --- | --- |
@@ -602,7 +602,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 > [!tip] Jar method
 > Masukkan semuanya ke toples/jar bertutup rapat dan kocok kuat selama 20 detik. Hasilnya sama dan lebih mudah dibersihkan.
 
-## 2. Balsamic Dressing
+### 2. Balsamic Dressing
 
 | Aspect | Detail |
 | --- | --- |
@@ -630,7 +630,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 + Sesuaikan sweetness dan acidity sesuai selera.
 ```
 
-## 3. Ranch Dressing
+### 3. Ranch Dressing
 
 | Aspect | Detail |
 | --- | --- |
@@ -658,7 +658,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 + Dinginkan setidaknya 30 menit before serving agar flavor berkembang.
 ```
 
-## 4. Caesar Dressing
+### 4. Caesar Dressing
 
 | Aspect | Detail |
 | --- | --- |
@@ -692,7 +692,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 > [!warning] Raw egg note
 > Traditional Caesar dressing mengandung raw egg yolk. Jika kamu ingin menghindari eggs mentah, ganti egg yolk dengan 15 ml mayonnaise; teksturnya akan tetap creamy.
 
-## 5. Blue Cheese Dressing
+### 5. Blue Cheese Dressing
 
 | Aspect | Detail |
 | --- | --- |
@@ -722,7 +722,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 + Dinginkan 1 jam before serving.
 ```
 
-## 6. Thousand Island Dressing
+### 6. Thousand Island Dressing
 
 | Aspect | Detail |
 | --- | --- |
@@ -751,7 +751,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 + Store chilled; akan improves overnight.
 ```
 
-## 7. Honey Mustard Dressing
+### 7. Honey Mustard Dressing
 
 | Aspect | Detail |
 | --- | --- |
@@ -776,7 +776,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 + Sesuaikan honey atau mustard.
 ```
 
-## 8. Tahini-Lemon Dressing
+### 8. Tahini-Lemon Dressing
 
 | Aspect | Detail |
 | --- | --- |
@@ -808,7 +808,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 > [!tip] Rescue a seized tahini
 > Jika tahini dan lemon membentuk gumpalan kaku, terus tambahkan cold water satu sendok teh setiap kali sambil mengocok. Ia akan selalu kembali encer menjadi sauce.
 
-## 9. Soy-Ginger Dressing
+### 9. Soy-Ginger Dressing
 
 | Aspect | Detail |
 | --- | --- |
@@ -838,7 +838,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 + Kocok sebelum setiap pemakaian karena sesame oil akan terpisah.
 ```
 
-## 10. Green Goddess Dressing
+### 10. Green Goddess Dressing
 
 | Aspect | Detail |
 | --- | --- |
@@ -881,7 +881,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 
 Mise en place berarti "everything in its place". Chop, measure, dan portion all ingredients sebelum mulai memasak. 
 
-### Aturan suhu
+### Temperature rules
 
 | Situation | Requirement |
 |---|---|
@@ -892,7 +892,7 @@ Mise en place berarti "everything in its place". Chop, measure, dan portion all 
 > [!warning] Danger zone
 > Makanan yang ditahan antara 4°C dan 60°C lebih dari 2 jam memasuki bacterial danger zone. Saat party, jangan biarkan dips dan cheese di luar sepanjang malam tanpa refreshing platter.
 
-### Penggantian diet
+### Dietary
 
 | Restriction | Swap |
 |---|---|

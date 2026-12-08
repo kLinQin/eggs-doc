@@ -3,11 +3,11 @@
 > [!INFO]
 > Beer, salah satu minuman beralkohol tertua dan paling banyak dikonsumsi di dunia.
 
-## Jenis Utama Beer
+## Jenis Utama
 
 Beer umumnya dibagi menjadi dua kategori utama: **Ales** dan **Lagers**. Pengelompokan ini bergantung pada jenis ragi (yeast) yang digunakan selama fermentasi dan suhu fermentasi beer tersebut.
 
-### Ale vs. Lager: Dua Kategori Utama
+### Ale vs. Lager
 
 ```tabs
 tab: Ales
