@@ -1,8 +1,8 @@
 :root {
-  --vp-font-family-base: 'EB Garamond', 'EB Garamond Fallback', 'Segoe UI', sans-serif;
+  --vp-font-family-base: 'EB Garamond', Georgia, serif;
   --vp-font-family-heading: 'Georgia';
   --vp-font-family-mono: 'Fira Mono';
-  --vp-font-family-body: 'EB Garamond', 'EB Garamond Fallback', 'Segoe UI', sans-serif;
+  --vp-font-family-body: 'EB Garamond', Georgia, serif;
 
   --vp-font-size-h1: 2.25rem;
   --vp-font-size-h2: 1.875rem;
@@ -286,4 +286,14 @@
   font-family: 'Segoe UI', 'Arial', sans-serif;
   src: local('Segoe UI'), url('/fonts/segoe-ui.woff2') format('woff2');
   font-display: swap;
+}
+.VPSidebarItem.level-0 .text.text {
+  font-weight: 600;
+}
+.VPSidebarItem.level-1 .text.text,
+.VPSidebarItem.level-2 .text.text,
+.VPSidebarItem.level-3 .text.text,
+.VPSidebarItem.level-4 .text.text,
+.VPSidebarItem.level-5 .text.text {
+  font-weight: 400;
 }
