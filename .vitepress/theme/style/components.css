@@ -141,7 +141,7 @@ div.tabs input:nth-of-type(5):checked ~ .tab-labels label:nth-of-type(5) {
 .vp-callout {
   padding: 0 !important;
   margin: 16px 0 !important;
-  border-radius: 6px !important;
+  border-radius: none !important;
   overflow: hidden;
 }
 .vp-callout > summary.custom-block-title {

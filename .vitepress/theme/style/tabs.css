@@ -2,7 +2,7 @@
   --tabs-border-color: var(--vp-c-divider);
   margin: 16px 0;
   border: 1px solid var(--tabs-border-color);
-  border-radius: 8px;
+  border-radius: none;
   overflow: hidden;
   background: var(--vp-c-bg);
 }
@@ -23,8 +23,7 @@
   align-items: center;
   justify-content: center;
   min-width: 0;
-  padding: 10px 18px;
-  font-size: 0.875rem;
+  padding: 5px 18px;
   font-weight: 600;
   line-height: 1.4;
   color: var(--vp-c-text-2);
@@ -58,7 +57,7 @@
   text-overflow: ellipsis;
 }
 .tabs-contents { background: var(--vp-c-bg); }
-.tabs-content { display: none; padding: 20px 24px; }
+.tabs-content { display: none; padding: 16px 16px; }
 .tabs-content-active { display: block; }
 @media (max-width: 640px) {
   .tabs-nav-item-wrapper { flex-wrap: wrap; }

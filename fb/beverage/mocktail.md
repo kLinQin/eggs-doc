@@ -1,70 +1,64 @@
 # Mocktails
 
-> [!info] About this guide
-> This guide covers everything you need to build great non-alcoholic drinks: the definition and history, tools and techniques, simple building blocks, twelve complete recipes, troubleshooting, and an FAQ. All liquid quantities are in milliliters (ml); solid ingredients are in grams (g).
+## Apa itu Mocktail?
 
-## What Is a Mocktail?
+**Mocktail** adalah mixed drink yang dibuat tanpa alcohol. Kata ini adalah portmanteau dari *mock* dan *cocktail*, dan menggambarkan versi non-alcohol dari classic cocktail atau  original drink yang dibuat dari juices, sodas, syrups, herbs, dan garnishes.
 
-A **mocktail** is a mixed drink made without alcohol. The word is a portmanteau of *mock* and *cocktail*, and it describes any non-alcoholic version of a classic cocktail or an original drink built from juices, sodas, syrups, herbs, and garnishes.
+> [!note] short version
+> Mocktail = nol alcohol + craftsmanship. Yang baik bukan sekadar juice dengan es. menyeimbangkan elemen sweet, sour, bitter, dan aromatik seperti cocktail sungguhan.
 
-> [!note] The short version
-> Mocktail = zero alcohol + craftsmanship. A good one is not just juice over ice. It balances sweet, sour, bitter, and aromatic elements just like a real cocktail.
-
-> [!note] Did you know?
-> "Non-alcoholic" is not always "zero alcohol." Some ingredients such as bitters, vanilla extract, non-alcoholic beer, and kombucha can still contain small amounts of alcohol. See the FAQ for details.
-
-## Essential Bar Tools
+## Tools
 
 | Tool | Use |
 |---|---|
-| Cocktail shaker | For drinks with juice, cream, or muddled herbs |
-| Jigger or measuring cup | Accurate 15 / 30 / 45 / 60 ml pours |
-| Hawthorne or fine strainer | Removes ice and pulp when pouring |
-| Muddler | Gently presses fruit and herbs to release flavor |
-| Bar spoon | Stirring and layering |
-| Ice molds | Clear, slow-melting ice for better dilution control |
-| Juicer or citrus press | Fresh juice (always better than bottled) |
-| Peeler | Citrus ribbons for garnish |
-| Glassware | Highball, rocks, coupe, Collins, hurricane, or mug |
+| Cocktail shaker | Untuk minuman dengan juice, cream, atau herbs yang di-muddle |
+| Jigger atau  measuring cup | Accurate 15, 30, 45, 60 ml pours |
+| Hawthorne atau fine strainer | Removes ice dan pulp saat pouring|
+| Muddler | Press buah dan herbs untuk release flavor |
+| Bar spoon | Stirring dan layering |
+| Ice molds | Es bening yang meleleh lambat untuk kontrol dilution lebih baik |
+| Juicer atau citrus press | Jus segar (selalu lebih baik daripada kemasan) |
+| Peeler | Pita citrus untuk garnish |
+| Glassware | Highball, rocks, coupe, Collins, hurricane, atau mug |
 
 > [!tip] Buy a jigger
-> A jigger is the single most useful tool for consistency. Home pours are often 2–3× larger than intended, which throws off the balance of a recipe.
+> Jigger adalah alat paling berguna untuk konsistensi. Tuang di rumah sering 2–3× lebih besar dari yang dimaksud, yang merusak keseimbangan resep.
 
-## Core Techniques
+## Teknik Inti
 
 ### Shaking
 
-Shake drinks with citrus, cream, or herbs in a shaker filled about ⅔ with ice. Shake hard for 10–15 seconds, then strain.
+Kocok minuman dengan citrus, cream, atau herbs dalam shaker yang diisi sekitar ⅔ es. Kocok kuat selama 10–15 detik, lalu saring.
 
 > [!note]- When to shake, not stir
 > 
-> Shake when the drink has juice, dairy, egg white (or aquafaba), or muddled fruit; these need vigorous mixing and aeration. Stir only when every ingredient is already clear and liquid, like soda-based highballs.
+> Kocok saat minuman mengandung juice, dairy, egg white (atau aquafaba), atau buah yang di-muddle; semua ini membutuhkan pencampuran kuat dan aerasi. Aduk hanya saat semua bahan sudah jernih dan cair, seperti highballs berbasis soda.
 
 ### Stirring
 
-For cold, clear builds (like a sparkling citrus cooler), stir briefly in the glass with a bar spoon to blend without losing carbonation.
+Untuk build dingin dan jernih (seperti sparkling citrus cooler), aduk sebentar di gelas dengan bar spoon untuk mencampur tanpa kehilangan carbonation.
 
 ### Muddling
 
-Press fruit and herbs gently with a muddler, about 4–6 light twists, to release oils and juices. Never crush to a pulp.
+Tekan buah dan herbs dengan lembut menggunakan muddler, sekitar 4–6 putaran ringan, untuk melepaskan minyak dan jus. Jangan pernah menghancurkan hingga menjadi bubur.
 
 > [!warning] Don't over-muddle
-> Over-muddling citrus peel or mint releases bitter pith and chlorophyll, which makes the drink taste vegetal and harsh.
+> Terlalu banyak meng-muddle kulit citrus atau mint melepaskan pith dan chlorophyll yang bitter, yang membuat minuman terasa vegetal dan kasar.
 
 ### Layering & Floating
 
-Pour denser syrups (like grenadine) slowly over the back of a spoon so they sink beneath lighter liquids, creating distinct layers.
+Tuang syrups lebih padat (seperti grenadine) perlahan di atas punggung sendok sehingga tenggelam di bawah cairan lebih ringan, menciptakan lapisan yang jelas.
 
 > [!note]- Why grenadine sinks
 > 
-> Grenadine is denser than most juices because of its sugar content. That is why it settles at the bottom of a Sunrise long after you pour it.
+> Grenadine lebih padat daripada kebanyakan juice karena kandungan gulanya. Itulah sebabnya mengendap di dasar Sunrise lama setelah dituang.
 
 ### Carbonating
 
-Finish drinks with cold soda, tonic, or ginger ale. Add carbonation last and stir only once or twice to keep the fizz.
+Akhiri minuman dengan soda dingin, tonic, atau ginger ale. Tambahkan carbonation terakhir dan aduk hanya sekali atau dua kali untuk menjaga fizz.
 
 > [!tip] Keep it cold
-> Always store sodas and juices in the fridge. Warm carbonated drinks foam over and go flat faster.
+> Selalu simpan sodas dan juices di kulkas. Minuman berkarbonasi hangat cepat berbusa dan gosong.
 
 ## Building Blocks
 
@@ -72,23 +66,23 @@ Finish drinks with cold soda, tonic, or ginger ale. Add carbonation last and sti
 
 | Sweetener | How to use |
 |---|---|
-| Simple syrup (1:1) | Standard sweetness, dissolves instantly |
-| Rich simple syrup (2:1) | Sweeter, thicker, good for sour drinks |
-| Honey syrup (1:1 honey + warm water) | Floral, earthy |
-| Agave nectar | Mild, dissolves in cold liquids |
-| Grenadine | Pomegranate syrup, sweet, red, and dense |
+| Simple syrup (1:1) | Sweetness standar, larut seketika |
+| Rich simple syrup (2:1) | Lebih sweet, lebih kental, cocok untuk minuman sour |
+| Honey syrup (1:1 madu + air hangat) | Floral, earthy |
+| Agave nectar | Ringan, larut dalam cairan dingin |
+| Grenadine | Sirup delima, sweet, merah, dan padat |
 
 > [!tip] Make simple syrup
-> Dissolve 100 g sugar into 100 ml hot water (1:1) and cool before use. A 2:1 version keeps longer and gives a thicker mouthfeel.
+> Larutkan 100 g gula ke dalam 100 ml air panas (1:1) dan dinginkan sebelum digunakan. Versi 2:1 bertahan lebih lama dan memberikan mouthfeel lebih kental.
 
 ### Mixers & Sodas
 
 | Mixer | Character |
 |---|---|
-| Soda water / club soda | Neutral fizz |
+| Soda water / club soda | Fizz netral |
 | Tonic water | Bitter, quinine-forward |
-| Ginger ale | Sweet, mild ginger |
-| Ginger beer | Stronger, spicier ginger |
+| Ginger ale | Sweet, jahe ringan |
+| Ginger beer | Jahe lebih kuat dan lebih spicy |
 | Cola | Caramel, sweet |
 | Lemon-lime soda | Citrus, sweet |
 
@@ -105,30 +99,30 @@ Finish drinks with cold soda, tonic, or ginger ale. Add carbonation last and sti
 | Passion fruit pulp | 30–60 ml |
 
 > [!danger] True zero-alcohol rules
-> If a guest must avoid alcohol entirely, including children, pregnant people, or those in recovery, check every label. Bitters and vanilla extract contain alcohol (bitters are often 35–45% ABV), and kombucha or "non-alcoholic" beer can contain up to about 0.5% ABV. When in doubt, leave the ingredient out.
+> Jika seorang tamu harus menghindari alcohol sepenuhnya, termasuk anak-anak, ibu hamil, atau mereka yang dalam pemulihan, periksa setiap label. Bitters dan vanilla extract mengandung alcohol (bitters sering 35–45% ABV), dan kombucha atau bir "non-alcoholic" dapat mengandung hingga sekitar 0.5% ABV. Jika ragu, tinggalkan bahan tersebut.
 
 ## Recipe Index
 
 | # | Mocktail | Base flavor | Type | Served |
 |---|----------|-------------|------|--------|
-| 1 | Virgin Mojito | Lime, mint, soda | Highball | Cold |
-| 2 | Shirley Temple | Ginger ale, grenadine | Highball | Cold |
-| 3 | Roy Rogers | Cola, grenadine | Highball | Cold |
-| 4 | Virgin Mary | Tomato, savory spices | Highball | Cold |
+| 1 | Virgin Mojito | Lime, mint, soda | Highball | Dingin |
+| 2 | Shirley Temple | Ginger ale, grenadine | Highball | Dingin |
+| 3 | Roy Rogers | Cola, grenadine | Highball | Dingin |
+| 4 | Virgin Mary | Tomato, savory spices | Highball | Dingin |
 | 5 | Virgin Piña Colada | Pineapple, coconut | Frozen | Blended |
-| 6 | Watermelon Mint Cooler | Watermelon, lime | Highball | Cold |
-| 7 | Berry Basil Spritz | Berries, basil, lemon | Spritz | Cold |
-| 8 | Cucumber Lime Cooler | Cucumber, lime | Highball | Cold |
-| 9 | Sunrise Surprise | Orange, grenadine | Layered | Cold |
-| 10 | Lavender Lemonade Sparkler | Lavender, lemon | Spritz | Cold |
-| 11 | Passion Punch | Passion fruit, orange, ginger | Punch | Cold |
-| 12 | Mulled Apple Cider | Apple, warm spices | Warm | Hot |
+| 6 | Watermelon Mint Cooler | Watermelon, lime | Highball | Dingin |
+| 7 | Berry Basil Spritz | Berries, basil, lemon | Spritz | Dingin |
+| 8 | Cucumber Lime Cooler | Cucumber, lime | Highball | Dingin |
+| 9 | Sunrise Surprise | Orange, grenadine | Layered | Dingin |
+| 10 | Lavender Lemonade Sparkler | Lavender, lemon | Spritz | Dingin |
+| 11 | Passion Punch | Passion fruit, orange, ginger | Punch | Dingin |
+| 12 | Mulled Apple Cider | Apple, warm spices | Warm | Panas |
 
 ## 1. Virgin Mojito
 
-A rum-free mojito: bright lime, fresh mint, and soda over crushed ice. This is the gateway mocktail.
+Mojito tanpa rum: lime cerah, mint segar, dan soda di atas es serut. Ini adalah gerbang menuju dunia mocktail.
 
-**At a glance:** Sour-sweet • Light, effervescent • Serve ice-cold
+**At a glance:** Sour-sweet • Light, effervescent • Sajikan sangat dingin
 
 | Ingredient | Amount |
 |---|---|
@@ -139,27 +133,27 @@ A rum-free mojito: bright lime, fresh mint, and soda over crushed ice. This is t
 | Crushed ice | 150 g |
 
 ```steps
-+ Muddle the mint
-+ Lightly muddle the mint with lime juice and simple syrup in a highball glass.
-+ Fill with crushed ice
-+ Pack the glass with crushed ice.
-+ Top with soda
-+ Pour soda water over the ice and stir once or twice.
++ Muddle mint
++ Muddle mint secara ringan dengan lime juice dan simple syrup dalam gelas highball.
++ Isi dengan es serut
++ Padatkan gelas dengan crushed ice.
++ Tambahkan soda di atas
++ Tuang soda water di atas es dan aduk sekali atau dua kali.
 + Garnish
-+ Add a lime wheel and a mint sprig. Serve with a straw.
++ Tambahkan irisan lime dan setangkai mint. Sajikan dengan sedotan.
 ```
 
 > [!tip] Smack the mint
-> Slap a mint sprig between your palms before garnishing; this releases its oils and makes the aroma noticeably stronger.
+> Tepuk setangkai mint di antara telapak tanganmu sebelum garnish; ini melepaskan minyaknya dan membuat aroma jauh lebih kuat.
 
 > [!note] You nailed it if...
-> The drink tastes bright and minty up front, with a clean, slightly tart finish. If it tastes flat, add a splash more soda.
+> Minuman terasa cerah dan minty di awal, dengan finish bersih dan sedikit tart. Jika terasa datar, tambahkan sedikit soda lagi.
 
 ## 2. Shirley Temple
 
-A classic sweet, fizzy highball of ginger ale, grenadine, and a cherry. It was popularized in the 1930s and named after the child actress Shirley Temple, though the exact origin is debated among different bars and restaurants of that era.
+Highball manis klasik yang berbuih dari ginger ale, grenadine, dan ceri. dipopulerkan pada 1930-an dan dinamai menurut aktris cilik Shirley Temple, meski asal-usul pastinya diperdebatkan di berbagai bar dan restoran era itu.
 
-**At a glance:** Sweet, fruity • Light and bubbly • Serve over ice
+**At a glance:** Sweet, fruity • Light dan bubbly • Sajikan dengan es
 
 | Ingredient | Amount |
 |---|---|
@@ -170,25 +164,25 @@ A classic sweet, fizzy highball of ginger ale, grenadine, and a cherry. It was p
 | Ice | 150 g |
 
 ```steps
-+ Fill the glass
-+ Fill a highball glass with ice.
-+ Add grenadine
-+ Pour the grenadine over the ice.
-+ Top with ginger ale
-+ Add ginger ale and stir gently to create a gradient of color.
++ Isi gelas
++ Isi gelas highball dengan es.
++ Tambahkan grenadine
++ Tuang grenadine di atas es.
++ Tambahkan ginger ale
++ Tambahkan ginger ale dan aduk perlahan untuk menciptakan gradasi warna.
 + Garnish
-+ Garnish with an orange slice and a maraschino cherry.
++ Garnish dengan irisan jeruk dan maraschino cherry.
 ```
 
 > [!note]- Shirley Temple vs. Roy Rogers
 > 
-> Both are sweet cherry-tinged sodas. The Shirley Temple uses ginger ale; the Roy Rogers uses cola. Both are named after famous American entertainers of the mid-20th century.
+> Keduanya adalah soda manis bernuansa ceri. Shirley Temple menggunakan ginger ale; Roy Rogers menggunakan cola. Keduanya dinamai menurut entertainer Amerika terkenal pertengahan abad ke-20.
 
 ## 3. Roy Rogers
 
-The cola cousin of the Shirley Temple: sweet cola, grenadine, and a cherry, named after the singing cowboy actor.
+Saudara cola dari Shirley Temple: cola manis, grenadine, dan ceri, dinamai menurut aktor koboi penyanyi.
 
-**At a glance:** Sweet, caramel-cherry • Fizzy • Serve over ice
+**At a glance:** Sweet, caramel-cherry • Fizzy • Sajikan dengan es
 
 | Ingredient | Amount |
 |---|---|
@@ -198,24 +192,24 @@ The cola cousin of the Shirley Temple: sweet cola, grenadine, and a cherry, name
 | Ice | 150 g |
 
 ```steps
-+ Fill the glass
-+ Fill a glass with ice.
-+ Add grenadine
-+ Pour the grenadine over the ice.
-+ Top with cola
-+ Add cola and stir gently.
++ Isi gelas
++ Isi gelas dengan es.
++ Tambahkan grenadine
++ Tuang grenadine di atas es.
++ Tambahkan cola
++ Tambahkan cola dan aduk perlahan.
 + Garnish
-+ Drop in a maraschino cherry.
++ Masukkan maraschino cherry.
 ```
 
 > [!warning] Balance the sweetness
-> Cola is already very sweet. Use 10 ml of grenadine first, taste, then add more if needed, since grenadine can quickly make this drink cloying.
+> Cola sudah sangat sweet. Gunakan 10 ml grenadine dulu, cicipi, lalu tambahkan lagi jika perlu, karena grenadine dapat dengan cepat membuat minuman ini terlalu manis.
 
 ## 4. Virgin Mary
 
-A savory tomato-based mocktail, modeled on the Bloody Mary. It is almost a cold soup, and it is excellent at brunch.
+Mocktail savory berbasis tomat, meniru Bloody Mary. hampir seperti sup dingin, dan sangat baik untuk brunch.
 
-**At a glance:** Savory, umami, spicy • Thick, rich • Serve chilled
+**At a glance:** Savory, umami, spicy • Kental, rich • Sajikan dingin
 
 | Ingredient | Amount |
 |---|---|
@@ -229,27 +223,27 @@ A savory tomato-based mocktail, modeled on the Bloody Mary. It is almost a cold 
 | Celery stick, for garnish | 1 |
 
 ```steps
-+ Build the base
-+ Fill a highball glass with ice.
-+ Combine flavors
-+ Add tomato juice, lemon juice, Worcestershire, hot sauce, celery salt, and pepper.
-+ Stir
-+ Stir well until evenly blended.
++ Bangun base
++ Isi gelas highball dengan es.
++ Gabungkan flavor
++ Tambahkan tomato juice, lemon juice, Worcestershire, hot sauce, celery salt, dan pepper.
++ Aduk
++ Aduk rata hingga tercampur merata.
 + Garnish
-+ Garnish with a celery stick and, optionally, a lemon wedge.
++ Garnish dengan batang seledri dan, opsional, irisan lemon.
 ```
 
 > [!warning] Check the Worcestershire
-> Traditional Worcestershire sauce contains anchovies (not vegetarian) and can contain trace alcohol. Use a vegan or alcohol-free brand if either matters to you.
+> Saus Worcestershire tradisional mengandung ikan teri (bukan vegetarian) dan dapat mengandung sedikit alcohol. Gunakan merek vegan atau bebas alcohol jika salah satunya penting bagimu.
 
 > [!tip] Make it a meal
-> Add a skewer of cherry tomatoes, olives, or cucumber for a garnished, filling brunch drink.
+> Tambahkan tusukan tomat ceri, zaitun, atau mentimun untuk minuman brunch yang dihias dan mengenyangkan.
 
 ## 5. Virgin Piña Colada
 
-A frozen, creamy blend of pineapple and coconut. It is the non-alcoholic version of the tropical classic, which originated in Puerto Rico in the 1950s, typically credited to bartenders at the Caribe Hilton in San Juan, though other origins have also been claimed.
+Blend beku dan creamy dari nanas dan kelapa. Ini adalah versi non-alcohol dari klasik tropis, yang berasal dari Puerto Rico pada 1950-an, biasanya dikaitkan dengan bartenders di Caribe Hilton di San Juan, meski asal-usul lain juga pernah diklaim.
 
-**At a glance:** Tropical, creamy-sweet • Thick, frozen • Serve blended
+**At a glance:** Tropical, creamy-sweet • Kental, beku • Sajikan blended
 
 | Ingredient | Amount |
 |---|---|
@@ -260,24 +254,24 @@ A frozen, creamy blend of pineapple and coconut. It is the non-alcoholic version
 | Maraschino cherry, optional | 1 |
 
 ```steps
-+ Blend
-+ Combine pineapple juice, coconut cream, and crushed ice in a blender.
-+ Process
-+ Blend until smooth and slushy, about 20–30 seconds.
-+ Pour
-+ Pour into a hurricane glass or tall glass.
++ Blender
++ Campurkan pineapple juice, coconut cream, dan crushed ice dalam blender.
++ Proses
++ Blender hingga smooth dan slushy, sekitar 20–30 detik.
++ Tuang
++ Tuang ke gelas hurricane atau gelas tinggi.
 + Garnish
-+ Garnish with a pineapple wedge and cherry.
++ Garnish dengan potongan nanas dan ceri.
 ```
 
 > [!tip] Coconut cream, not coconut milk
-> Coconut cream is thick and rich; coconut milk is thin and watery. Using milk will make a watery, less satisfying colada.
+> Coconut cream kental dan rich; coconut milk tipis dan encer. Menggunakan milk akan menghasilkan colada yang encer dan kurang memuaskan.
 
 ## 6. Watermelon Mint Cooler
 
-An intensely refreshing summer drink made from watermelon, lime, and mint. Watermelon is about 90% water, so no extra liquid is needed.
+Minuman musim panas yang sangat menyegarkan, dibuat dari semangka, lime, dan mint. Semangka sekitar 90% air, jadi tidak perlu cairan tambahan.
 
-**At a glance:** Subtly sweet • Light, watery • Serve ice-cold
+**At a glance:** Subtly sweet • Light, watery • Sajikan sangat dingin
 
 | Ingredient | Amount |
 |---|---|
@@ -289,24 +283,24 @@ An intensely refreshing summer drink made from watermelon, lime, and mint. Water
 | Ice | 150 g |
 
 ```steps
-+ Puree the watermelon
-+ Blend the watermelon until smooth, then strain if you prefer a clear juice.
++ Blender semangka
++ Blender semangka hingga smooth, lalu saring jika kamu menginginkan juice bening.
 + Muddle mint
-+ Lightly muddle the mint with lime juice in a glass.
-+ Assemble
-+ Add ice, watermelon puree, and a splash of soda if you want fizz.
++ Muddle mint secara ringan dengan lime juice dalam gelas.
++ Rangkai
++ Tambahkan es, semangka puree, dan sedikit soda jika ingin berbuih.
 + Garnish
-+ Stir gently and garnish with a mint sprig.
++ Aduk perlahan dan garnish dengan setangkai mint.
 ```
 
 > [!tip] Seasonal tip
-> Freeze watermelon chunks instead of using ice cubes, so the drink gets colder without being diluted.
+> Bekukan potongan semangka sebagai pengganti es batu, sehingga minuman lebih dingin tanpa menjadi encer.
 
 ## 7. Berry Basil Spritz
 
-A tart, herbaceous spritz built on blended berries, basil, lemon, and soda. Basil and berries are a surprisingly good match.
+Spritz tart dan herbaceous yang dibangun di atas berry yang di-blender, basil, lemon, dan soda. Basil dan berry adalah paduan yang sangat cocok.
 
-**At a glance:** Sweet-tart, herbal • Light, bubbly • Serve cold
+**At a glance:** Sweet-tart, herbal • Light, bubbly • Sajikan dingin
 
 | Ingredient | Amount |
 |---|---|
@@ -319,23 +313,23 @@ A tart, herbaceous spritz built on blended berries, basil, lemon, and soda. Basi
 
 ```steps
 + Muddle
-+ Muddle berries, basil, simple syrup, and lemon juice in a shaker.
-+ Shake
-+ Add ice and shake for 10 seconds.
++ Muddle berry, basil, simple syrup, dan lemon juice dalam shaker.
++ Kocok
++ Tambahkan es dan kocok selama 10 detik.
 + Double strain
-+ Strain into a glass filled with fresh ice to remove seeds and pulp.
-+ Top and garnish
-+ Top with soda and garnish with a basil leaf and a berry.
++ Saring ke gelas yang diisi es segar untuk membuang biji dan pulp.
++ Tambahkan soda dan garnish
++ Tambahkan soda di atas dan garnish dengan daun basil dan satu berry.
 ```
 
 > [!tip] Double strain
-> Pour through both a Hawthorne strainer and a fine mesh sieve. This keeps the drink clean and prevents a gritty, seedy mouthfeel.
+> Tuang melalui Hawthorne strainer dan saringan mesh halus. Ini menjaga minuman tetap bersih dan mencegah mouthfeel berpasir dan berbiji.
 
 ## 8. Cucumber Lime Cooler
 
-A crisp, spa-like cooler. Cucumber gives a clean, vegetal freshness that pairs beautifully with lime and soda.
+Cooler yang crisp dan seperti spa. Mentimun memberikan kesegaran vegetal yang bersih, berpadu indah dengan lime dan soda.
 
-**At a glance:** Fresh, vegetal • Light, crisp • Serve cold
+**At a glance:** Fresh, vegetal • Light, crisp • Sajikan dingin
 
 | Ingredient | Amount |
 |---|---|
@@ -347,25 +341,25 @@ A crisp, spa-like cooler. Cucumber gives a clean, vegetal freshness that pairs b
 | Cucumber ribbon, for garnish | 1 |
 
 ```steps
-+ Blend cucumber
-+ Blend cucumber chunks until smooth, then strain to extract juice (about 60–75 ml).
-+ Build
-+ In a glass with ice, combine cucumber juice, lime juice, and simple syrup.
-+ Top with soda
-+ Add soda water and stir gently.
++ Blender mentimun
++ Blender potongan mentimun hingga smooth, lalu saring untuk mengekstraksi juice (sekitar 60–75 ml).
++ Rangkai
++ Dalam gelas berisi es, gabungkan cucumber juice, lime juice, dan simple syrup.
++ Tambahkan soda
++ Tambahkan soda water dan aduk perlahan.
 + Garnish
-+ Garnish with a cucumber ribbon.
++ Garnish dengan pita mentimun.
 ```
 
 > [!note]- Use English cucumber
 > 
-> English (seedless) cucumbers have thinner skins and fewer seeds than field cucumbers, giving a cleaner juice with less bitterness. Peeling is optional.
+> Mentimun English (tanpa biji) memiliki kulit lebih tipis dan biji lebih sedikit daripada mentimun kebun, menghasilkan juice lebih bersih dengan bitterness lebih sedikit. Mengupas opsional.
 
 ## 9. Sunrise Surprise
 
-A layered, alcohol-free take on the Tequila Sunrise: bright orange juice with a sinking grenadine layer. No tequila, just the gradient.
+Versi berlapis tanpa alcohol dari Tequila Sunrise: orange juice cerah dengan lapisan grenadine yang tenggelam. Tanpa tequila, hanya gradasinya.
 
-**At a glance:** Sweet, citrusy • Light • Serve layered over ice
+**At a glance:** Sweet, citrusy • Light • Sajikan berlapis dengan es
 
 | Ingredient | Amount |
 |---|---|
@@ -376,27 +370,27 @@ A layered, alcohol-free take on the Tequila Sunrise: bright orange juice with a 
 | Ice | 150 g |
 
 ```steps
-+ Fill with ice
-+ Fill a tall glass with ice.
-+ Add orange juice
-+ Pour in the orange juice.
-+ Layer the grenadine
-+ Slowly pour the grenadine over the back of a spoon so it sinks to the bottom.
++ Isi dengan es
++ Isi gelas tinggi dengan es.
++ Tambahkan orange juice
++ Tuang orange juice.
++ Layer grenadine
++ Tuang grenadine perlahan di atas punggung sendok sehingga tenggelam ke dasar.
 + Garnish
-+ Garnish with an orange slice and cherry. Do not stir.
++ Garnish dengan irisan jeruk dan ceri. Jangan aduk.
 ```
 
 > [!tip] Patience with the pour
-> Pour the grenadine in one slow, steady stream. If you pour too fast, it will mix and lose the gradient.
+> Tuang grenadine dalam satu aliran lambat dan stabil. Jika pouringterlalu cepat, akan tercampur dan kehilangan gradasi.
 
 > [!warning] Serve immediately
-> The layers will eventually blend. Enjoy the look while it lasts; the drink tastes the same either way.
+> Lapisan pada akhirnya akan menyatu. Nikmati tampilannya selagi masih ada; rasa minumannya tetap sama.
 
 ## 10. Lavender Lemonade Sparkler
 
-A floral, tart sparkling lemonade. Lavender syrup is easy to make, and a little goes a long way.
+Lemonade sparkling yang floral dan tart. Syrup lavender mudah dibuat, dan sedikit saja sudah cukup.
 
-**At a glance:** Floral, tart-sweet • Light, bubbly • Serve cold
+**At a glance:** Floral, tart-sweet • Light, bubbly • Sajikan dingin
 
 | Ingredient | Amount |
 |---|---|
@@ -404,27 +398,27 @@ A floral, tart sparkling lemonade. Lavender syrup is easy to make, and a little 
 | Lavender syrup | 30 ml |
 | Sparkling water | 120 ml |
 | Ice | 150 g |
-| Lemon twist or lavender sprig, optional | 1 |
+| Lemon twist atau lavender sprig, optional | 1 |
 
 ```steps
-+ Make lavender syrup
-+ Simmer 100 g sugar, 100 ml water, and 1 tablespoon food-grade dried lavender for 5 minutes, then steep 10 minutes and strain.
-+ Combine
-+ In a glass with ice, combine lemon juice and lavender syrup.
-+ Top with sparkling water
-+ Add sparkling water and stir gently.
++ Buat lavender syrup
++ Rebus 100 g gula, 100 ml air, dan 1 sendok makan lavender kering food-grade selama 5 menit, lalu diamkan 10 menit dan saring.
++ Gabungkan
++ Dalam gelas berisi es, gabungkan lemon juice dan lavender syrup.
++ Tambahkan sparkling water
++ Tambahkan sparkling water dan aduk perlahan.
 + Garnish
-+ Garnish with a lemon twist or lavender sprig.
++ Garnish dengan lemon twist atau setangkai lavender.
 ```
 
 > [!warning] Use food-grade lavender
-> Dried lavender sold for sachets or decoration is not food-safe. Only culinary lavender, often labeled "culinary" or "food-grade", should go into drinks and food.
+> Lavender kering yang dijual untuk sachet atau dekorasi tidak aman dimakan. Hanya lavender kuliner, yang sering diberi label "culinary" atau "food-grade", yang boleh masuk ke minuman dan makanan.
 
 ## 11. Passion Punch
 
-A punch-style mocktail built on passion fruit, orange, lime, and ginger ale. Passion fruit provides a tart, tropical backbone.
+Mocktail bergaya punch yang dibangun di atas passion fruit, orange, lime, dan ginger ale. Passion fruit memberikan backbone tart dan tropis.
 
-**At a glance:** Tangy, tropical • Medium body, fizzy • Serve cold
+**At a glance:** Tangy, tropical • Body sedang, fizzy • Sajikan dingin
 
 | Ingredient | Amount |
 |---|---|
@@ -436,24 +430,24 @@ A punch-style mocktail built on passion fruit, orange, lime, and ginger ale. Pas
 | Orange wheel, for garnish | 1 |
 
 ```steps
-+ Combine the juices
-+ In a shaker with ice, combine passion fruit pulp, orange juice, and lime juice.
-+ Shake
-+ Shake for 10 seconds.
-+ Strain
-+ Strain into a glass with fresh ice.
-+ Top and garnish
-+ Top with ginger ale and garnish with an orange wheel.
++ Gabungkan juices
++ Dalam shaker berisi es, gabungkan passion fruit pulp, orange juice, dan lime juice.
++ Kocok
++ Kocok selama 10 detik.
++ Saring
++ Saring ke gelas dengan es segar.
++ Tambahkan soda dan garnish
++ Tambahkan ginger ale di atas dan garnish dengan irisan jeruk.
 ```
 
 > [!tip] Make it a punch bowl
-> Multiply every ingredient by 8 and mix in a large pitcher or bowl. Add the ginger ale only right before serving so the fizz survives.
+> Kalikan setiap bahan dengan 8 dan campur dalam teko atau mangkuk besar. Tambahkan ginger ale hanya sesaat sebelum disajikan agar fizz tetap ada.
 
 ## 12. Mulled Apple Cider
 
-A warm, spiced apple drink for cold evenings. It fills the role of mulled wine without the alcohol.
+Minuman apel hangat berbumbu untuk malam dingin. mengisi peran mulled wine tanpa alcohol.
 
-**At a glance:** Warm, spiced, sweet-tart • Thin, comforting • Serve hot
+**At a glance:** Hangat, spiced, sweet-tart • Tipis, nyaman • Sajikan panas
 
 | Ingredient | Amount |
 |---|---|
@@ -465,86 +459,86 @@ A warm, spiced apple drink for cold evenings. It fills the role of mulled wine w
 | Honey, optional | 10 ml |
 
 ```steps
-+ Combine
-+ Combine cider, orange juice, and spices in a small saucepan.
-+ Simmer
-+ Heat gently for 10–15 minutes. Do not boil.
-+ Sweeten
-+ Stir in honey, if using.
-+ Strain and serve
-+ Strain into a mug and garnish with a cinnamon stick.
++ Gabungkan
++ Gabungkan cider, orange juice, dan rempah dalam panci kecil.
++ Rebus perlahan
++ Panaskan perlahan selama 10–15 menit. Jangan sampai mendidih.
++ Maniskan
++ Aduk madu, jika digunakan.
++ Saring dan sajikan
++ Saring ke cangkir dan garnish dengan batang cinnamon.
 ```
 
 > [!warning] Don't boil
-> Boiling evaporates the delicate apple aroma and can make the cider bitter. Keep it at a bare simmer.
+> Mendidihkan menguapkan aroma apel yang halus dan dapat membuat cider bitter. Pertahankan pada simmer minimum.
 
 > [!tip] Batch for a party
-> Scale up in a slow cooker on low, keeping it covered. It can stay warm for hours without overcooking.
+> Perbanyak takaran dalam slow cooker dengan api rendah, jaga tetap tertutup. bisa tetap hangat selama berjam-jam tanpa terlalu matang.
 
-## Troubleshooting & Common Mistakes
+## Troubleshooting & Kesalahan Umum
 
 > [!warning] Flat, watery drinks
-> Cause: too much ice melting or soda added too early. Fix: chill every ingredient, use cold glassware, and add carbonation last with minimal stirring.
+> Penyebab: terlalu banyak es yang meleleh atau soda ditambahkan terlalu awal. Perbaikan: dinginkan semua bahan, gunakan gelas dingin, dan tambahkan carbonation terakhir dengan pengadukan minimal.
 
 > [!warning] Too sweet
-> Cause: too much syrup or a very sweet mixer. Fix: add 5–10 ml more citrus juice to balance, or reduce the syrup next time.
+> Penyebab: terlalu banyak syrup atau mixer yang sangat sweet. Perbaikan: tambahkan 5–10 ml citrus juice lagi untuk menyeimbangkan, atau kurangi syrup lain kali.
 
 > [!warning] Bitter or harsh taste
-> Cause: over-muddling citrus peel or mint. Fix: press gently, 4–6 twists, and stop as soon as oils are released.
+> Penyebab: terlalu banyak meng-muddle kulit citrus atau mint. Perbaikan: tekan perlahan, 4–6 putaran, dan berhenti begitu minyak terlepas.
 
 > [!warning] Cloudy, pulpy texture
-> Cause: no straining after shaking. Fix: double strain through a fine sieve, especially for berry or herb drinks.
+> Penyebab: tidak disaring setelah dikocok. Perbaikan: double strain melalui saringan halus, terutama untuk minuman berry atau herbal.
 
 > [!danger] Serving to people who avoid alcohol
-> Never assume a drink is alcohol-free. Check bitters, vanilla extract, kombucha, and "non-alcoholic" beer or wine labels. When in doubt, serve something unquestionably alcohol-free.
+> Jangan pernah berasumsi minuman bebas alcohol. Periksa label bitters, vanilla extract, kombucha, dan bir atau wine "non-alcoholic". Jika ragu, sajikan sesuatu yang pasti bebas alcohol.
 
 ## FAQ
 
 > [!note]- Does a mocktail contain any alcohol at all?
 > 
-> As made from the recipes above with standard juices, sodas, and syrups, no. However, specialty ingredients such as vanilla extract, bitters, kombucha, or non-alcoholic beer can contain small amounts of alcohol (bitters are often 35–45% ABV; kombucha and NA beer up to about 0.5% ABV). Read labels carefully.
+> Sesuai resep di atas dengan juices, sodas, dan syrups standar, tidak. Namun, bahan khusus seperti vanilla extract, bitters, kombucha, atau bir non-alcohol dapat mengandung sedikit alcohol (bitters sering 35–45% ABV; kombucha dan bir NA hingga sekitar 0.5% ABV). Baca label dengan cermat.
 
 > [!note]- Can I use cocktail bitters in a mocktail?
 > 
-> Technically yes, flavor-wise. But bitters are alcoholic, so they are not suitable for anyone avoiding alcohol entirely. Alcohol-free bitters exist and are a good substitute.
+> Secara teknis ya, dari sisi flavor. Tetapi bitters mengandung alcohol, jadi tidak cocok untuk siapa pun yang menghindari alcohol sepenuhnya. Bitters bebas alcohol ada dan merupakan pengganti yang baik.
 
 > [!note]- Are mocktails okay for kids?
 > 
-> Yes for the recipes here. Keep garnishes simple, avoid hot-spicy builds, and skip optional alcohol-trace ingredients. Always confirm with parents or guardians first.
+> Ya untuk resep-resep di sini. Jaga garnishes tetap sederhana, hindari build pedas-panas, dan lewati bahan dengan jejak alcohol. Selalu konfirmasi dengan orang tua atau wali dulu.
 
 > [!note]- Can I batch mocktails for a party?
 > 
-> Yes. Scale the non-carbonated parts ahead of time and keep them chilled. Add soda, ice, and garnishes only when serving so the drink stays fizzy and looks fresh.
+> Ya. Perbanyak bagian non-berkarbonasi terlebih dahulu dan jaga tetap dingin. Tambahkan soda, es, dan garnishes hanya saat disajikan agar minuman tetap berbuih dan terlihat segar.
 
 > [!note]- What if I don't have a shaker?
 > 
-> Use a lidded jar, such as a mason jar. Fill it ⅔ with ice, close the lid, and shake for 10–15 seconds, then strain.
+> Gunakan toples bertutup, seperti mason jar. Isi ⅔ dengan es, tutup, dan kocok selama 10–15 detik, lalu saring.
 
 > [!note]- Why are my layered drinks mixing?
 > 
-> Layering works by density: syrups are heavier and sink. Pour syrup very slowly over the back of a spoon, keep the glass cold, and don't stir once layered.
+> Layering bekerja berdasarkan kepadatan: syrups lebih berat dan tenggelam. Tuang syrup sangat perlahan di atas punggung sendok, jaga gelas tetap dingin, dan jangan aduk setelah berlapis.
 
 ## Glossary
 
 | Term | Meaning |
 |---|---|
-| Highball | A tall glass for drinks with a large mixer proportion |
-| Rocks glass | A short, wide glass for drinks over ice |
-| Muddle | Gently press ingredients to release flavor |
-| Strain | Separate ice and solids from the liquid |
-| Float / layer | Pour a denser liquid on top of a lighter one |
-| Double strain | Strain through both a bar strainer and a fine sieve |
-| Simple syrup | Dissolved sugar water, used as a liquid sweetener |
-| Grenadine | Sweet pomegranate syrup, deep red in color |
-| Crushed ice | Small ice pieces that chill fast and dilute quickly |
+| Highball | Gelas tinggi untuk minuman dengan proporsi mixer besar |
+| Rocks glass | Gelas pendek dan lebar untuk minuman dengan es |
+| Muddle | Menekan bahan secara lembut untuk release flavor |
+| Strain | Memisahkan es dan padatan dari cairan |
+| Float / layer | pouringcairan lebih padat di atas cairan lebih ringan |
+| Double strain | Menyaring melalui bar strainer dan saringan halus |
+| Simple syrup | Air gula terlarut, digunakan sebagai pemanis cair |
+| Grenadine | Sirup delima manis, berwarna merah pekat |
+| Crushed ice | Potongan es kecil yang mendinginkan cepat dan mengencerkan cepat |
 
 > [!tip] Taste vocabulary
-> When you taste a mocktail, describe it like a cocktail: *sweet*, *sour*, *bitter*, *fruity*, *floral*, *herbaceous*, *spiced*, *umami*. A balanced drink hits at least two of these clearly.
+> Saat kamu mencicipi mocktail, deskripsikan seperti cocktail: *sweet*, *sour*, *bitter*, *fruity*, *floral*, *herbaceous*, *spiced*, *umami*. Minuman seimbang menyentuh setidaknya dua dari ini dengan jelas.
 
-## References & Further Reading
+## Referensi & Bacaan Lanjutan
 
 > [!info] Where to learn more
-> - Difford's Guide (diffordsguide.com): extensive non-alcoholic recipes and cocktail history.
-> - Liquor.com: technique guides and mocktail collections.
-> - The Craft of Simple Syrups: ICI and culinary reference texts on syrup ratios.
-> - Food-safety guidelines on alcohol-free labeling (FDA, EU regulations).
+> - Difford's Guide (diffordsguide.com): resep non-alcohol ekstensif dan sejarah cocktail.
+> - Liquor.com: panduan teknik dan koleksi mocktail.
+> - The Craft of Simple Syrups: ICI dan teks referensi kuliner tentang rasio sirup.
+> - Pedoman keamanan pangan tentang pelabelan bebas alcohol (FDA, regulasi EU).
