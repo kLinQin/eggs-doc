@@ -1,4 +1,6 @@
-# Referensi Lengkap Markdown Obsidian
+# non-alcohol
+
+## Referensi Lengkap Markdown Obsidian
 
 > [!quote] Moto
 > Dari judul besar sampai tanda baca terkecil, markdown adalah bahasa catatanmu.

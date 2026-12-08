@@ -1,4 +1,4 @@
-# Bar Operations
+# Operations
 
 ## Kategori Minuman
 - Mocktail

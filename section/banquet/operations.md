@@ -1,4 +1,4 @@
-# Banquet Operations
+# Operations
 
 ## Jenis Setup
 - Theater

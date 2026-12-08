@@ -1,4 +1,4 @@
-# Restaurant Operational
+# Operational
 
 ## Overview
 Restaurant operational refers to the daily standard operating procedures (SOPs) carried out by the Food and Beverage Service team to ensure smooth service, consistent food quality, hygiene compliance, and guest satisfaction. In hotel operations, daily restaurant activities are divided into three main phases: **Mise en Place**, **Service Execution**, and **Closing Procedures** [[1]](#ref-1)[[2]](#ref-2).

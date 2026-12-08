@@ -138,3 +138,7 @@
   --docsearch-primary-color: var(--vp-c-brand-1) !important;
 }
 
+/* Netralkan border saat fokus input pencarian lokal */
+.VPLocalSearchBox .search-bar:focus-within {
+  border-color: var(--vp-c-divider) !important;
+}

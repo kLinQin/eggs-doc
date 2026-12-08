@@ -1,3 +1,3 @@
-# Bar Overview
+# Overview
 
 Panduan umum operasional bar.

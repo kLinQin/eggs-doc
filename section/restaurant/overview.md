@@ -1,4 +1,4 @@
-# Restaurant Overview
+# Overview
 
 ## Definition
 A hotel restaurant is a commercial foodservice unit located within a hotel that professionally prepares and serves food and beverages to both in-house guests and the general public. It operates as an essential accommodation facility and a primary revenue generator managed under the hotel's Food and Beverage Department.
