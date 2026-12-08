@@ -227,7 +227,7 @@
   font-family: 'EB Garamond';
   font-style: normal;
   font-weight: 400;
-  font-display: block;
+  font-display: swap;
   src: url('/fonts/eb-garamond-latin-400-normal.woff2') format('woff2'),
        url('/fonts/eb-garamond-latin-400-normal.woff') format('woff');
 }
@@ -235,7 +235,7 @@
   font-family: 'EB Garamond';
   font-style: normal;
   font-weight: 500;
-  font-display: block;
+  font-display: swap;
   src: url('/fonts/eb-garamond-latin-500-normal.woff2') format('woff2'),
        url('/fonts/eb-garamond-latin-500-normal.woff') format('woff');
 }
@@ -243,7 +243,7 @@
   font-family: 'Fira Mono';
   font-style: normal;
   font-weight: 400;
-  font-display: block;
+  font-display: swap;
   src: url('/fonts/fira-mono-latin-400-normal.woff2') format('woff2'),
        url('/fonts/fira-mono-latin-400-normal.woff') format('woff');
 }
@@ -257,11 +257,11 @@
 
 @font-face {
   font-family: 'Georgia';
-  src: url('/fonts/georgia.woff2') format('woff2');
-  font-display: block;
+  src: local('Georgia'), url('/fonts/georgia.woff2') format('woff2');
+  font-display: swap;
 }
 @font-face {
   font-family: 'Segoe UI';
-  src: url('/fonts/segoe-ui.woff2') format('woff2');
-  font-display: block;
+  src: local('Segoe UI'), url('/fonts/segoe-ui.woff2') format('woff2');
+  font-display: swap;
 }
