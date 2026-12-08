@@ -15,7 +15,7 @@ Ini menjadikan Indonesia salah satu tempat pertama di luar Arabia yang menanam c
 - Selama abad ke-19, Brasil menjadi produsen coffee terbesar di dunia, dan coffee menggerakkan ekonomi perkebunan (di banyak kawasan menggunakan tenaga kerja budak).
 - Abad ke-20 menghadirkan instant coffee (Nescafé diluncurkan pada 1938), mesin espresso modern, dan kemudian gerakan specialty-coffee ("third wave") sejak akhir 1990-an.
 
-> [!note]- Are the early stories reliable?
+> [!note]- stories reliable?
 > 
 > Legenda Kaldi dan kisah Paus Clement VIII banyak diulang, tetapi para sejarawan tidak memiliki catatan kontemporer untuk keduanya.    
 > Keduanya paling baik diperlakukan sebagai folklore daripada sejarah terdokumentasi. Yang terdokumentasi dengan baik adalah penggunaan coffee oleh orang Yaman pada abad ke-15 dan penyebarannya kemudian melalui jalur perdagangan.
@@ -34,7 +34,7 @@ Ini menjadikan Indonesia salah satu tempat pertama di luar Arabia yang menanam c
    - Toraja (Sulawesi Selatan)   
    - Kintamani (Bali).
 
-> [!tip] Why Arabica costs more
+> [!tip] Arabica
 > Arabica lebih delicate dan lebih sulit ditanam daripada Robusta, itulah sebabnya biasanya lebih mahal. Profilnya yang smoother dan sweeter menjadikannya pilihan default untuk specialty coffee.
 
 ### 2. Robusta (Coffea canephora)
@@ -46,7 +46,7 @@ berasal dari Afrika sub-Sahara dan kini ditanam secara luas di Vietnam, Indonesi
 - umum digunakan dalam espresso blends, espresso Italia tradisional, dan instant coffee karena menghasilkan crema tebal.
 - Di Indonesia, kawasan penghasil Robusta utama meliputi Lampung (Sumatera Selatan), Jawa, dan Bali.
 
-> [!note]- Robusta in espresso
+> [!note]- Robusta dalam espresso
 > 
 > Banyak espresso blends Italia tradisional mengandung 10–30% Robusta.    
 > Caffeine yang lebih tinggi dan body yang lebih tebal membantu menghasilkan crema padat serta kick yang lebih kuat dan lebih bitter, yang menyeimbangkan  milk drinks dengan baik.
@@ -58,7 +58,7 @@ berasal dari Afrika sub-Sahara dan kini ditanam secara luas di Vietnam, Indonesi
 - Flavor-nya khas smoky dan woody, dengan notes fruity atau sedikit floral serta aroma pungent.
 - langka secara global (di bawah sekitar 2% produksi) dan terutama dihargai oleh para penggemar coffee.
 
-> [!warning] A polarizing bean
+> [!warning] Bean
 > Karakter Liberica yang smoky dan woody disukai sebagian penikmat dan tidak disukai yang lain. Jika kamu baru mengenalnya, cobalah dalam bentuk blend dulu sebelum berkomitmen pada pure Liberica brew.
 
 ### 4. Excelsa (Coffea excelsa)
@@ -99,7 +99,7 @@ Espresso adalah concentrated coffee yang dibuat dengan memaksa hot water berteka
 + Sajikan segera sebagai single atau double shot, idealnya dengan crema di atas.
 ```
 
-> [!tip] Watch the crema
+> [!tip] Crema
 > Espresso yang baik memiliki crema cokelat keemasan. Crema pucat atau tidak ada biasanya berarti grind terlalu kasar, coffee basi, atau takaran/dose terlalu rendah.
 
 ### 2. Black Coffee
@@ -122,7 +122,7 @@ Black coffee adalah coffee yang disajikan tanpa milk, cream, atau tambahan lain.
 + Sajikan tanpa hot water atau gula, kecuali diinginkan.
 ```
 
-> [!note]- Water temperature matters
+> [!note]- Water temperature
 > 
 > Jika air terlalu panas (di atas 96°C), coffee bisa terasa burnt. Jika terlalu dingin, ekstraksi menjadi lemah dan sour. Rentang 90–96°C adalah sweet spot untuk sebagian besar metode brewing.
 
@@ -144,7 +144,7 @@ Americano adalah espresso yang diencerkan dengan hot water. memiliki flavor coff
 + Sajikan hitam atau tambahkan hot water jika diinginkan.
 ```
 
-> [!tip] Espresso first or water first?
+> [!tip] Espresso first atau water first?
 > Menambahkan espresso ke hot water mempertahankan lebih banyak crema. Menambahkan air ke espresso mencampurnya lebih menyeluruh. Keduanya dapat diterima; pilih yang kamu sukai.
 
 ### 4. Cappuccino
@@ -217,7 +217,7 @@ Flat white adalah minuman berbasis espresso dengan steamed milk dan lapisan micr
 + Jaga lapisan foam tetap tipis: flat white harus memiliki permukaan datar dan smooth.
 ```
 
-> [!tip] The signature flat surface
+> [!tip] Signature flat surface
 > Tidak seperti cappuccino, flat white harus memiliki sangat sedikit foam dome yang terlihat. Latih menuang dari ketinggian rendah untuk menjaga microfoam tetap terintegrasi.
 
 ### 7. Mocha
@@ -289,7 +289,7 @@ Cold brew adalah coffee yang diseduh dengan air dingin atau bersuhu ruangan dala
 + Sajikan dengan es, bersama air atau milk jika diinginkan.
 ```
 
-> [!tip] Strength and storage
+> [!tip] Strength dan storage
 > Cold brew concentrate dapat diencerkan dengan air atau milk dengan rasio 1:1 atau 2:1. Jika disimpan dalam botol tertutup, bertahan di kulkas hingga satu minggu.
 
 ### 10. Iced Coffee

@@ -43,13 +43,13 @@
 + Modern inventions
 + Tea bag dipopulerkan pada awal abad ke-20, dilaporkan setelah pedagang tea Thomas Sullivan mengirim sampel dalam kantong sutra kecil sekitar 1908. Iced tea menjadi terkenal di Pameran Dunia St. Louis 1904. Bubble tea (boba) muncul di Taiwan pada 1980-an dan menyebar ke seluruh dunia.
 
-> [!warning] The legend caveat
+> [!warning] Legend
 > The Shennong story adalah kisah asal-usul yang dicintai, tetapi para sejarawan sepakat bahwa itu legenda. Yang terdokumentasi dengan baik adalah penggunaan tea yang panjang di Tiongkok selama dua milenium terakhir dan penyebaran globalnya kemudian melalui jalur perdagangan.
 ```
 
 ## True Tea vs. Herbal Tea
 
-> [!info] The key distinction
+> [!info] Distinction
 > True tea hanya berasal dari daun satu spesies tanaman: Camellia sinensis. Setiap "true tea" (white, green, oolong, black, dan pu-erh) berasal dari tanaman yang sama ini; perbedaannya datang dari pengolahan, terutama oxidation. Herbal teas, juga disebut tisanes, berasal dari tanaman lain: bunga, herba, rempah, buah, atau akar, dan secara alami tidak mengandung caffeine.
 
 ## Kategori Utama True Tea
@@ -104,7 +104,7 @@ Moderate
 - **Brew**   
 95-100°C; dapat di-infuse berkali-kali
 
-> [!tip] Caffeine depends on brew, not just type
+> [!tip] Caffeine
 > Umumnya, black tea memiliki caffeine paling banyak, lalu oolong dan green, kemudian white. Tetapi waktu seduh, jumlah daun, dan potongan daun lebih berpengaruh daripada jenisnya. Green tea yang diseduh lama bisa memberikan lebih banyak caffeine daripada black yang cepat.
 
 ## Profil Herbal Tea (Tisanes)
@@ -210,7 +210,7 @@ None
 - **Traditions & Notes**   
 Umum dalam minuman herbal Thai dan Indonesia; sering dicampur dengan jahe atau mint
 
-> [!warning] Chamomile allergy caution
+> [!warning] Chamomile allergy
 > Chamomile termasuk keluarga daisy. Orang yang alergi terhadap ragweed, chrysanthemums, atau marigolds dapat bereaksi terhadap chamomile. 
 
 ## Profil True Tea Populer
@@ -437,7 +437,7 @@ Andalan pinggir jalan di seluruh India; campuran rempah bervariasi menurut wilay
 | Makaibari | Perkebunan tea Darjeeling, India didirikan 1859 dan salah satu kebun tea organik bersertifikat pertama di kawasan itu, terkenal karena praktik biodynamic-nya. |
 
 
-> [!tip] Choosing a brand
+> [!tip] brand
 > Jika kamu menginginkan transparansi single-origin, coba Dilmah, Harney & Sons, Rishi, atau Ippodo dan untuk keterjangkauan dan ketersediaan sehari-hari, Twinings, Lipton, PG Tips, dan Yorkshire Tea.
 
 ## How to Brew Tea Properly
@@ -462,8 +462,8 @@ Andalan pinggir jalan di seluruh India; campuran rempah bervariasi menurut wilay
 + Susu cocok untuk black teas robust (Assam, English Breakfast, chai). Lemon cocok untuk Ceylon dan tea bergaya Earl Grey. Madu berpadu dengan herbals dan green tea.
 ```
 
-> [!warning] Never use boiling water on green tea
-> Air mendidih menghanguskan daun green tea, menghasilkan cangkir yang keras dan bitter. Beberapa derajat kesabaran mengubah seluruh flavor.
+> [!warning] Jangan pakai boiling water on green tea
+> Air mendidih menghanguskan daun green tea, menghasilkan cangkir yang keras dan bitter. Beberapa derajat mengubah seluruh flavor.
 
 ## Budaya Tea di Seluruh Dunia
 
@@ -486,7 +486,7 @@ Teh talua adalah spesialisasi Padang (Sumatera Barat): black tea kental dicampur
 
 ## Catatan Kesehatan
 
-> [!note] What tea is known for
+> [!note] Tea
 > True tea mengandung antioksidan bernama catechins (terutama EGCG dalam green tea), asam amino L-theanine, yang mendorong fokus tenang bersama caffeine, dan fluoride, yang mendukung kesehatan gigi. Beberapa studi mengaitkan kebiasaan minum tea dengan kesehatan jantung dan penurunan risiko penyakit kronis tertentu, tetapi tea bukan obat, dan hasilnya bervariasi per orang.
 
 > [!warning] Hot tea temperature

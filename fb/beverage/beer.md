@@ -185,7 +185,7 @@ Strong Ale dan intens dengan high alcohol content serta flavour malty yang bold.
 
 Sour beers adalah kategori beragam yang dikenal dengan flavour tangy dan tart, hasil dari fermentasi wild yeast (ragi liar) dan bacteria fermentation. Mereka bisa berkisar dari mildly acidic hingga intensely tart, sering kali menampilkan notes fruity, spicy, dan funky.
 
-> [!TIP] An Acquired rasa
+> [!TIP] Teste
 > Sour beers bisa intensely tart, jadi mulailah dengan gentler styles seperti **Berliner Weisse** (low alcohol, mildly acidic) sebelum melangkah ke wild ales.
 
 ### 1. Berliner Weisse
@@ -382,7 +382,7 @@ Hops ditambahkan di berbagai titik untuk mengendalikan bitterness, flavour, dan 
 - **Boil End**  
 Perebusan dihentikan setelah tingkat bitterness dan flavour yang diinginkan tercapai.
 
-> [!TIP] Boiling and Hopping
+> [!TIP] Boiling dan Hopping
 > Varietas hop yang berbeda memberikan flavour unik. American hops cenderung citrusy atau piney, sementara European hops lebih earthy dan herbal.
 
 ### Step 6: Fermentasi

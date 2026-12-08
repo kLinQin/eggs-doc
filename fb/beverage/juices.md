@@ -100,7 +100,7 @@ Serve ice-cold
 - **Mint leaves (optional)**   
 4–6 leaves
 
-> [!note] No extra liquid needed
+> [!note] No extra liquid
 > Semangka sekitar 90% water.
 
 ## 5. Pineapple Juice
