@@ -27,4 +27,6 @@ cache/
 !.obsidian/plugins/dictionary-popup/**
 !.obsidian/plugins/on-this-page/
 !.obsidian/plugins/on-this-page/**
+!.obsidian/plugins/simple-diff/
+!.obsidian/plugins/simple-diff/**
 .obsidian/snippets/no-scrollbar.css

@@ -652,10 +652,20 @@ function timelineFencePlugin(md) {
     if (info !== 'timeline') return origFence(tokens, idx, options, env, self);
     const events = parseTimeline(tokens[idx].content);
     if (!events.length) return '<pre class="timeline-error"><code>' + escHtml(tokens[idx].content) + '</code></pre>\n';
-    const payload = events.map(e => ({ date: e.date, title: e.title, html: md.render(e.content) }));
-    let json = JSON.stringify(payload);
-    json = json.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/'/g, '&#39;');
-    return '<Timeline :events=\'' + json + '\' />\n';
+    let out = '<div class="timeline">';
+    events.forEach((ev, idx) => {
+      out += '<div class="timeline-event">';
+      out += '<div class="timeline-side"><div class="timeline-dot"></div>';
+      if (idx < events.length - 1) out += '<div class="timeline-line"></div>';
+      out += '</div>';
+      out += '<div class="timeline-body">';
+      if (ev.date) out += '<div class="timeline-date">' + escHtml(ev.date) + '</div>';
+      if (ev.title) out += '<div class="timeline-title">' + escHtml(ev.title) + '</div>';
+      out += '<div class="timeline-content">' + md.render(ev.content) + '</div>';
+      out += '</div></div>';
+    });
+    out += '</div>\n';
+    return out;
   };
 }
 function parseSteps(src) {
@@ -690,12 +700,79 @@ function stepsFencePlugin(md) {
     if (info !== 'steps') return origFence(tokens, idx, options, env, self);
     const events = parseSteps(tokens[idx].content);
     if (!events.length) return '<pre class="steps-error"><code>' + escHtml(tokens[idx].content) + '</code></pre>\n';
-    const payload = events.map(e => ({ title: e.title, html: md.render(e.content) }));
-    let json = JSON.stringify(payload);
-    json = json.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/'/g, '&#39;');
-    return '<Steps :events=\'' + json + '\' />\n';
+    let out = '<div class="steps-block">';
+    events.forEach((ev, idx) => {
+      out += '<div class="steps-event">';
+      out += '<div class="steps-side"><div class="steps-num">' + (idx + 1) + '</div>';
+      if (idx < events.length - 1) out += '<div class="steps-line"></div>';
+      out += '</div>';
+      out += '<div class="steps-body">';
+      if (ev.title) out += '<div class="steps-title">' + escHtml(ev.title) + '</div>';
+      out += '<div class="steps-content">' + md.render(ev.content) + '</div>';
+      out += '</div></div>';
+    });
+    out += '</div>\n';
+    return out;
   };
 }
+function diffFencePlugin(md) {
+  const origFence = md.renderer.rules.fence;
+  md.renderer.rules.fence = (tokens, idx, options, env, self) => {
+    const info = tokens[idx].info.trim().split(/\s+/)[0];
+    if (info !== 'diff') return origFence(tokens, idx, options, env, self);
+    const BT = String.fromCharCode(96);
+    const TL = String.fromCharCode(126);
+    const lines = tokens[idx].content.replace(/\r/g, '').split('\n');
+    const items = [];
+    let i = 0;
+    while (i < lines.length) {
+      const raw = lines[i];
+      const line = raw.replace(/\s+$/, '');
+      if (!line.trim()) { i++; continue; }
+      const t = line.trim();
+      const isFence = t.startsWith(BT.repeat(3)) || t.startsWith(TL.repeat(3));
+      if (isFence) {
+        let block = line + '\n';
+        i++;
+        while (i < lines.length) {
+          const l = lines[i].replace(/\s+$/, '');
+          block += l + '\n';
+          i++;
+          const ct = l.trim();
+          if ((ct.startsWith(BT.repeat(3)) || ct.startsWith(TL.repeat(3))) && !ct.slice(3).trim()) break;
+        }
+        items.push({ type: 'code', sign: '', text: block.replace(/\n+$/, '') });
+        continue;
+      }
+      const m = line.match(/^\s*(\+|-)?\s?(.*)$/);
+      const marker = m[1] || '';
+      let text = m[2].trim();
+      if (!marker && /^#+\s/.test(text)) {
+        items.push({ type: 'title', text: text.replace(/^#+\s*/, ''), sign: '' });
+      } else if (marker === '+') {
+        items.push({ type: 'add', sign: '+', text });
+      } else if (marker === '-') {
+        items.push({ type: 'del', sign: '-', text });
+      } else {
+        items.push({ type: 'ctx', sign: '', text });
+      }
+      i++;
+    }
+    let out = '<div class="sdf">';
+    for (const item of items) {
+      if (item.type === 'title') {
+        out += '<div class="sdf-title">' + escHtml(item.text) + '</div>';
+      } else if (item.type === 'code') {
+        out += '<div class="sdf-code">' + md.render(item.text) + '</div>';
+      } else {
+        out += '<div class="sdf-line sdf-' + item.type + '"><span class="sdf-sign">' + item.sign + '</span><div class="sdf-text markdown-rendered">' + md.render(item.text) + '</div></div>';
+      }
+    }
+    out += '</div>\n';
+    return out;
+  };
+}
+
 export default defineConfig({
 
   vite: {
@@ -731,6 +808,7 @@ md.use(obsidianTabsFencePlugin)
 md.use(smartImgPlugin)
 md.use(timelineFencePlugin)
 md.use(stepsFencePlugin)
+md.use(diffFencePlugin)
     }
   },
 

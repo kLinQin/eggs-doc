@@ -1,0 +1,9 @@
+{
+  "id": "simple-diff",
+  "name": "Diff Sederhana",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Diff sederhana: kode block ```diff``` dengan baris ditambahkan (+), dihapus (-), dan konteks, konten markdown penuh",
+  "author": "eggs",
+  "isDesktopOnly": false
+}
