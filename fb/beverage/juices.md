@@ -20,7 +20,7 @@ Serve chilled dengan atau tanpa pulp
 - **Cold water (optional)**   
 30–50 ml
 
-> [!tip] Pulp-free
+> [!info] Pulp-free
 > Untuk orange juice tanpa pulp, saring dua kali melalui kain katun tipis.
 
 ## 2. Apple Juice
@@ -49,7 +49,7 @@ tab: Danger
 > Biji apel mengandung amygdalin, yang dapat melepaskan sianida saat dihancurkan. Selalu buang bagian tengah dan biji sebelum blender. Beberapa biji yang tertelan utuh tidak berbahaya, tetapi jangan pernah sengaja menggilingnya menjadi juice.
 
 tab: Tips
-> [!tip] Spiced
+> [!example] Spiced
 > Menambahkan 1–2 g cinnamon bubuk saat blender memberikan flavor apel berbumbu tanpa sugar tambahan.
 ```
 
@@ -75,7 +75,7 @@ Serve chilled
 - **Lime juice**   
 5 ml
 
-> [!tip] Silkier
+> [!success] Silkier
 > Mangga berserat, jadi blender sedikit lebih lama menciptakan minuman lebih silky dan smooth.
 
 ## 4. Watermelon Juice
@@ -100,7 +100,7 @@ Serve ice-cold
 - **Mint leaves (optional)**   
 4–6 leaves
 
-> [!note] No extra liquid
+> [!success] No extra liquid
 > Semangka sekitar 90% water.
 
 ## 5. Pineapple Juice
@@ -152,7 +152,7 @@ Serve chilled dengan sejumput garam
 - **Black pepper (optional)**   
 A pinch
 
-> [!tip] flavor
+> [!example] flavor
 > Memanggang tomat terlebih dahulu (200°C, 15–20 menit) menciptakan juice yang lebih deep dan smokier.
 
 ## 7. Carrot Juice
@@ -177,7 +177,7 @@ Serve chilled; sering dicampur orange juice
 - **Fresh ginger (optional)**   
 5 g
 
-> [!tip] Great pairing
+> [!success] Great pairing
 > Carrot juice pair dengan perasan orange juice (sekitar 30 ml) untuk blend yang naturally sweet.
 
 > [!warning] separates
@@ -236,7 +236,7 @@ Serve ice-cold dengan lemon slices
 - **Ice**   
 150 g
 
-> [!tip] simple syrup
+> [!example] simple syrup
 > Buat simple syrup dulu (bagian sama rata sugar dan water, dipanaskan hingga larut) agar lemonade smooth dan tidak berbutir.
 
 ## 10. Guava Juice
@@ -294,7 +294,7 @@ Serve chilled
 
 ```tabs
 tab: Tip
-> [!tip] Drink it fresh
+> [!success] Drink it fresh
 > Green juice teroksidasi dengan cepat, mengubah warna dan rasa. Minum dalam satu jam untuk flavor paling segar dan nutrients terbanyak.
 
 tab: Warning

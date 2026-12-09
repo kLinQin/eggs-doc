@@ -14,7 +14,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 | Balanced | Menyentuh setidaknya dua dari salt, sweet, sour, bitter, umami |
 | Social | Bisa shared, passed, atau dipegang satu tangan |
 
-> [!note] 5 flavor gates
+> [!info] 5 flavor gates
 > Basic tastes adalah sweet, sour, salty, bitter, dan umami. Memorable appetizer biasanya pairs salt dengan sweet, acid dengan fat, atau bitter dengan sweet. Saat makanan terasa "flat", biasanya yang kurang adalah salt atau acid, bukan lebih banyak spice.
 
 ### categories
@@ -85,7 +85,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 + Sendok campuran tomato ke atas setiap irisan. Serve segera agar bread tetap crisp.
 ```
 
-> [!tip] crisp
+> [!success] crisp
 > Bumbui tomatoes hanya sesaat before serving. Jika didiamkan terlalu lama, jusnya meresap ke bread dan membuatnya lembek.
 
 **Pair with**    
@@ -166,7 +166,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 + Cicipi dan sesuaikan salt dan lemon. Serve dengan swirl olive oil dan warm pita dan vegetable sticks.
 ```
 
-> [!tip] Cold-water trick
+> [!success] Cold-water trick
 > Menambahkan air sedingin es sambil blender membuat hummus terasa lighter dan creamier. Warm chickpeas juga lebih mudah blender smooth, jadi gunakan warm atau room-temperature beans.
 
 **Pair with**    
@@ -246,7 +246,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 + Isi tudung/caps, lalu panggang pada 200°C selama 12 hingga 15 menit hingga golden dan bubbling.
 ```
 
-> [!tip] Jangan cuci mushrooms
+> [!warning] Jangan cuci mushrooms
 > mushrooms menyerap air. Lap dengan kain kering atau sedikit lembap sebagai gantinya.
 
 **Pair with**    
@@ -326,7 +326,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 + Sendok isian kembali ke putih eggs. Taburi paprika dan chives.
 ```
 
-> [!tip] Ice bath
+> [!success] Ice bath
 > Shocking boiled eggs dalam ice water menghentikan pemasakan dan membuat eggs shell jauh lebih mudah dikupas.
 
 **Pair with**    
@@ -374,7 +374,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 + Campur fish sauce, air, sugar, lime, dan chili. Serve rolls dengan sauce.
 ```
 
-> [!note] tricky
+> [!question] tricky
 > Rice paper mudah dibentuk tetapi lengket. Kerjakan satu lembar setiap kali, jaga tangan sedikit lembap, dan jangan terlalu penuh. Gulungan pertama selalu kurang sempurna.
 
 **Pair with**    
@@ -415,7 +415,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 + Tambahkan jalapeño, tomato, onion, sour cream, salsa, dan cilantro. Serve hot.
 ```
 
-> [!tip] Chips
+> [!example] Chips
 > Tortilla chips tanpa bumbu bisa terasa flat. Taburan ringan chili powder dan salt sebelum dipanggang membantu.
 
 **Pair with**    
@@ -455,7 +455,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 + Celupkan setiap ring ke batter dan goreng pada 180°C selama 2 hingga 3 menit hingga golden dan crisp. Tiriskan di tisu.
 ```
 
-> [!tip] Cold batter, hot oil
+> [!success] Cold batter, hot oil
 > Kontras antara Cold batter dan hot oil menciptakan light, crunchy shell. Jika batter hangat, ring akan menjadi berat.
 
 **Pair with**    
@@ -492,7 +492,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 + Tetesi olive oil dan beri taburan black pepper.
 ```
 
-> [!note] Why
+> [!question] Why
 > Salt dari prosciutto berkontras dengan melon yang sweet dan juicy. Ini adalah classic salt-sweet pairing di Italian cooking.
 
 **Pair with**    
@@ -529,7 +529,7 @@ Appetizer harus melakukan empat tugas sekaligus.
 + Tetesi honey, taburkan nuts dan rosemary, lalu Serve hot dengan crackers dan slices apel.
 ```
 
-> [!tip] Leave the rind on
+> [!success] Leave the rind on
 > Kulit putih dapat dimakan dan menahan cheese tetap menyatu saat dipanggang. Jangan kupas.
 
 **Pair with**    
@@ -549,7 +549,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 | Yogurt-based | Yogurt | Yogurt itu sendiri | 3 hingga 4 hari |
 | Tahini-based | Tahini | Tahini (sesame) | hingga 1 minggu |
 
-> [!tip] The 3:1 rule
+> [!info] The 3:1 rule
 > Classic vinaigrette ratio adalah tiga bagian oil untuk satu bagian acid. Untuk sharper dressing, gunakan 2:1. Untuk yang lebih lembut, gunakan 4:1.
 
 > [!warning] Emulsifiers matter
@@ -599,7 +599,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 + Cicipi dan sesuaikan. Simpan dalam toples/jar dan shake before serving.
 ```
 
-> [!tip] Jar method
+> [!example] Jar method
 > Masukkan semuanya ke toples/jar bertutup rapat dan kocok kuat selama 20 detik. Hasilnya sama dan lebih mudah dibersihkan.
 
 ### 2. Balsamic Dressing
@@ -805,7 +805,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 + Bumbui dengan garlic, salt, dan cumin.
 ```
 
-> [!tip] Rescue a seized tahini
+> [!success] Rescue a seized tahini
 > Jika tahini dan lemon membentuk gumpalan kaku, terus tambahkan cold water satu sendok teh setiap kali sambil mengocok. Ia akan selalu kembali encer menjadi sauce.
 
 ### 9. Soy-Ginger Dressing
@@ -871,7 +871,7 @@ Dressing adalah emulsion: stable suspension dari oil dan acid yang biasanya akan
 + Chill before serving.
 ```
 
-> [!tip] Another use
+> [!example] Another use
 > Green goddess bukan hanya untuk salad. Ini juga dip yang sangat baik untuk raw vegetables dan sauce untuk grilled chicken atau fish.
 
 

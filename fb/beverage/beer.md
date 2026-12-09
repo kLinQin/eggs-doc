@@ -185,7 +185,7 @@ Strong Ale dan intens dengan high alcohol content serta flavour malty yang bold.
 
 Sour beers adalah kategori beragam yang dikenal dengan flavour tangy dan tart, hasil dari fermentasi wild yeast (ragi liar) dan bacteria fermentation. Mereka bisa berkisar dari mildly acidic hingga intensely tart, sering kali menampilkan notes fruity, spicy, dan funky.
 
-> [!TIP] Teste
+> [!info] Teste
 > Sour beers bisa intensely tart, jadi mulailah dengan gentler styles seperti **Berliner Weisse** (low alcohol, mildly acidic) sebelum melangkah ke wild ales.
 
 ### 1. Berliner Weisse
@@ -313,7 +313,7 @@ Biji-bijian disebar di malting floor selama 4–6 hari, membiarkan enzim menguba
 - **Kilning/Roasting**   
 Biji-bijian dikeringkan dalam kiln untuk menghentikan germination dan mengembangkan flavour; durasi pemanggangan memengaruhi flavour dan warna akhir malt.
 
-> [!TIP] Malting
+> [!info] Malting
 > Jenis malt yang digunakan dapat memengaruhi warna dan flavour beer secara dramatis.    
 > Pale malts digunakan untuk beer yang lebih terang, sementara roasted malts memberikan tone kaya pada dark beers.
 
@@ -331,7 +331,7 @@ Biji-bijian melewati mill untuk memecah sekam, menyingkap pati.
 - **Grist Collection**    
 Grist yang dihasilkan dikumpulkan dalam hopper dan dipindahkan ke mash tun.
 
-> [!TIP] Milling
+> [!info] Milling
 > Milling membuka malt, memperbesar luas permukaan agar enzim dapat bekerja. Ini penting untuk ekstraksi gula selama mashing, yang secara langsung memengaruhi body dan alcohol content beer.
 
 ### Step 3: Mashing
@@ -348,7 +348,7 @@ Enzim memecah pati menjadi gula sederhana, membentuk wort.
 - **Resting**   
 Mash ditahan pada suhu konstan untuk memungkinkan ekstraksi gula menyeluruh.
 
-> [!TIP] Mashing
+> [!info] Mashing
 > Suhu selama mashing sangat penting. Suhu lebih rendah menghasilkan beer lebih kering (mis., pilsners), sementara suhu lebih tinggi menghasilkan beer lebih Sweet dan fuller-bodied (mis., stouts dan porters).
 
 ### Step 4: Lautering
@@ -365,7 +365,7 @@ Air panas disiramkan di atas hamparan biji untuk mengekstraksi sisa gula.
 - **Collection of Wort**   
 Wort dikumpulkan dalam kettle untuk fase perebusan.
 
-> [!TIP] Lautering
+> [!info] Lautering
 > Lautering adalah tahap pemisahan wort dari biji padat. Air panas sering dituangkan ke atas biji untuk membilas sisa gula, memastikan ekstraksi gula maksimal dan meningkatkan potensi alcohol content beer.
 
 ### Step 5: Boiling dan Hopping
@@ -382,7 +382,7 @@ Hops ditambahkan di berbagai titik untuk mengendalikan bitterness, flavour, dan 
 - **Boil End**  
 Perebusan dihentikan setelah tingkat bitterness dan flavour yang diinginkan tercapai.
 
-> [!TIP] Boiling dan Hopping
+> [!info] Boiling dan Hopping
 > Varietas hop yang berbeda memberikan flavour unik. American hops cenderung citrusy atau piney, sementara European hops lebih earthy dan herbal.
 
 ### Step 6: Fermentasi
@@ -399,7 +399,7 @@ Ragi ditambahkan ke wort dingin, memulai fermentasi.
 - **Primary Fermentation**   
 Ragi mengubah gula menjadi alkohol dan CO2 selama beberapa hari.
 
-> [!TIP] Fermentation
+> [!info] Fermentation
 > Jenis ragi yang digunakan berdampak signifikan pada flavour. Ale yeasts berfermentasi pada suhu lebih hangat (15–24°C / 59–75°F), menghasilkan flavour fruity, sementara lager yeasts berfermentasi pada suhu lebih dingin (7–13°C / 45–55°F) untuk rasa yang lebih clean dan crisp.
 
 ### Step 7: Maturing
@@ -416,7 +416,7 @@ Hops dapat ditambahkan untuk meningkatkan aroma.
 - **Clarification**    
 Endapan mengendap, menyisakan beer yang lebih jernih untuk dikemas.
 
-> [!TIP] Maturing
+> [!info] Maturing
 > Beberapa beer, seperti IPA, di-"dry-hop" selama maturing untuk menambah hops segar demi meningkatkan aroma tanpa bitterness tambahan.
 
 ### Step 8: Packaging
@@ -433,7 +433,7 @@ CO2 ditambahkan, atau carbonation alami terjadi di dalam kemasan.
 - **Sealing and Labeling**   
 Beer disegel dalam botol, kaleng, atau keg, siap didistribusikan.
 
-> [!TIP] Packaging
+> [!info] Packaging
 > Kaleng semakin populer untuk craft beer karena kemampuannya yang unggul dalam memblokir cahaya, yang bisa menurunkan rasa beer.
 
 ## Teknik Brewing

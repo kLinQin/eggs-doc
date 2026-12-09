@@ -21,7 +21,7 @@
 | Peeler | Citrus ribbons untuk garnish|
 | Glassware | Highball, rocks, coupe, Collins, hurricane, atau mug |
 
-> [!tip] jigger
+> [!example] jigger
 > Jigger adalah most useful tool untuk consistency.
 
 ## Core Techniques
@@ -30,7 +30,7 @@
 
 Shake minuman dengan citrus, cream, atau herbs dalam shaker yang diisi sekitar ⅔ ice. Shake kuat selama 10–15 detik, lalu saring/strain .
 
-> [!note]- Shake/stir
+> [!question] Shake/stir
 > 
 > Shake saat minuman mengandung juice, dairy, egg white (atau aquafaba), atau buah yang di-muddle. stir hanya saat semua ingredient sudah jernih dan cair, seperti highballs berbasis soda.
 
@@ -49,7 +49,7 @@ Press buah dan herbs dengan lembut menggunakan muddler, sekitar 4–6 light twis
 
 Pour syrups lebih padat (seperti grenadine) perlahan di atas punggung spoon sehingga tenggelam di bawah lighter liquid.
 
-> [!note]- grenadine
+> [!example] grenadine
 > 
 > Grenadine lebih padat daripada kebanyakan juice karena kandungan gulanya. Itulah sebabnya mengendap di dasar Sunrise lama setelah dituang.
 
@@ -57,7 +57,7 @@ Pour syrups lebih padat (seperti grenadine) perlahan di atas punggung spoon sehi
 
 Finish drink dengan cold soda, tonic, atau ginger ale. Tambahkan carbonation terakhir dan stir hanya sekali atau dua kali untuk menjaga fizz.
 
-> [!tip] Soda
+> [!example] Soda
 > Selalu simpan sodas dan juices di kulkas. Minuman berkarbonasi hangat cepat berbusa dan gosong.
 
 ## Building Blocks
@@ -72,7 +72,7 @@ Finish drink dengan cold soda, tonic, atau ginger ale. Tambahkan carbonation ter
 | Agave nectar | Mild, larut dalam cairan dingin |
 | Grenadine | Pomegranate syrup, sweet, merah, dan padat |
 
-> [!tip] Simple syrup
+> [!example] Simple syrup
 > Larutkan 100 g gula ke dalam 100 ml air panas (1:1) dan dinginkan sebelum digunakan. Versi 2:1 bertahan lebih lama dan memberikan mouthfeel lebih Thick.
 
 ### Mixers & Sodas
@@ -147,7 +147,7 @@ rum-free mojito: bright lime, fresh mint, dan soda di atas crushed ice.
 + Tambahkan lime wheel dan setangkai mint. Serve dengan straw.
 ```
 
-> [!tip] mint
+> [!example] mint
 > Tepuk/smack setangkai mint di antara telapak tanganmu sebelum garnish; ini melepaskan minyaknya dan membuat aroma jauh lebih kuat.
 
 ## 2. Shirley Temple
@@ -179,7 +179,7 @@ Classic sweet, fizzy highball yang berbuih dari ginger ale, grenadine, dan cherr
 + Garnish dengan orange wheel dan maraschino cherry.
 ```
 
-> [!note]- Shirley Temple vs. Roy Rogers
+> [!question] Shirley Temple vs. Roy Rogers
 > 
 > Keduanya adalah soda manis bernuansa cherry. Shirley Temple menggunakan ginger ale; Roy Rogers menggunakan cola. Keduanya dinamai menurut entertainer Amerika terkenal pertengahan abad ke-20.
 
@@ -251,7 +251,7 @@ Savory tomato-based mocktail, meniru Bloody Mary. hampir seperti cold soup, dan 
 > [!warning] Worcestershire
 > Traditional Worcestershire sauce mengandung ikan teri/anchovies (bukan vegetarian) dan dapat mengandung sedikit alcohol.
 
-> [!tip] Brunch
+> [!example] Brunch
 > Tambahkan tusukan tomat cherry, zaitun, atau cucumber untuk brunch drink.
 
 ## 5. Virgin Piña Colada
@@ -284,7 +284,7 @@ Savory tomato-based mocktail, meniru Bloody Mary. hampir seperti cold soup, dan 
 + Garnish dengan pineapple wedge dan cherry.
 ```
 
-> [!tip] Coconut cream, bukan coconut milk
+> [!warning] Coconut cream, bukan coconut milk
 > Coconut cream Thick dan rich; coconut milk thin dan watery. Menggunakan milk akan menghasilkan colada yang watery dan kurang memuaskan.
 
 ## 6. Watermelon Mint Cooler
@@ -317,7 +317,7 @@ Refreshing summer drink, dibuat dari watermelon, lime, dan mint. watermelon seki
 + stir perlahan dan garnish dengan setangkai mint.
 ```
 
-> [!tip] Seasonal
+> [!example] Seasonal
 > Freeze watermelon chunks/potongan sebagai pengganti ice batu, sehingga minuman lebih dingin tanpa menjadi watery.
 
 ## 7. Berry Basil Spritz
@@ -351,7 +351,7 @@ Spritz tart dan herbaceous yang dibangun di atas berry yang di-blender, basil, l
 + Tambahkan soda di atas dan garnish dengan basil leaf dan satu berry.
 ```
 
-> [!tip] Double strain
+> [!success] Double strain
 > Pour melalui Hawthorne strainer dan saringan mesh halus. Ini menjaga minuman tetap bersih dan mencegah mouthfeel berpasir dan berbiji.
 
 ## 8. Cucumber Lime Cooler
@@ -385,7 +385,7 @@ Crisp, spa-like cooler. cucumber memberikan clean dan vegetal freshness, pairs d
 + Garnish dengan cucumber ribbon.
 ```
 
-> [!note]- English cucumber
+> [!example] English cucumber
 > 
 > cucumber English (tanpa biji) memiliki kulit lebih tipis dan biji lebih sedikit daripada field cucumbers, menghasilkan juice lebih bersih dengan bitterness lebih sedikit.
 
@@ -418,7 +418,7 @@ Layered, alcohol-free dari Tequila Sunrise: bright orange juice dengan sinking g
 + Garnish dengan orange slice dan cherry. Jangan aduk.
 ```
 
-> [!tip] Patience pour
+> [!success] Patience pour
 > Pour grenadine dalam satu aliran lambat dan stabil. Jika pouring terlalu cepat, akan tercampur dan kehilangan gradasi.
 
 ## 10. Lavender Lemonade Sparkler
@@ -484,7 +484,7 @@ Punch-style mocktail yang dibuild di atas passion fruit, orange, lime, dan ginge
 + Tambahkan ginger ale di atas dan garnish dengan orange wheel.
 ```
 
-> [!tip] punch bowl
+> [!example] punch bowl
 > Kalikan setiap ingredient dengan 8 dan campur dalam large pitcher atau bowl. Tambahkan ginger ale hanya sesaat sebelum disajikan agar fizz tetap ada.
 
 ## 12. Mulled Apple Cider

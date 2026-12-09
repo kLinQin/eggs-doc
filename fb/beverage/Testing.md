@@ -50,7 +50,7 @@ Test deskripsi
 + Siapkan alat
 + Pastikan semua bahan dan peralatan sudah tersedia.
 
-> [!note] Alat yang dibutuhkan
+> [!todo] Alat yang dibutuhkan
 > - Panci / rice cooker
 > - Pisau & talenan
 > - Sendok kayu

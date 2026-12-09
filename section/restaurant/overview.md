@@ -12,13 +12,13 @@ Here are concise definitions of a hotel restaurant based on hospitality experts 
 > [!NOTE] Bagyono (2010)
 > A restaurant inside a hotel is a commercial foodservice business managed directly by the hotel under the responsibility of the Food and Beverage Department [[2]](#ref-2).
 
-> [!TIP] I Gede Agus Mertayasa (2020)
+> [!cite] I Gede Agus Mertayasa (2020)
 > A restaurant is a designated room or section within a hotel where guests can purchase and enjoy meals, with larger hotels typically operating more than one type of restaurant, from his book *Food and Beverage Operational* [[3]](#ref-3).
 
 > [!NOTE] Marsum W.A. (2005)
 > A restaurant is a commercially organized establishment dedicated to providing quality food and beverage services to consumers to achieve both profit and guest satisfaction [[4]](#ref-4).
 
-> [!TIP] Ninemeier and Hayes (2006)
+> [!cite] Ninemeier and Hayes (2006)
 > A restaurant is defined as a profit-oriented foodservice operation whose primary business is selling food and beverage products to individuals and groups [[5]](#ref-5)[[6]](#ref-6).
 
 > [!IMPORTANT] Decree of the Minister of Tourism, Post, and Telecommunications (SK Menparpostel No. KM 73/PW 105/MPPT-85)
@@ -75,7 +75,7 @@ Focused primarily on alcoholic and non-alcoholic beverages accompanied by light 
 
 ## References
 
-> [!note]- View All References (15)
+> [!note] View All References (15)
 > 
 > <ol>
 >       <li><a id="ref-1"></a><a href="http://blogspot.com">Hospitality and Restaurant Overview (Agusnawar Citation)</a></li>
@@ -94,4 +94,3 @@ Focused primarily on alcoholic and non-alcoholic beverages accompanied by light 
 >       <li><a id="ref-14"></a><a href="https://staffany.com">Types of Waiter Service Styles - StaffAny</a></li>
 >       <li><a id="ref-15"></a><a href="https://linkedin.com">7 Main Types of F&B Service - LinkedIn</a></li>
 >     </ol>
-

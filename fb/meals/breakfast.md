@@ -1,6 +1,6 @@
 # Breakfast
 
-> [!NOTE] What is Breakfast?
+> [!question] What is Breakfast?
 > Breakfast means breaking fast in the morning; usually it is served between 07:00 and 10:30. This service is very important, as the waiter must create a favorable impression on the guest to increase their appetite for lunch and dinner. The service should therefore be good and tactful to keep the guest pleasant.
 
 ## International Types of Breakfast
@@ -94,7 +94,7 @@ Besides the three international types, hotels also serve the following breakfast
 - Regional breakfast (Italian, Chinese, Middle Eastern, South Indian, North Indian)
 
 ### Buffet Breakfast
-> [!TIP] Why Buffet Breakfast is Popular
+> [!question] Why Buffet Breakfast is Popular
 > This form of breakfast has become very popular in hotels because it takes care of several factors: guests have the freedom to come and go without waiting for orders if they are in a hurry; it offers more choice and value for money; it manages the morning rush hour, reduces room service pressure, lowers food cost while offering more choices, and requires fewer staff. It often includes a local food option at the buffet location.
 
 **Buffet breakfast usually contains the following:**

@@ -76,8 +76,11 @@
 .nav-file-title[data-path="fb/beverage/Testing.md"] {
   --file-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M3 20L12 3l9 17z'/><circle cx='12' cy='14' r='1'/><circle cx='9' cy='17' r='1'/><circle cx='15' cy='17' r='1'/></svg>");
 }
-.nav-file-title[data-path="fb/beverage/non-alcohol.md"] {
-  --file-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M3 5h18v14H3z'/><path d='M7 15V9l2 3 2-3v6M17 9v4M17 13l-2-2M17 13l2-2'/></svg>");
+.nav-file-title[data-path="fb/beverage/dairy.md"] {
+  --file-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 2h8' /><path d='M9 2v2.789a4 4 0 0 1-.672 2.219l-.656.984A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.789a4 4 0 0 0-.672-2.219l-.656-.984A4 4 0 0 1 15 4.788V2' /><path d='M7 15a6.472 6.472 0 0 1 5 0 6.47 6.47 0 0 0 5 0' /></svg>");
+}
+.nav-file-title[data-path="fb/beverage/softdrink.md"] {
+  --file-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m17 22 1.664-2.496a2 2 0 00.336-1.11V5.606a2 2 0 00-.336-1.11L17 2' /><path d='M18 22H6' /><path d='M18 2H6' /><path d='M5 17h14' /><path d='M5 7h14' /><path d='m7 22-1.664-2.496A2 2 0 015 18.394V5.606a2 2 0 01.336-1.11L7 2' /></svg>");
 }
 .nav-file-title[data-path="fb/beverage/backup.md"] {
   --file-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z'/><path d='M14 2v4a2 2 0 0 0 2 2h4'/></svg>");
@@ -102,9 +105,6 @@
 }
 .nav-file-title[data-path="fb/beverage/tea.md"] {
   --file-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M2 8h16v6a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z'/><path d='M18 9c1.5 0 3 1.1 3 3s-1.5 3-3 3'/><path d='M6 2v2M10 2v2M14 2v2'/></svg>");
-}
-.nav-file-title[data-path="fb/beverage/test.md"] {
-  --file-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z'/><path d='M14 2v4a2 2 0 0 0 2 2h4'/></svg>");
 }
 .nav-file-title[data-path="fb/beverage/wine.md"] {
   --file-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 3h8l-1 7a3 3 0 0 1-6 0z'/><path d='M12 10v9M8 21h8'/></svg>");

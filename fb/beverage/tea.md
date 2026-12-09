@@ -43,7 +43,7 @@
 + Modern inventions
 + Tea bag dipopulerkan pada awal abad ke-20, dilaporkan setelah pedagang tea Thomas Sullivan mengirim sampel dalam kantong sutra kecil sekitar 1908. Iced tea menjadi terkenal di Pameran Dunia St. Louis 1904. Bubble tea (boba) muncul di Taiwan pada 1980-an dan menyebar ke seluruh dunia.
 
-> [!warning] Legend
+> [!quote] Legend
 > The Shennong story adalah kisah asal-usul yang dicintai, tetapi para sejarawan sepakat bahwa itu legenda. Yang terdokumentasi dengan baik adalah penggunaan tea yang panjang di Tiongkok selama dua milenium terakhir dan penyebaran globalnya kemudian melalui jalur perdagangan.
 ```
 
@@ -104,7 +104,7 @@ Moderate
 - **Brew**   
 95-100°C; dapat di-infuse berkali-kali
 
-> [!tip] Caffeine
+> [!success] Caffeine
 > Umumnya, black tea memiliki caffeine paling banyak, lalu oolong dan green, kemudian white. Tetapi waktu seduh, jumlah daun, dan potongan daun lebih berpengaruh daripada jenisnya. Green tea yang diseduh lama bisa memberikan lebih banyak caffeine daripada black yang cepat.
 
 ## Profil Herbal Tea (Tisanes)
@@ -437,7 +437,7 @@ Andalan pinggir jalan di seluruh India; campuran rempah bervariasi menurut wilay
 | Makaibari | Perkebunan tea Darjeeling, India didirikan 1859 dan salah satu kebun tea organik bersertifikat pertama di kawasan itu, terkenal karena praktik biodynamic-nya. |
 
 
-> [!tip] brand
+> [!example] brand
 > Jika kamu menginginkan transparansi single-origin, coba Dilmah, Harney & Sons, Rishi, atau Ippodo dan untuk keterjangkauan dan ketersediaan sehari-hari, Twinings, Lipton, PG Tips, dan Yorkshire Tea.
 
 ## How to Brew Tea Properly
@@ -495,5 +495,5 @@ Teh talua adalah spesialisasi Padang (Sumatera Barat): black tea kental dicampur
 > [!warning] Herbal interactions
 > Beberapa herbal dapat berinteraksi dengan obat: chamomile dapat meningkatkan efek pengencer darah, akar licorice dapat menaikkan tekanan darah, dan hibiscus dalam jumlah besar dapat berinteraksi dengan obat tekanan darah. 
 
-> [!note] Caffeine awareness
+> [!warning] Caffeine awareness
 > Jika kamu sensitif terhadap caffeine, pilih white tea (paling rendah di antara true teas), hojicha, atau herbals bebas caffeine seperti chamomile, rooibos, peppermint, atau hibiscus. Black dan green teas tanpa kafein juga tersedia.
