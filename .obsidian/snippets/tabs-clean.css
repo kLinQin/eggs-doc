@@ -78,3 +78,15 @@
   .tabs-nav-item-wrapper { flex-wrap: wrap !important; }
   .tabs-nav-item { flex: 1 1 auto !important; }
 }
+/* anti-layout-shift-obsidian */
+.tabs-container .tabs-contents {
+  display: grid !important;
+}
+.tabs-container .tabs-contents .tabs-content {
+  display: block !important;
+  grid-area: 1 / 1 !important;
+  visibility: hidden !important;
+}
+.tabs-container .tabs-contents .tabs-content.tabs-content-active {
+  visibility: visible !important;
+}

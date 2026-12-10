@@ -56,9 +56,18 @@
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.tabs-contents { background: var(--vp-c-bg); }
-.tabs-content { display: none; padding: 16px 16px; }
-.tabs-content-active { display: block; }
+.tabs-contents {
+  background: var(--vp-c-bg);
+  display: grid;
+}
+.tabs-content {
+  grid-area: 1 / 1;
+  visibility: hidden;
+  padding: 16px 16px;
+}
+.tabs-content-active {
+  visibility: visible;
+}
 @media (max-width: 640px) {
   .tabs-nav-item-wrapper { flex-wrap: wrap; }
   .tabs-nav-item { flex: 1 1 auto; }
